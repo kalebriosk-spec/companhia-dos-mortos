@@ -2,50 +2,67 @@
 
 **Classificação: PLANEJADO — RESERVADO AO MESTRE**
 
-Este anexo dá conteúdo verificável ao contrato. A versão entregue ao protagonista contém o objetivo formal e os nomes que a Coroa possui em seus registros; não contém segredos sobre a condição real dessas pessoas.
+Este anexo dá conteúdo verificável ao contrato. A versão entregue ao protagonista contém os objetivos formais e os nomes que a Coroa possui em seus registros; não contém segredos sobre a condição real dessas pessoas.
 
-## Pessoas registradas em Forte Karsen
+## Etapa intermediária: Estação de Sal Negro
+
+A primeira etapa exige verificar a estação e procurar os integrantes das equipes que não regressaram. A recuperação deles é parte da diligência operacional, embora não substitua o objetivo principal em Forte Karsen.
+
+### Equipe de inspeção desaparecida
+1. Inspetor **Rovan Pell**.
+2. Inspetora **Tessa Vale**.
+
+### Patrulha de Vardênia desaparecida
+3. Cabo **Jast Merrow**.
+4. Soldado **Ilven Ro**.
+5. Soldado **Pera Doss**.
+
+A condição e a localização dessas cinco pessoas são desconhecidas no momento da assinatura. A ordem é localizá-las e trazê-las de volta se estiverem vivas e se a retirada for materialmente possível. Se não forem encontradas, o relatório deve registrar as buscas realizadas e as evidências disponíveis.
+
+O **Livro de Registros da Estação** e o registro de mensagens devem ser recuperados se ainda existirem e puderem ser obtidos sem comprometer de modo desproporcional a operação. Sua ausência deve ser documentada; não é uma condição isolada de liberdade.
+
+## Objetivo principal: Forte Karsen
 
 A ordem de retirada abrange os nomes abaixo, caso estejam vivos e localizáveis no momento da operação.
 
 ### Comando e administração
-1. Tenente-coronel **Maeron Tave**, oficial responsável pelo posto.
-2. Auditor real **Caldus Eren**, responsável pela auditoria de abastecimento.
+6. Tenente-coronel **Maeron Tave**, oficial responsável pelo posto.
+7. Auditor real **Caldus Eren**, responsável pela auditoria de abastecimento.
 
 ### Militares aptos no último registro
-3. Sargento **Hale Ormont**.
-4. Cabo **Joren Vask**.
-5. Soldado **Mira Desten**.
-6. Soldado **Tomas Rell**.
-7. Soldado **Evin Marr**.
-8. Soldado **Caro Venn**.
-9. Soldado **Luth Ardin**.
-10. Soldado **Pavel Sorn**.
-11. Soldado **Iven Korr**.
-12. Soldado **Dessa Mor**.
-13. Soldado **Rurik Pell**.
-14. Soldado **Noll Vey**.
-15. Soldado **Aren Holt**.
-16. Soldado **Bren Tal**.
+8. Sargento **Hale Ormont**.
+9. Cabo **Joren Vask**.
+10. Soldado **Mira Desten**.
+11. Soldado **Tomas Rell**.
+12. Soldado **Evin Marr**.
+13. Soldado **Caro Venn**.
+14. Soldado **Luth Ardin**.
+15. Soldado **Pavel Sorn**.
+16. Soldado **Iven Korr**.
+17. Soldado **Dessa Mor**.
+18. Soldado **Rurik Pell**.
+19. Soldado **Noll Vey**.
+20. Soldado **Aren Holt**.
+21. Soldado **Bren Tal**.
 
 ### Feridos e doentes no último registro
-17. Soldado **Kessa Orin**.
-18. Soldado **Davin Rusk**.
-19. Soldado **Merek Sahl**.
+22. Soldado **Kessa Orin**.
+23. Soldado **Davin Rusk**.
+24. Soldado **Merek Sahl**.
 
 ### Pessoal civil
-20. Escrivã **Liora Dane**.
-21. Armazenista **Tavin Edr**.
+25. Escrivã **Liora Dane**.
+26. Armazenista **Tavin Edr**.
 
-Total no último registro: 21 pessoas. O número real no momento da chegada pode ser diferente por acontecimentos plausíveis e documentados.
+Total no último relatório de Forte Karsen: 21 pessoas. Somando as duas equipes desaparecidas, o anexo registra 26 pessoas a localizar ou retirar. O número real no momento da chegada pode ser diferente por acontecimentos plausíveis e documentados.
 
-## Documentos oficiais
+## Documentos oficiais de Forte Karsen
 
-O objetivo documental é recuperar o **Livro de Abastecimento de Karsen**, seus anexos de entrega e os despachos originais relativos às ordens de retirada. Se os originais estiverem perdidos ou destruídos, cópias autenticáveis, testemunhos independentes e outros meios de comprovação podem ser avaliados pela autoridade certificadora, conforme o estado da operação.
+O objetivo documental principal é recuperar o **Livro de Abastecimento de Karsen**, seus anexos de entrega e os despachos originais relativos às ordens de retirada. Se os originais estiverem perdidos ou destruídos, cópias autenticáveis, testemunhos independentes e outros meios de comprovação podem ser avaliados pela autoridade certificadora, conforme o estado da operação.
 
 ## Critério de cumprimento
 
-A obrigação é realizar uma tentativa operacional completa e de boa-fé de localizar e retirar todas as pessoas listadas que ainda possam ser encontradas, além de recuperar os documentos especificados.
+A obrigação é executar a operação com diligência e boa-fé: localizar e retirar as pessoas listadas que ainda possam ser encontradas, recuperar os documentos principais de Forte Karsen e apresentar provas verificáveis do que ocorreu.
 
 A morte anterior à chegada, desaparecimento comprovado, recusa livre de evacuação ou impossibilidade material podem ser certificados e avaliados individualmente. O contrato não exige o impossível, mas não considera uma simples tentativa sem execução como cumprimento automático.
 
