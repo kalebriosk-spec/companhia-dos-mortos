@@ -13,11 +13,12 @@ O líder local é Edrik Sorn, antigo cabo de Vardênia. Ele acredita que a admin
 
 1. A estação recebeu menos suprimentos do que os registros oficiais indicavam.
 2. O antigo responsável pela estação, pressionado por dívidas e pela falta de pagamento, permitiu que Sorn e seus homens permanecessem no local.
-3. O grupo passou a controlar a estrada e reter parte das cargas.
-4. Dois inspetores foram enviados para verificar a interrupção das mensagens e os registros.
-5. Sorn reteve os inspetores depois que eles tentaram tomar os livros de registro e ordenar a prisão do grupo.
-6. Uma patrulha pequena chegou depois, tentou entrar sem negociar e foi desarmada. Seus integrantes estão vivos, mas sob guarda.
-7. A estação não transmitiu novas mensagens porque o mecanismo de retransmissão foi desmontado parcialmente e o mensageiro foi impedido de sair.
+3. No **Ano 5 · Sol Alto · Dia 18**, Sorn e seu grupo passaram a controlar a estação e interromperam o funcionamento regular do posto de retransmissão.
+4. Em **Sol Alto · Dia 20**, dois inspetores foram enviados para verificar a interrupção das mensagens e os registros.
+5. Em **Sol Alto · Dia 28**, Sorn reteve os inspetores depois que eles tentaram tomar os livros de registro e ordenar a prisão do grupo.
+6. Em **Colheita · Dia 8**, Sorn consolidou o controle do pátio, dos registros e da passagem.
+7. Em **Colheita · Dia 11**, uma patrulha pequena chegou, tentou entrar sem negociar e foi desarmada. Seus três integrantes estão vivos, mas sob guarda.
+8. A estação não transmitiu novas mensagens porque o mecanismo de retransmissão foi desmontado parcialmente e o mensageiro foi impedido de sair.
 
 ## O livro de registros
 
