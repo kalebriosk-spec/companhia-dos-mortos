@@ -60,7 +60,24 @@ Permanece a batedora e guia de trilhas do elenco inicial. As interações de ins
 ### Tenente Sava Renn
 Permanece oficial de campo, conforme o documento de comando. A avaliação de combate, a avaliação de decisões e suas observações sobre disciplina e comando permanecem acontecimentos válidos.
 
-## 5. Estados de continuidade daqui em diante
+## 5. Correção de continuidade — passado de Ysra
+
+Na cena dos estábulos, Ysra respondeu a uma pergunta de Kylle dizendo que havia trabalhado como batedora, feito um serviço para alguém poderoso, perdido o emprego, as economias e a liberdade após contrariar essa pessoa, e então ingressado na Companhia como uma saída para sobreviver.
+
+**Essa explicação foi improvisada pelo mestre e NÃO é canônica. Deve ser desconsiderada como informação factual do mundo.** Não deve ser repetida como passado de Ysra, usada para motivar decisões futuras ou incorporada à sua ficha.
+
+O perfil canônico continua sendo exclusivamente o estabelecido em `INTEGRANTES_INICIAIS.md`, salvo novas revelações aprovadas/estabelecidas em jogo:
+- 27 anos.
+- Condenação por participação numa revolta local; a extensão de sua responsabilidade é disputada.
+- Passado como mensageira e guia de trilhas.
+- Reservada, irônica e observadora antes de confiar.
+- Objetivo de sobreviver sem voltar a ser propriedade de qualquer facção.
+- Competência em orientação e leitura de terreno.
+- Não possui autoridade nem treinamento para comandar tropas.
+
+A conversa nos estábulos continua válida como interação entre Kylle e Ysra, incluindo as provocações, o interesse mútuo em desenvolvimento, a conversa sobre a cicatriz de Kylle, os gestos de carinho e a pergunta sobre o passado dela. Apenas a explicação improvisada sobre o serviço, o empregador, as economias e a perda da liberdade é anulada. A pergunta de Kylle sobre o motivo de Ysra estar na Companhia permanece em aberto e deve receber resposta coerente com o cânone, quando for retomada.
+
+## 6. Estados de continuidade daqui em diante
 
 Usar estas distinções em notas, cenas e atualizações:
 
@@ -71,14 +88,15 @@ Usar estas distinções em notas, cenas e atualizações:
 
 Um personagem planejado não deve ser colocado automaticamente numa cena. Um personagem introduzido não deve receber passado, patente, parentesco ou autoridade inventados para preencher lacunas. Quando necessário, esclarecer sua posição dentro da ficção ou manter a incerteza.
 
-## 6. Regra de preservação
+## 7. Regra de preservação
 
 - Não apagar nem reescrever cenas já jogadas apenas para esconder improvisações.
 - Não promover automaticamente NPCs introduzidos a integrantes permanentes.
 - Não fundir personagens apenas por semelhança superficial; a fusão só ocorre quando identidade e contexto sustentarem a correção.
 - Não atribuir a NPCs conhecimento que não presenciaram ou não receberam.
 - Atualizações futuras do elenco devem registrar a origem da informação e preservar este histórico.
+- Improvisações apresentadas por engano como fatos canônicos devem ser explicitamente corrigidas neste registro e não podem contaminar a continuidade.
 
-## 7. Ponto de retomada
+## 8. Ponto de retomada
 
-A sequência recente termina após Ysra recordar a Kylle a proposta anterior de ensiná-lo a montar e a possibilidade de uma segunda conversa. A interação permanece válida. O elenco secundário que observou os exercícios fica registrado conforme as categorias acima, sem exigir retcon imediato.
+A sequência recente termina nos estábulos, após Kylle perguntar a Ysra o que a levou à Companhia. A resposta improvisada sobre um serviço para alguém poderoso foi anulada; a pergunta permanece sem resposta canônica. A interação afetiva e a conversa anterior sobre a proposta de aulas de equitação permanecem válidas. O elenco secundário que observou os exercícios fica registrado conforme as categorias acima, sem exigir retcon imediato.
