@@ -11,7 +11,7 @@ A ficha não descreve a personalidade inteira do protagonista. É um documento a
 
 ## Batalha do Vau de Veyr
 
-O episódio que fundamenta a acusação ocorreu durante a retirada de forças de Vardênia no Vau de Veyr.
+O episódio ocorreu no **Ano 4 · Noites Longas · Dia 19**, durante a retirada de forças de Vardênia no Vau de Veyr, meses antes do armistício regional.
 
 Fatos estabelecidos:
 - a unidade do protagonista recebeu ordens de manter uma posição durante a retirada;
@@ -47,7 +47,7 @@ O tribunal não estabeleceu de forma conclusiva a motivação íntima do protago
 
 ## Resultado
 
-O protagonista foi condenado à morte por traição militar. A sentença foi confirmada e está em fase de execução administrativa quando surge a proposta de comutação.
+O protagonista foi condenado à morte por traição militar. A sentença foi confirmada no Ano 5, após o armistício, e está em fase de execução administrativa quando surge a proposta de comutação.
 
 ## Como apresentar isso
 
