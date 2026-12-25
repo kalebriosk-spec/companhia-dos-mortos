@@ -9,10 +9,10 @@
 - Um grupo reduzido permaneceu no forte para guardar arquivos e equipamento enquanto aguardava uma ordem formal de retirada.
 - O apoio logístico diminuiu e a comunicação tornou-se irregular.
 - Os registros de abastecimento passaram a apresentar discrepâncias.
-- Em Brotação, dia 16, uma equipe de inspeção foi enviada para verificar a situação do forte, mas não regressou.
+- Em Brotação, Caldus Eren chegou a Forte Karsen para auditar registros e efetivo.
 - Em Brotação, dia 23, a Coroa autorizou a Operação Fio de Cinza, com uma rota preliminar que passa pela Estação de Sal Negro antes de seguir para Forte Karsen.
-- Durante Sol Alto, a Estação de Sal Negro deixou de responder e uma segunda equipe de inspeção foi enviada para verificar o problema.
-- Em Colheita, dia 8, o grupo de Edrik Sorn assumiu controle efetivo da estação.
+- Durante Sol Alto, a Estação de Sal Negro deixou de responder e dois inspetores foram enviados para verificar o problema.
+- Em Colheita, dia 8, o grupo de Edrik Sorn consolidou o controle efetivo da estação; os inspetores não haviam regressado.
 - Em Colheita, dia 11, uma patrulha de Vardênia tentou entrar na estação e foi detida.
 - Em Vindima, dia 28, a Companhia dos Mortos recebeu ordem de preparar a operação pela estação, recuperar os inspetores e avaliar a rota.
 - Em Brumas, dia 12, a oferta de comutação é apresentada ao protagonista.
