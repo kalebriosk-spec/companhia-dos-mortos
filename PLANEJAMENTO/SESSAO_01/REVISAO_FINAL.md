@@ -1,24 +1,24 @@
 # Revisão final da Sessão 01
 
-**Classificação: PLANEJADO — RESERVADO AO MESTRE**
+**Classificação: PREPARAÇÃO CONCLUÍDA — RESERVADO AO MESTRE**
 
-## A sessão está pronta quando
+## Auditoria
 
-- [ ] O ponto de abertura está fixado.
-- [ ] O protagonista não tem nome, idade, aparência, equipamento ou motivação inventados pelo mestre quando esses dados pertencem ao jogador.
-- [ ] A condenação e a oferta têm fundamento jurídico.
-- [ ] O texto do contrato é consistente com a premissa de uma operação única.
-- [ ] O jogador pode aceitar, recusar, perguntar, negociar ou agir de outra forma.
-- [ ] Cada NPC presente tem objetivo, função e conhecimento delimitados.
-- [ ] O espaço físico da cena está definido o bastante para resolver ações.
-- [ ] O destacamento inicial e a cadeia de comando estão definidos.
-- [ ] A missão tem objetivo, contexto, recursos, riscos e limites concretos.
-- [ ] A situação da Estação de Sal Negro e de Forte Karsen tem uma verdade causal estável.
-- [ ] As reações das pessoas e facções dependem de informação e tempo.
-- [ ] A sessão pode terminar sem combate.
-- [ ] Nenhuma cena exige uma escolha específica do protagonista.
-- [ ] O sistema de resolução pode ser explicado em menos de um minuto.
-- [ ] O estado final será registrado conforme o que realmente aconteceu.
+- [x] O ponto de abertura está fixado.
+- [x] Nenhum dado pessoal, pensamento ou motivação do protagonista foi inventado.
+- [x] A condenação e a oferta têm fundamento jurídico.
+- [x] O texto do contrato é consistente com a premissa de uma operação única.
+- [x] O jogador pode aceitar, recusar, perguntar, negociar ou agir de outra forma.
+- [x] Cada NPC presente tem objetivo, função e conhecimento delimitados.
+- [x] O espaço físico da cena está definido o bastante para resolver ações.
+- [x] O destacamento inicial e a cadeia de comando estão definidos.
+- [x] A missão tem objetivo, contexto, recursos, riscos e limites concretos.
+- [x] A situação da Estação de Sal Negro e de Forte Karsen tem uma verdade causal estável.
+- [x] As reações das pessoas e facções dependem de informação e tempo.
+- [x] A sessão pode terminar sem combate.
+- [x] Nenhuma cena exige uma escolha específica do protagonista.
+- [x] O sistema de resolução pode ser explicado em menos de um minuto.
+- [x] O estado final será registrado conforme o que realmente aconteceu.
 
 ## Informação ao jogador
 
@@ -37,6 +37,10 @@ Informar apenas:
 - escolhas que exigem consentimento do jogador;
 - perguntas de ficha que não possam ser inferidas.
 
+## Entrada final
+
+O nome do protagonista deve vir do jogador. Outros detalhes pessoais podem ser definidos na criação ou emergir durante o jogo.
+
 ## Critério de sinalização
 
-Quando os itens críticos estiverem resolvidos, enviar uma mensagem curta dizendo que o planejamento da primeira sessão está concluído e pedir somente os dados do protagonista que ainda faltarem para começar. Não iniciar o RPG sem autorização explícita do jogador.
+A preparação está concluída. Aguardar o nome do protagonista e autorização explícita antes de abrir a primeira cena.
