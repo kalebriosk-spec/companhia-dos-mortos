@@ -1,13 +1,13 @@
-# Primeira operação — dossiê reservado
+# Primeira etapa operacional — Estação de Sal Negro
 
 **Classificação: PLANEJADO — RESERVADO AO MESTRE**
 **Não revelar até o briefing diegético.**
 
-## Função na campanha
+## Relação com a Operação Fio de Cinza
 
-A primeira operação deve apresentar a Companhia dos Mortos como unidade militar funcional, mostrar a diferença entre objetivo declarado e incerteza operacional e permitir que o protagonista observe o comando antes de ter autoridade.
+A Estação de Sal Negro é a primeira etapa prevista da Operação Fio de Cinza, cujo objetivo global é localizar e retirar o grupo isolado em Forte Karsen, recuperar documentos oficiais e regressar a território seguro de Vardênia.
 
-A operação não depende de uma profecia, poder especial ou coincidência impossível. Seu contexto nasce de logística, comunicação e disputa de autoridade no pós-guerra.
+A verificação da estação não é uma missão independente e não altera o critério de liberdade. Ela é um ponto de passagem e comunicação na rota prevista. As informações e os recursos encontrados ali podem determinar se a rota original continua viável.
 
 ## Situação operacional
 
@@ -15,12 +15,12 @@ Uma estação de pedágio e retransmissão de mensagens na estrada de Sal Negro 
 
 Uma pequena equipe de inspeção foi enviada anteriormente e não retornou no prazo esperado. O comando precisa confirmar a situação, localizar sobreviventes e recuperar os registros oficiais da estação se ainda existirem.
 
-## Objetivo declarado
+## Objetivos imediatos conhecidos
 
 - Verificar a condição da estação.
 - Determinar o destino da equipe de inspeção.
 - Recuperar os registros de pedágio e mensagens, se possível.
-- Informar qualquer ameaça que possa comprometer a estrada.
+- Informar qualquer ameaça que possa comprometer a rota para Forte Karsen.
 
 ## Limites
 
@@ -51,9 +51,10 @@ O destacamento é pequeno, escolhido para reconhecimento e recuperação, não p
 - Entrada direta mediante autoridade e segurança.
 - Busca de informação em povoados próximos.
 - Atraso para obter equipamento ou apoio.
-- Recusa ou questionamento da ordem.
+- Questionamento ou recusa de ordem.
 - Descoberta de situação diferente da descrita.
 - Separação ou desvio do destacamento.
+- Abandono da estação e escolha de outra rota, se houver informação e meios suficientes.
 
 Cada caminho altera tempo, informação, exposição e risco. Nenhum caminho deve ser declarado correto antes das escolhas.
 
