@@ -12,16 +12,16 @@ A rota prevista passa pela Estação de Sal Negro, que deixou de responder aos m
 
 ## Situação conhecida no momento do briefing
 
-- O último relatório confiável indica uma guarnição reduzida em Forte Karsen.
+- O último relatório confiável indica 21 pessoas em Forte Karsen.
 - A comunicação com o posto é irregular.
 - A rota de Sal Negro está interrompida.
-- Uma equipe de inspeção não regressou.
+- Uma equipe de inspeção enviada à estação não regressou.
 - Há relatos de cobranças ilegais e de homens armados na estrada.
 - A situação política da região torna perigoso enviar uma unidade regular em uniforme e formação de campanha.
 
 ## Objetivos
 
-**Principal:** localizar e retirar as pessoas indicadas no anexo operacional e recuperar os documentos oficiais especificados em Forte Karsen.
+**Principal:** localizar e retirar as pessoas indicadas no Anexo A e recuperar os documentos oficiais especificados em Forte Karsen.
 
 **Primeira etapa:** verificar a Estação de Sal Negro, determinar o destino da equipe de inspeção e recuperar registros úteis à rota.
 
@@ -35,9 +35,11 @@ A rota prevista passa pela Estação de Sal Negro, que deixou de responder aos m
 - Não comprometer civis para preservar equipamento.
 - Se o objetivo principal se tornar impossível, a oficial de campo deve avaliar retirada, alternativa ou pedido de instruções.
 
-## Recursos
+## Recursos e limite de abastecimento
 
-O comando oferece equipamento básico e uma carga inicial dimensionada para a rota. O efetivo exato e o inventário são definidos na ordem de marcha. O grupo não terá reforços imediatos garantidos.
+A primeira marcha leva três dias de ração individual e uma reserva comum para mais um dia. Isso é suficiente para alcançar a estação, avaliá-la e retornar em condições razoáveis, mas não para seguir até Forte Karsen e regressar.
+
+A estação é, portanto, um ponto de decisão logística. Antes de avançar ao forte, o comando deve assegurar suprimentos, transporte e capacidade de retorno. A existência de recursos recuperáveis na estação não é garantida.
 
 ## Informação incerta
 
@@ -45,7 +47,7 @@ A estimativa de efetivo em Forte Karsen é antiga. A condição dos inspetores �
 
 ## Autoridade
 
-A oficial de campo comanda o destacamento. O protagonista começa sem patente ou autoridade formal. Pode apresentar observações, perguntas e propostas; não pode presumir que suas ordens serão obedecidas.
+A tenente Sava Renn comanda o destacamento. O protagonista começa sem patente ou autoridade formal. Pode apresentar observações, perguntas e propostas; não pode presumir que suas ordens serão obedecidas.
 
 ## Critério de conclusão
 
