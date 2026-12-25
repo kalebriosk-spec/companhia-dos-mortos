@@ -4,32 +4,46 @@
 
 ## Distância e duração
 
-Pedra Fria até a Estação de Sal Negro: cerca de 36 km pela estrada, aproximadamente um dia de marcha com carga.
+Pedra Fria até a Estação de Sal Negro: cerca de 36 km pela estrada, aproximadamente um dia de marcha com carga leve.
 
-A Estação de Sal Negro até Forte Karsen: a rota antiga segue por mais de uma jornada, com trechos de estrada danificados e passagens onde carroças podem não avançar. O tempo exato depende da rota escolhida e será calculado antes de cada deslocamento.
+A Estação de Sal Negro até Forte Karsen: cerca de 52 km pela estrada antiga, aproximadamente dois dias de marcha em condições normais. Há trechos danificados e passagens onde carroças podem não avançar.
 
-## Carga inicial prevista
+## Primeira etapa: carga inicial
 
-A intendência prepara:
-- rações para a primeira etapa e reserva limitada;
-- recipientes de água;
+O destacamento recebe:
+- rações individuais para três dias;
+- uma reserva comum lacrada equivalente a mais um dia;
+- recipientes para transporte de água;
 - material básico de abrigo;
 - ferramentas de reparo;
 - kit médico de campanha;
 - documentos de autorização e mapas disponíveis;
 - equipamento individual compatível com o efetivo.
 
-A lista quantitativa será fechada na ordem de marcha. Não presumir que a carga possa sustentar uma expedição indefinida.
+Essa carga cobre a ida à estação, uma permanência curta e o retorno a Pedra Fria em condições razoáveis. Não cobre a viagem completa até Forte Karsen e o regresso.
+
+## Ponto de decisão logística
+
+A Estação de Sal Negro é o primeiro objetivo também por uma razão logística: a companhia precisa verificar se há suprimentos, animais, transporte ou meios de comunicação recuperáveis. Nenhum desses recursos é garantido.
+
+Depois de avaliar a estação, o comando deve decidir entre:
+- requisitar ou comprar suprimentos na região, se houver oferta e autoridade;
+- retornar a Pedra Fria para reabastecer;
+- solicitar apoio limitado;
+- negociar transporte ou abastecimento com agentes locais;
+- rever a rota e o cronograma.
+
+O destacamento não recebe ordem de seguir da estação a Forte Karsen sem antes reavaliar a carga e a capacidade real de retorno.
 
 ## Transporte
 
-A operação começa com transporte leve. Animais de carga e carroças reduzem a velocidade em trilhas ruins e aumentam a visibilidade do grupo. Se a missão exigir evacuar pessoas incapacitadas, será necessário reorganizar a carga, obter transporte local ou dividir a retirada.
+A operação começa com transporte leve: uma carroça e dois animais de carga, além da montaria do oficial de campo. A carroça reduz a velocidade em trilhas ruins e não atravessa todos os trechos da estrada antiga. Se a missão exigir evacuar pessoas incapacitadas, será necessário reorganizar a carga, obter transporte local ou dividir a retirada.
 
 ## Extração de Forte Karsen
 
-O número de pessoas a retirar supera o efetivo do destacamento. O plano não presume que oito integrantes consigam escoltar todos em qualquer circunstância.
+O último registro lista 21 pessoas. O destacamento inicial tem oito integrantes. A guarnição inclui militares aptos que podem ajudar na própria retirada, desde que a situação permita. Feridos e civis aumentam a necessidade de transporte, abrigo e tempo.
 
-A guarnição remanescente inclui militares aptos que podem ajudar na própria retirada, desde que a situação permita. Feridos e civis aumentam a necessidade de transporte, abrigo e tempo.
+A retirada não pode ser considerada resolvida apenas por chegar ao forte. A capacidade de conduzir o grupo de volta é parte central da operação.
 
 ## Restrições reais
 
@@ -41,6 +55,7 @@ A guarnição remanescente inclui militares aptos que podem ajudar na própria r
 - A estrada pode ser bloqueada.
 - Uma negociação pode consumir tempo, mas evitar perdas.
 - Uma rota discreta pode ser mais longa e exigir guia.
+- Não iniciar a segunda etapa sem suprimentos compatíveis com ida, permanência e retorno.
 
 ## Registro
 
