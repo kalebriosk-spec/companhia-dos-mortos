@@ -59,3 +59,12 @@ Deren começou a preencher o instrumento. Elira declarou que a execução ficari
 ### Regra de registro
 
 Adicionar apenas acontecimentos efetivamente narrados. Não converter preparativos em ações concluídas.
+
+
+#### 08h52 — Formalização da comutação
+
+Kylle comentou: "Nada mal... nada mal." Em seguida, segurou a pena e assinou o instrumento no espaço indicado.
+
+A assinatura foi feita diante de Elira Voss e Deren. Elira confirmou a formalização da comutação condicional da pena de morte. Odran Kest declarou Kylle incorporado à Companhia dos Mortos e informou que o próximo passo seria apresentá-lo à tenente Sava Renn.
+
+**Estado após a cena:** contrato assinado; execução comutada sob condição; transferência física para a Companhia ainda não concluída.
