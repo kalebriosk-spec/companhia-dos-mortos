@@ -1,8 +1,8 @@
-# Regras leves
+# Regras leves — visão geral
 
-**Status: PROPOSTA DE SISTEMA — aplicar somente após revisão na preparação**
+**Status: CANÔNICO — resumo**
 
-O objetivo é resolver incertezas sem transformar a campanha num jogo de planilhas. Não criar atributos, perícias, inventários ou subsistemas em excesso.
+A versão normativa e completa está em [REGRAS_DE_MESA.md](REGRAS_DE_MESA.md). Este arquivo serve apenas como resumo.
 
 ## Princípios
 
@@ -15,11 +15,11 @@ O objetivo é resolver incertezas sem transformar a campanha num jogo de planilh
 
 ## Resolução
 
-A fórmula exata e os níveis de resultado serão definidos antes da primeira sessão. Preferência por uma única mecânica central, fácil de lembrar e rápida de aplicar.
+Usar 1d20, competência relevante e poucos modificadores, conforme a dificuldade estabelecida antes do teste. Os valores e resultados completos estão em [REGRAS_DE_MESA.md](REGRAS_DE_MESA.md).
 
 ## Combate
 
-- Descrever posições, intenções observáveis, obstáculos e consequências.
+- Descrever posições, obstáculos, intenções observáveis e consequências.
 - Ferimentos afetam a capacidade de agir de maneira coerente.
 - Número de oponentes, terreno, surpresa, equipamento e fadiga importam.
 - Não usar pontos de vida inflados para permitir que personagens sobrevivam a danos incompatíveis com a ficção.
