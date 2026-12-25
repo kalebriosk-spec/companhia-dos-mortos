@@ -20,11 +20,12 @@ Não é uma fortaleza. Suas defesas são improvisadas e dependem do portão, das
 
 - Edrik Sorn, antigo cabo e líder do grupo.
 - Seis antigos auxiliares ou trabalhadores armados.
-- Dois inspetores detidos.
-- Três trabalhadores civis que permaneceram por não ter para onde ir.
-- Um responsável antigo pela estação, que colabora com Sorn por interesse e receio.
+- Dois inspetores detidos: Rovan Pell e Tessa Vale.
+- Três integrantes de uma patrulha de Vardênia detidos: cabo Jast Merrow e soldados Ilven Ro e Pera Doss.
+- Dois trabalhadores civis: Noll e Sera Venn.
+- Lysa Arvenn, antiga responsável administrativa pela estação.
 
-A presença e condição de cada pessoa pode mudar conforme o tempo e as ações dos personagens.
+**Total de pessoas no local: 15.** A presença e condição de cada pessoa pode mudar conforme o tempo e as ações dos personagens.
 
 ## Disposição
 
@@ -32,6 +33,7 @@ A presença e condição de cada pessoa pode mudar conforme o tempo e as ações
 - Dois vigias se revezam na entrada e na torre baixa.
 - Os demais se ocupam de guarda, manutenção e tarefas.
 - Os inspetores ficam retidos numa sala interna separada, não num calabouço subterrâneo.
+- A patrulha fica desarmada em alojamento separado, sob vigilância.
 - Civis evitam circular quando há tensão.
 
 ## Capacidades
