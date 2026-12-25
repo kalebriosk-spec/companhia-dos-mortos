@@ -28,13 +28,15 @@ A carroça não é adequada a trilhas estreitas ou lama profunda. Se abandonada,
 
 - 24 rações individuais: três dias para oito pessoas.
 - 8 rações de reserva, lacradas e sob responsabilidade de Mara: mais um dia para o grupo.
-- 8 cantis individuais.
+- 5 rações adicionais de emergência, destinadas a pessoas recuperadas na estação durante o retorno.
+- 8 cantis individuais para o destacamento.
+- 5 cantis vazios extras para eventuais resgatados.
 - 2 odres coletivos de água para reabastecimento entre fontes seguras.
 - 1 recipiente de fervura e utensílios de cozinha.
 
 A água disponível depende de fontes encontradas e avaliadas no caminho. Não presumir que qualquer poço seja potável.
 
-Essa carga cobre a ida à estação, uma permanência curta e o retorno a Pedra Fria em condições razoáveis. Não cobre a viagem completa até Forte Karsen e o regresso. O avanço para a segunda etapa exige reavaliação e reabastecimento.
+Essa carga cobre a ida à estação, uma permanência curta e o retorno a Pedra Fria com até cinco pessoas resgatadas, em condições razoáveis. Não cobre a viagem completa até Forte Karsen e o regresso. O avanço para a segunda etapa exige reavaliação e reabastecimento.
 
 ## Abrigo e ferramentas
 
