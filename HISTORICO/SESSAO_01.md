@@ -68,3 +68,14 @@ Kylle comentou: "Nada mal... nada mal." Em seguida, segurou a pena e assinou o i
 A assinatura foi feita diante de Elira Voss e Deren. Elira confirmou a formalização da comutação condicional da pena de morte. Odran Kest declarou Kylle incorporado à Companhia dos Mortos e informou que o próximo passo seria apresentá-lo à tenente Sava Renn.
 
 **Estado após a cena:** contrato assinado; execução comutada sob condição; transferência física para a Companhia ainda não concluída.
+
+
+#### 09h08–09h13 — Apresentação à tenente e inventário
+
+Sava Renn perguntou que tipo de soldado Kylle era. Kylle respondeu: "Missão é guerra. Derrota ou fracasso é morte." Depois acrescentou: "Espero que não." e seguiu Mara, a responsável pela integração, até a sala de inventário.
+
+Sava informou que Kylle não possui patente na companhia e que precisará conquistar seu lugar. Ordenou a Mara que verificasse os pertences retidos, registrasse o equipamento disponível e providenciasse alojamento.
+
+Na sala de inventário, Kylle foi apresentado a Beren Hal, responsável pelo inventário e pelas armas. Mara iniciou a conferência dos pertences retidos e perguntou se Kylle havia entregado alguma arma, proteção ou objeto pessoal quando foi preso.
+
+**Ponto de retomada:** aguarda-se a resposta de Kylle sobre os pertences retidos.
