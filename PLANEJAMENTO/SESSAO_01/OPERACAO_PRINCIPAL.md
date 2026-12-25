@@ -10,17 +10,17 @@ A operação foi classificada como de risco extremo porque exige deslocamento po
 
 ## Objetivo declarado
 
-Localizar e retirar um pequeno grupo de funcionários e militares de Vardênia isolados no antigo posto de **Forte Karsen**, recuperar os documentos oficiais sob sua custódia e regressar a território sob controle seguro da Coroa.
+Localizar e retirar os funcionários e militares de Vardênia registrados no Anexo A: a equipe desaparecida na Estação de Sal Negro e o grupo isolado em **Forte Karsen**. Recuperar os documentos oficiais especificados e regressar a território sob controle seguro da Coroa.
 
 ## Primeira etapa: Estação de Sal Negro
 
-A Estação de Sal Negro é um ponto de passagem e comunicação na rota prevista para Forte Karsen. Ela deixou de responder e uma equipe de inspeção enviada para verificar o problema não regressou.
+A Estação de Sal Negro é um ponto de passagem e comunicação na rota prevista para Forte Karsen. Ela deixou de responder e duas equipes vinculadas à Coroa não regressaram: uma equipe de inspeção e uma patrulha.
 
-Verificar a estação, localizar os inspetores e recuperar registros relevantes é a primeira etapa conhecida da Operação Fio de Cinza. Não constitui uma missão independente nem altera o critério de liberdade. As informações obtidas ali podem confirmar, corrigir ou invalidar partes do plano de rota.
+Verificar a estação, localizar os cinco integrantes desaparecidos e recuperar os registros de mensagens, se ainda existirem, é a primeira etapa operacional. A recuperação dos registros locais é relevante para a rota, mas não substitui os documentos principais de Forte Karsen.
 
 ## Contexto
 
-Forte Karsen é uma antiga posição avançada, situada além de uma linha de controle cuja situação permaneceu ambígua após o armistício. A Coroa afirma que a guarnição foi dissolvida. Na prática, um pequeno grupo permaneceu no local por ordem de um oficial regional, sem apoio regular e com comunicação irregular.
+Forte Karsen é uma antiga posição avançada, situada além de uma linha de controle cuja situação permaneceu ambígua após o armistício. A Coroa afirma que a guarnição foi dissolvida. Na prática, um grupo permaneceu no local por ordem de um oficial regional, sem apoio regular e com comunicação irregular.
 
 A operação não pode ser conduzida como uma campanha aberta sem risco de romper o armistício e reacender a guerra.
 
@@ -34,12 +34,13 @@ Isso não torna a operação simples. A unidade precisa de pessoal, suprimentos,
 
 As etapas não são uma sequência obrigatória:
 - verificar a Estação de Sal Negro e obter informação atualizada;
+- localizar e recuperar a equipe de inspeção e a patrulha desaparecidas, se possível;
 - estabelecer ou rever a rota;
 - atravessar áreas de controle incerto;
 - resolver obstáculos logísticos e políticos;
 - localizar o posto e avaliar a situação real;
 - negociar, infiltrar-se, combater ou encontrar outra solução;
-- retirar pessoas e documentos;
+- retirar as pessoas e documentos;
 - regressar e apresentar provas do cumprimento.
 
 A ordem pode mudar conforme as decisões do protagonista e as condições no terreno. Se a estação se tornar inacessível ou irrelevante, o comando poderá avaliar outra rota, desde que exista fundamento e recursos.
@@ -50,11 +51,12 @@ A ordem pode mudar conforme as decisões do protagonista e as condições no ter
 - quem controla os acessos no momento;
 - a integridade dos documentos;
 - se o grupo isolado ainda obedece à cadeia de comando original;
+- se os desaparecidos na estação continuam vivos;
 - se existe uma rota de retorno segura.
 
 ## Critério de conclusão do contrato
 
-O critério jurídico será descrito ao protagonista no contrato. O mestre deve aplicar esse critério literalmente e registrar provas de cumprimento. Não alterar a condição de liberdade depois da assinatura.
+O critério jurídico será descrito ao protagonista no contrato e no Anexo A. O mestre deve aplicar esse critério literalmente e registrar provas de cumprimento. Não alterar a condição de liberdade depois da assinatura.
 
 ## Verdade reservada
 
