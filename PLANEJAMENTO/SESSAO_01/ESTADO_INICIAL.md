@@ -4,7 +4,11 @@
 
 ## Data e tempo
 
-A data exata será fixada após a cronologia final do reino. Todas as cenas da sessão devem usar uma linha temporal contínua, com horários aproximados quando isso afetar deslocamento, vigilância ou disponibilidade de NPCs.
+**Dia 1 · 08h20 · Casa de Custódia de Pedra Fria.**
+
+A estação é o início da estação fria, depois das primeiras chuvas. Estradas secundárias estão transitáveis, mas trechos baixos podem ficar enlameados. Não há tempestade prevista para o início da cena.
+
+Todas as cenas usam uma linha temporal contínua, com horários aproximados quando isso afetar deslocamento, vigilância ou disponibilidade de NPCs.
 
 ## Protagonista
 
