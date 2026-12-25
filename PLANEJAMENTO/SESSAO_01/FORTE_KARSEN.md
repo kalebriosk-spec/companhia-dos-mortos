@@ -9,12 +9,13 @@ Forte Karsen ocupa uma elevação rochosa junto a uma passagem antiga na borda d
 ## Efetivo remanescente
 
 No último relatório confiável, o forte abrigava:
-- 14 militares de Vardênia ainda aptos a serviço;
+- 1 oficial comandante: tenente-coronel Maeron Tave;
+- 14 outros militares aptos a serviço;
 - 3 militares feridos ou doentes, com capacidade reduzida;
 - 2 funcionários civis ligados à administração;
-- 1 inspetor real responsável pelos registros de abastecimento.
+- 1 auditor real responsável pelos registros de abastecimento.
 
-O número atual pode mudar por doença, deserção, morte, captura ou chegada de terceiros, mas qualquer mudança precisa de causa e tempo.
+**Total no último relatório: 21 pessoas.** O número atual pode mudar por doença, deserção, morte, captura ou chegada de terceiros, mas qualquer mudança precisa de causa e tempo.
 
 ## Comando local
 
@@ -24,9 +25,9 @@ O número atual pode mudar por doença, deserção, morte, captura ou chegada de
 - Recebeu ordens contraditórias sobre retirada e manutenção do posto.
 - Não sabe se a Coroa realmente enviará socorro.
 
-## Inspetor
+## Auditor
 
-**Auditor real Caldus Eren**
+**Caldus Eren**
 - Funcionário civil enviado para verificar registros de suprimento e efetivo.
 - Mantém cópias de documentos que podem expor irregularidades.
 - Não é combatente e não tem autoridade para comandar a guarnição.
