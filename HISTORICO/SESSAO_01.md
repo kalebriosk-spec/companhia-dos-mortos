@@ -34,48 +34,44 @@ Kylle comentou que salvar vidas não era seu forte, mas que liberdade era liberd
 
 Elira distinguiu obrigação operacional de obrigação moral: o contrato exige diligência e execução, não afeto pelos resgatados.
 
-#### 08h51 — Aceitação verbal
+#### 08h51–08h52 — Aceitação e formalização
 
-Elira perguntou se Kylle desejava aceitar a comutação e ingressar na Companhia dos Mortos.
+Elira perguntou se Kylle desejava aceitar a comutação e ingressar na Companhia dos Mortos. Kylle respondeu: "... Aceito."
 
-Kylle respondeu:
+Em seguida, assinou o instrumento de comutação. Elira confirmou a formalização condicional da pena de morte. Odran declarou Kylle incorporado à Companhia dos Mortos.
 
-> "... Aceito."
+#### 09h08 — Apresentação à tenente
 
-Deren começou a preencher o instrumento. Elira declarou que a execução ficaria suspensa sob as condições do acordo e apresentou o espaço de assinatura.
+No pátio administrativo, Kylle foi apresentado à tenente Sava Renn, comandante do destacamento. Sava informou que ele não possuía patente e que precisaria conquistar seu lugar. Perguntou que tipo de soldado era.
 
-**Ponto exato de retomada:** Deren deixou o documento diante de Kylle e indicou o espaço destinado à assinatura. A assinatura ainda não aconteceu em cena.
+Kylle respondeu: "Missão é guerra. Derrota ou fracasso é morte." Em seguida, disse: "Espero que não." e seguiu Mara para o inventário.
 
-### Estado ao final do registro
+#### 09h13–09h22 — Pertences e arsenal
 
-- Oferta: aceita verbalmente por Kylle.
-- Instrumento: apresentado, aguardando assinatura.
-- Comutação: formalização ainda pendente.
-- Companhia: incorporação ainda não concluída.
-- Destacamento: ainda não apresentado.
-- Partida: não ocorreu.
-- Nenhuma missão de campo foi iniciada.
+Na sala de inventário, Kylle informou que seus pertences retidos eram:
+- uma espada enferrujada;
+- uma cota de couro;
+- um livro infantil intitulado *Os Aventureiros Stark contra o Vilão Akino*.
+
+Beren Hal, responsável pelo inventário e pelas armas, localizou os três itens. A espada estava bastante castigada; a cota apresentava desgaste, mas parecia aproveitável; o livro estava em boas condições. Mara confirmou que o livro poderia permanecer com Kylle como pertence pessoal.
+
+Kylle pediu para ver outras espadas. No arsenal, Dalmor Rusk apresentou quatro opções: espada de uma mão, espada longa, montante e falchion. Kylle escolheu o falchion, dizendo que o formato lembrava katanas.
+
+Dalmor mostrou um exemplar de lâmina única e curvada, com guarda simples, proveniente de um lote confiscado de mercenários estrangeiros. A arma foi apresentada para inspeção.
+
+**Ponto exato de retomada:** Kylle declarou: "é a que eu quero." O falchion foi escolhido verbalmente, mas o registro formal de entrega e a inspeção final ainda precisam ocorrer.
+
+### Estado atual
+
+- Comutação: formalizada sob condição; contrato assinado.
+- Companhia: incorporação jurídica concluída; integração física em andamento.
+- Patente: nenhuma.
+- Comandante do destacamento: tenente Sava Renn.
+- Pertences pessoais: espada enferrujada, cota de couro usada e livro infantil.
+- Armamento novo: falchion escolhido, entrega formal pendente.
+- Alojamento: ainda não apresentado.
+- Missão de campo: não iniciada.
 
 ### Regra de registro
 
 Adicionar apenas acontecimentos efetivamente narrados. Não converter preparativos em ações concluídas.
-
-
-#### 08h52 — Formalização da comutação
-
-Kylle comentou: "Nada mal... nada mal." Em seguida, segurou a pena e assinou o instrumento no espaço indicado.
-
-A assinatura foi feita diante de Elira Voss e Deren. Elira confirmou a formalização da comutação condicional da pena de morte. Odran Kest declarou Kylle incorporado à Companhia dos Mortos e informou que o próximo passo seria apresentá-lo à tenente Sava Renn.
-
-**Estado após a cena:** contrato assinado; execução comutada sob condição; transferência física para a Companhia ainda não concluída.
-
-
-#### 09h08–09h13 — Apresentação à tenente e inventário
-
-Sava Renn perguntou que tipo de soldado Kylle era. Kylle respondeu: "Missão é guerra. Derrota ou fracasso é morte." Depois acrescentou: "Espero que não." e seguiu Mara, a responsável pela integração, até a sala de inventário.
-
-Sava informou que Kylle não possui patente na companhia e que precisará conquistar seu lugar. Ordenou a Mara que verificasse os pertences retidos, registrasse o equipamento disponível e providenciasse alojamento.
-
-Na sala de inventário, Kylle foi apresentado a Beren Hal, responsável pelo inventário e pelas armas. Mara iniciou a conferência dos pertences retidos e perguntou se Kylle havia entregado alguma arma, proteção ou objeto pessoal quando foi preso.
-
-**Ponto de retomada:** aguarda-se a resposta de Kylle sobre os pertences retidos.
