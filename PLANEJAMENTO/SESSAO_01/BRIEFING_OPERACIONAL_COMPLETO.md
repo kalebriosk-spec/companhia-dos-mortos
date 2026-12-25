@@ -4,7 +4,11 @@
 
 ## Missão
 
-A operação busca localizar e retirar o grupo remanescente de Forte Karsen, recuperar os documentos oficiais sob sua custódia e regressar a território sob controle seguro de Vardênia.
+A Operação Fio de Cinza busca localizar e retirar o grupo remanescente de Forte Karsen, recuperar os documentos oficiais sob sua custódia e regressar a território sob controle seguro de Vardênia.
+
+## Primeira etapa conhecida
+
+A rota prevista passa pela Estação de Sal Negro, que deixou de responder aos mensageiros. Uma equipe de inspeção não regressou. O destacamento deve verificar a estação, localizar os inspetores e recuperar registros relevantes se possível. Essa etapa integra a operação maior e não substitui o objetivo final.
 
 ## Situação conhecida no momento do briefing
 
@@ -17,7 +21,9 @@ A operação busca localizar e retirar o grupo remanescente de Forte Karsen, rec
 
 ## Objetivos
 
-**Principal:** localizar e retirar as pessoas indicadas no anexo operacional e recuperar os documentos oficiais especificados.
+**Principal:** localizar e retirar as pessoas indicadas no anexo operacional e recuperar os documentos oficiais especificados em Forte Karsen.
+
+**Primeira etapa:** verificar a Estação de Sal Negro, determinar o destino da equipe de inspeção e recuperar registros úteis à rota.
 
 **Secundários:** restabelecer comunicação quando possível; recuperar pessoal da equipe de inspeção; evitar confronto desnecessário com moradores e autoridades locais; manter prova suficiente do cumprimento do contrato.
 
