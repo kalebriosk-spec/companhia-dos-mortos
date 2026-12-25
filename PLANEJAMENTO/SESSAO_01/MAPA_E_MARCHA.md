@@ -5,26 +5,25 @@
 ## Mapa esquemático
 
 ```
-                 NORTE
-                   ↑
+NORTE ↑
 
-       Vale de Orne
-            |
-       Estrada de Sal Negro
-            |
-   Pedra Fria ---- Aldeia de Bren
-            |             |
-            |       Marco das Três Árvores
-            |             |
-            +------ Estação de Sal Negro
-                          |
-                    Estrada antiga
-                          |
-                    Terras Cinzentas
-                          |
-                     Forte Karsen
+Vale de Orne
+     |
+Estrada de Sal Negro
+     |
+Pedra Fria
+     |
+Aldeia de Bren
+     |
+Marco das Três Árvores
+     |
+Estação de Sal Negro
+     |
+Estrada antiga pelas Terras Cinzentas
+     |
+Forte Karsen
 
-                   → OESTE
+OESTE ←
 ```
 
 O esquema é topológico, não está em escala. As distâncias registradas no arquivo de geografia prevalecem.
@@ -35,10 +34,11 @@ O esquema é topológico, não está em escala. As distâncias registradas no ar
 - Aldeia de Bren → Marco das Três Árvores: 11 km.
 - Marco das Três Árvores → Estação de Sal Negro: 7 km.
 - Pedra Fria → Estação de Sal Negro: 36 km pela rota principal.
+- Estação de Sal Negro → Forte Karsen: 52 km pela estrada antiga.
 
 ## Marcha de referência
 
-Um destacamento com carga leve pode percorrer cerca de 25–30 km em um dia normal, com pausas e sem ameaça imediata. O trecho de 36 km exige jornada longa ou pernoite intermediário se houver carga pesada, feridos ou necessidade de discrição.
+Um destacamento com carga leve pode percorrer cerca de 25–30 km em um dia normal, com pausas e sem ameaça imediata. O trecho de 36 km exige jornada longa ou pernoite intermediário se houver carga pesada, feridos ou necessidade de discrição. O trecho até Forte Karsen exige aproximadamente dois dias.
 
 A saída da Casa de Custódia não implica partida imediata. Formalização, inventário, briefing e preparação consomem tempo.
 
