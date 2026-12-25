@@ -4,18 +4,18 @@
 
 ## Missão
 
-A Operação Fio de Cinza busca localizar e retirar o grupo remanescente de Forte Karsen, recuperar os documentos oficiais sob sua custódia e regressar a território sob controle seguro de Vardênia.
+A Operação Fio de Cinza busca localizar e retirar os funcionários e militares de Vardênia registrados no Anexo A: cinco pessoas desaparecidas na Estação de Sal Negro e 21 pessoas registradas em Forte Karsen. Também exige recuperar os documentos oficiais especificados e regressar a território sob controle seguro de Vardênia.
 
 ## Primeira etapa conhecida
 
-A rota prevista passa pela Estação de Sal Negro, que deixou de responder aos mensageiros. Uma equipe de inspeção não regressou. O destacamento deve verificar a estação, localizar os inspetores e recuperar registros relevantes se possível. Essa etapa integra a operação maior e não substitui o objetivo final.
+A rota prevista passa pela Estação de Sal Negro, que deixou de responder aos mensageiros. Dois inspetores e uma patrulha de três pessoas não regressaram. O destacamento deve verificar a estação, localizar os cinco desaparecidos e recuperar registros relevantes se possível. Essa etapa integra a operação maior e não substitui o objetivo principal em Forte Karsen.
 
 ## Situação conhecida no momento do briefing
 
 - O último relatório confiável indica 21 pessoas em Forte Karsen.
 - A comunicação com o posto é irregular.
 - A rota de Sal Negro está interrompida.
-- Uma equipe de inspeção enviada à estação não regressou.
+- Dois inspetores e três integrantes de uma patrulha não regressaram.
 - Há relatos de cobranças ilegais e de homens armados na estrada.
 - A situação política da região torna perigoso enviar uma unidade regular em uniforme e formação de campanha.
 
@@ -23,9 +23,9 @@ A rota prevista passa pela Estação de Sal Negro, que deixou de responder aos m
 
 **Principal:** localizar e retirar as pessoas indicadas no Anexo A e recuperar os documentos oficiais especificados em Forte Karsen.
 
-**Primeira etapa:** verificar a Estação de Sal Negro, determinar o destino da equipe de inspeção e recuperar registros úteis à rota.
+**Primeira etapa:** verificar a Estação de Sal Negro e procurar os dois inspetores e os três integrantes da patrulha. Recuperar o registro de mensagens e os livros da estação se ainda existirem.
 
-**Secundários:** restabelecer comunicação quando possível; recuperar pessoal da equipe de inspeção; evitar confronto desnecessário com moradores e autoridades locais; manter prova suficiente do cumprimento do contrato.
+**Secundários:** restabelecer comunicação quando possível; evitar confronto desnecessário com moradores e autoridades locais; manter prova suficiente do cumprimento do contrato.
 
 ## Restrições
 
@@ -43,7 +43,7 @@ A estação é, portanto, um ponto de decisão logística. Antes de avançar ao 
 
 ## Informação incerta
 
-A estimativa de efetivo em Forte Karsen é antiga. A condição dos inspetores é desconhecida. O número de homens na estação de Sal Negro é aproximado. Não há mapa recente de todos os caminhos secundários.
+A estimativa de efetivo em Forte Karsen é antiga. A condição dos inspetores e da patrulha é desconhecida. O número de homens na estação de Sal Negro é aproximado. Não há mapa recente de todos os caminhos secundários.
 
 ## Autoridade
 
