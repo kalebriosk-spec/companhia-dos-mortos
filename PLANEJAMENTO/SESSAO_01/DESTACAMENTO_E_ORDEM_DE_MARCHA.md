@@ -6,10 +6,10 @@
 
 O destacamento inicial é pequeno e não representa toda a Companhia dos Mortos.
 
-- **Tenente Sava Renn:** comando de campo.
-- **Sargento Mara Venn:** disciplina, integração e controle de pessoal.
+- **Tenente Sava Renn:** comando de campo e decisão operacional.
+- **Sargento Mara Venn:** disciplina, integração, inventário e controle de pessoal.
 - **Protagonista:** sem patente ou autoridade formal no início.
-- **Beren Hal:** apoio de carroça e carga.
+- **Beren Hal:** condução da carroça e carga.
 - **Ysra Morn:** orientação e leitura de trilhas.
 - **Dalmor Rusk:** experiência de infantaria e defesa.
 - **Nera Vey:** leitura de registros e documentação.
@@ -22,6 +22,7 @@ A escala final pode mudar por doença, indisponibilidade, decisão de comando ou
 - **Odran Kest:** planejamento e ligação com o comando.
 - **Heddan Voss:** intendência.
 - **Teren Vale:** enfermaria e preparação médica; acompanha apenas se houver justificativa operacional e disponibilidade.
+- **Major Ilyra Dast:** autoridade de comando da companhia.
 
 ## Princípio de comando
 
@@ -29,7 +30,13 @@ Sava comanda o destacamento. Mara mantém disciplina e rotina. Os condenados nã
 
 ## Ordem de marcha
 
-A ordem não é uma formação rígida em todas as circunstâncias. Depende de estrada, visibilidade, carga e ameaça. O mestre deve registrar quem está com os animais, quem transporta documentos, quem observa a rota e onde o protagonista escolhe posicionar-se.
+A ordem não é uma formação rígida em todas as circunstâncias. Depende de estrada, visibilidade, carga e ameaça. A carroça permanece com Beren; Ysra orienta a rota quando necessário; Sava decide o ritmo e as paradas; Mara controla o inventário e a contagem de pessoal.
+
+O protagonista escolhe onde se posiciona dentro das opções plausíveis e pode sugerir mudanças. Não será colocado automaticamente na vanguarda nem na retaguarda.
+
+## Saída e autoridade
+
+A partida depende da formalização do serviço, inventário, briefing, disponibilidade do destacamento e condição da estrada. O protagonista não é obrigado a aceitar a primeira missão por já ter aceitado o contrato; pode questionar ordens e apresentar objeções dentro dos termos legais.
 
 ## Capacidade
 
