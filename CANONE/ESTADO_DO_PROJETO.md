@@ -3,14 +3,14 @@
 ## Estado geral
 
 - Projeto: **Companhia dos Mortos**
-- Fase: pré-produção
+- Fase: preparação concluída; aguardando início
 - Sessões jogadas: nenhuma
-- Protagonista: antigo soldado condenado por traição; identidade e dados pessoais ainda pertencem ao jogador
+- Protagonista: antigo soldado condenado por traição; identidade e dados pessoais permanecem sob controle do jogador
 - Ambientação: fantasia sombria em Vardênia e no continente de Ordel
 - Tom: sério, brutal e imprevisível
 - Duração pretendida: 5–15 sessões
 - Complexidade mecânica: baixa; uma resolução central e poucos modificadores
-- Escopo atual: fundação do cenário e preparação da primeira sessão; não há planejamento detalhado das doze sessões
+- Escopo atual: fundação do cenário e preparação completa da primeira sessão; não há planejamento detalhado das sessões futuras
 
 ## Fatos confirmados pelo jogador
 
@@ -32,11 +32,11 @@
 - Conflito recente: Guerra das Duas Margens.
 - Companhia dos Mortos: unidade penal militar oficial.
 - Operação da campanha: Fio de Cinza.
-- Abertura prevista: Casa de Custódia de Pedra Fria.
+- Abertura: Casa de Custódia de Pedra Fria.
 - Primeira etapa operacional: Estação de Sal Negro.
 - Destino central da operação: Forte Karsen.
 
-Os detalhes acima e os segredos associados permanecem reservados até que o protagonista possa conhecê-los.
+Os detalhes de bastidores e os segredos associados permanecem reservados até que o protagonista possa conhecê-los.
 
 ## Dados do protagonista que permanecem sob controle do jogador
 
@@ -69,4 +69,6 @@ Todo documento deve deixar claro a qual categoria pertence cada informação:
 
 ## Estado da primeira sessão
 
-A preparação avançou para além da premissa: cenário, instituições, cadeia de comando, personagens, situação da missão, contrato, logística, cronologia, contingências e critérios de consistência estão documentados. A auditoria final ainda precisa confirmar todos os pontos críticos antes de sinalizar a sessão como pronta.
+A preparação da Sessão 01 está concluída: cenário, instituições, cadeia de comando, personagens, situação da missão, contrato, logística, cronologia, contingências, regras leves e auditoria de consistência estão documentados.
+
+Nenhuma sessão foi iniciada. O único dado necessário para abrir a primeira cena é o nome do protagonista; os demais detalhes pessoais podem ser definidos pelo jogador no momento apropriado.
