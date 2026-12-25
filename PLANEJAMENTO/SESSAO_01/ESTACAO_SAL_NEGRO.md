@@ -19,7 +19,7 @@ Não é uma fortaleza. Suas defesas são improvisadas e dependem do portão, das
 ## Ocupantes no momento de referência
 
 - Edrik Sorn, antigo cabo e líder do grupo.
-- Seis antigos auxiliares ou trabalhadores armados.
+- Seis antigos auxiliares e trabalhadores; quatro deles estão armados no momento de referência.
 - Dois inspetores detidos: Rovan Pell e Tessa Vale.
 - Três integrantes de uma patrulha de Vardênia detidos: cabo Jast Merrow e soldados Ilven Ro e Pera Doss.
 - Dois trabalhadores civis: Noll e Sera Venn.
