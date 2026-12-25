@@ -11,16 +11,18 @@ A Estação de Sal Negro até Forte Karsen: cerca de 52 km pela estrada antiga, 
 ## Primeira etapa: carga inicial
 
 O destacamento recebe:
-- rações individuais para três dias;
-- uma reserva comum lacrada equivalente a mais um dia;
-- recipientes para transporte de água;
+- rações individuais para três dias para os oito integrantes;
+- uma reserva comum lacrada equivalente a mais um dia para o destacamento;
+- cinco rações adicionais de emergência para eventuais pessoas recuperadas na estação;
+- oito cantis individuais e cinco cantis vazios extras;
+- dois odres coletivos de água;
 - material básico de abrigo;
 - ferramentas de reparo;
 - kit médico de campanha;
 - documentos de autorização e mapas disponíveis;
 - equipamento individual compatível com o efetivo.
 
-Essa carga cobre a ida à estação, uma permanência curta e o retorno a Pedra Fria em condições razoáveis. Não cobre a viagem completa até Forte Karsen e o regresso.
+Essa carga cobre a ida à estação, uma permanência curta e o retorno a Pedra Fria com até cinco pessoas resgatadas, em condições razoáveis. Não cobre a viagem completa até Forte Karsen e o regresso.
 
 ## Ponto de decisão logística
 
