@@ -5,34 +5,49 @@
 - Projeto: **Companhia dos Mortos**
 - Fase: pré-produção
 - Sessões jogadas: nenhuma
-- Protagonista: antigo soldado condenado por traição
-- Tom: fantasia sombria, sério, brutal e imprevisível
+- Protagonista: antigo soldado condenado por traição; identidade e dados pessoais ainda pertencem ao jogador
+- Ambientação: fantasia sombria em Vardênia e no continente de Ordel
+- Tom: sério, brutal e imprevisível
 - Duração pretendida: 5–15 sessões
-- Complexidade mecânica: baixa; evitar subsistemas desnecessários
+- Complexidade mecânica: baixa; uma resolução central e poucos modificadores
+- Escopo atual: fundação do cenário e preparação da primeira sessão; não há planejamento detalhado das doze sessões
 
-## Fatos confirmados
+## Fatos confirmados pelo jogador
 
 1. O protagonista serviu num exército regular.
 2. Era insubordinado, altamente violento e frequentemente precisava ser contido durante as batalhas.
 3. Em determinado confronto, rompeu com seu exército e mudou de lado.
 4. Foi capturado e condenado.
-5. A campanha parte da premissa de que condenados podem receber liberdade em troca de serviço numa companhia militar de missões extremamente perigosas.
-6. O nome da companhia é **Companhia dos Mortos**.
-7. O jogador delegou ao mestre a escolha da natureza das missões e das condições exatas de liberdade.
-8. A campanha deve ser planejada com antecedência, sem transformar o planejamento num roteiro obrigatório.
+5. O jogador não definiu a motivação íntima da mudança de lado; esse dado permanece sob controle dele.
+6. A campanha parte da premissa de que condenados podem receber liberdade em troca de uma missão de risco extremo.
+7. O nome da companhia é **Companhia dos Mortos**.
+8. O jogador delegou ao mestre a escolha da natureza da missão e das condições exatas de liberdade.
+9. O planejamento deve ser preparado antes da primeira sessão, sem transformar o resultado num roteiro obrigatório.
+10. O jogador não quer ler documentos que revelem surpresas; informações necessárias devem ser apresentadas na conversa, no momento adequado.
 
-## Ainda não definido publicamente ao jogador
+## Fundação definida nos bastidores
 
-Os itens abaixo serão desenvolvidos no planejamento reservado. Não devem ser revelados antes de surgirem naturalmente em jogo:
+- Reino: Vardênia.
+- Continente: Ordel.
+- Conflito recente: Guerra das Duas Margens.
+- Companhia dos Mortos: unidade penal militar oficial.
+- Operação da campanha: Fio de Cinza.
+- Abertura prevista: Casa de Custódia de Pedra Fria.
+- Primeira etapa operacional: Estação de Sal Negro.
+- Destino central da operação: Forte Karsen.
 
-- nome e estrutura do reino/império;
-- identidade do monarca e dos responsáveis pelo programa;
-- nome, idade, aparência e histórico detalhado do protagonista;
-- exército de origem, exército para o qual desertou e circunstâncias exatas da captura;
-- termos jurídicos e práticos da liberdade;
-- composição da companhia e cadeia de comando;
-- primeira missão, seus objetivos reais, riscos, terreno e contingências;
-- conflitos políticos e agendas ocultas.
+Os detalhes acima e os segredos associados permanecem reservados até que o protagonista possa conhecê-los.
+
+## Dados do protagonista que permanecem sob controle do jogador
+
+- nome;
+- idade;
+- aparência;
+- origem pessoal;
+- motivo íntimo da mudança de lado;
+- sentimentos sobre a condenação;
+- objetivos próprios além da liberdade;
+- estilo de combate e equipamento pessoal, dentro da coerência do passado militar.
 
 ## Regra de classificação
 
@@ -51,3 +66,7 @@ Todo documento deve deixar claro a qual categoria pertence cada informação:
 - Retcons são excepcionais: registrar o que mudou, por quê e quais documentos foram corrigidos.
 - Nunca preencher lacunas com invenções retroativas apresentadas como se sempre tivessem existido.
 - Se houver contradição, interromper a expansão daquele ponto, consultar os registros e resolver explicitamente.
+
+## Estado da primeira sessão
+
+A preparação avançou para além da premissa: cenário, instituições, cadeia de comando, personagens, situação da missão, contrato, logística, cronologia, contingências e critérios de consistência estão documentados. A auditoria final ainda precisa confirmar todos os pontos críticos antes de sinalizar a sessão como pronta.
