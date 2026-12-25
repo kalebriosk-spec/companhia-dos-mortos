@@ -34,6 +34,6 @@ A companhia é conhecida como **Companhia dos Mortos**.
 
 ## Estado atual
 
-**Pré-produção.** Nenhuma sessão foi iniciada. A fundação do cenário e a preparação reservada da primeira sessão estão em desenvolvimento. Não há planejamento detalhado das sessões futuras.
+**Fundação e preparação da Sessão 01 concluídas.** Nenhuma sessão foi iniciada. A campanha está pronta para começar depois que o jogador fornecer o nome do protagonista. Idade, aparência, estilo de combate e detalhes pessoais serão definidos pelo jogador no momento apropriado.
 
-Os documentos de bastidores não são leitura obrigatória do jogador. Toda informação necessária será apresentada na conversa, quando o protagonista puder conhecê-la.
+Não há planejamento detalhado das sessões futuras. Os documentos de bastidores não são leitura obrigatória do jogador. Toda informação necessária será apresentada na conversa, quando o protagonista puder conhecê-la.
