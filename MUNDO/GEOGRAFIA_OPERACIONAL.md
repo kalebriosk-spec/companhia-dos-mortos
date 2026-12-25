@@ -16,8 +16,9 @@ Rota secundária que liga o Vale de Orne aos postos interiores da Marca. Recebe 
 
 - **Pedra Fria:** Casa de Custódia e posto militar-administrativo. Ponto de abertura da campanha.
 - **Aldeia de Bren:** pequeno povoado agrícola a caminho da estação; depende do tráfego da estrada.
-- **Estação de Sal Negro:** antiga casa de pedágio com sala de registros e posto de retransmissão de mensagens.
 - **Marco das Três Árvores:** cruzamento de caminhos antes da aproximação final à estação.
+- **Estação de Sal Negro:** antiga casa de pedágio com sala de registros e posto de retransmissão de mensagens.
+- **Forte Karsen:** posto avançado situado além das Terras Cinzentas, no fim da estrada antiga.
 
 ## Distâncias de referência
 
@@ -25,8 +26,14 @@ As distâncias são medidas pela estrada, não em linha reta:
 - Pedra Fria → Aldeia de Bren: aproximadamente 18 km.
 - Aldeia de Bren → Marco das Três Árvores: aproximadamente 11 km.
 - Marco das Três Árvores → Estação de Sal Negro: aproximadamente 7 km.
+- Estação de Sal Negro → Forte Karsen: aproximadamente 52 km pela estrada antiga.
+- Pedra Fria → Estação de Sal Negro: aproximadamente 36 km pela rota principal.
 
-Uma coluna pequena, em estrada transitável, leva um dia de marcha com pausas e carga. Mensageiros montados podem ser mais rápidos, mas dependem de cavalos descansados e condições da rota. Chuva forte, pontes danificadas ou necessidade de discrição alteram o tempo.
+## Marcha
+
+Uma coluna pequena, em estrada transitável, percorre cerca de 25–30 km por dia com pausas e carga leve. O trecho de Pedra Fria à estação costuma exigir uma jornada longa ou pernoite intermediário se houver carga pesada, feridos ou necessidade de discrição. A distância da estação ao forte exige aproximadamente dois dias de marcha em condições normais.
+
+Mensageiros montados podem ser mais rápidos, mas dependem de cavalos descansados e condições da rota. Chuva forte, pontes danificadas ou necessidade de discrição alteram o tempo.
 
 ## Condições ambientais de referência
 
