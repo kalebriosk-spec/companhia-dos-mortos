@@ -4,7 +4,7 @@
 
 ## Data e tempo
 
-**Dia 1 · 08h20 · Casa de Custódia de Pedra Fria.**
+**Ano 5 · Brumas · Dia 12 · 08h20 · Casa de Custódia de Pedra Fria.**
 
 A estação é o início da estação fria, depois das primeiras chuvas. Estradas secundárias estão transitáveis, mas trechos baixos podem ficar enlameados. Não há tempestade prevista para o início da cena.
 
