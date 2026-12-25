@@ -2,9 +2,13 @@
 
 **Status: CANÔNICO — conceito; detalhes pessoais pendentes**
 
+## Identidade confirmada
+
+**Nome: Kylle Kharius.**
+
 ## Conceito confirmado
 
-O protagonista é um antigo soldado de um exército regular.
+Kylle é um antigo soldado de um exército regular.
 
 Durante o serviço:
 - demonstrava insubordinação recorrente;
@@ -17,7 +21,7 @@ Em determinado confronto, rompeu com seu exército e mudou de lado. Não foi sim
 ## Ambiguidade moral que deve ser preservada
 
 Não estabelecer de antemão que ele é inocente, vítima de uma conspiração ou um monstro sem motivo. O histórico deve permitir versões conflitantes entre:
-- o próprio protagonista;
+- o próprio Kylle;
 - antigos companheiros;
 - oficiais que o comandavam;
 - pessoas que sofreram as consequências de suas ações;
@@ -27,7 +31,6 @@ Essas versões podem divergir porque os personagens têm memória, informação 
 
 ## Campos ainda pendentes
 
-- Nome:
 - Idade:
 - Aparência:
 - Origem social e geográfica:
@@ -44,4 +47,4 @@ Essas versões podem divergir porque os personagens têm memória, informação 
 
 ## Limites de agência
 
-O mestre não decide pensamentos, falas, intenções ou ações do protagonista. O mestre apresenta o mundo, consequências observáveis e respostas dos NPCs. O jogador decide como o protagonista reage.
+O mestre não decide pensamentos, falas, intenções ou ações de Kylle. O mestre apresenta o mundo, consequências observáveis e respostas dos NPCs. O jogador decide como Kylle reage.
