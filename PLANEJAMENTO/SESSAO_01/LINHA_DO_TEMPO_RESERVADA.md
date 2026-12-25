@@ -14,8 +14,10 @@ A linha do tempo abaixo é a referência interna. Os personagens só conhecem pa
 - **Ano 5, Chuvas:** a guarnição recebe mensagens contraditórias sobre retirada.
 - **Ano 5, Brotação:** o auditor real Caldus Eren chega a Forte Karsen para verificar os registros.
 - **Ano 5, Brotação, dia 23:** a Coroa autoriza a Operação Fio de Cinza, com rota preliminar pela Estação de Sal Negro.
-- **Ano 5, Sol Alto:** a Estação de Sal Negro deixa de responder; dois inspetores são enviados e não regressam.
-- **Ano 5, Colheita, dia 8:** o grupo de Edrik Sorn consolida o controle da estação.
+- **Ano 5, Sol Alto, dia 18:** Edrik Sorn e seu grupo assumem o controle da Estação de Sal Negro e interrompem a retransmissão regular.
+- **Ano 5, Sol Alto, dia 20:** dois inspetores são enviados para verificar a estação.
+- **Ano 5, Sol Alto, dia 28:** os inspetores são retidos por Sorn.
+- **Ano 5, Colheita, dia 8:** Sorn consolida o controle da estação.
 - **Ano 5, Colheita, dia 11:** uma patrulha de Vardênia tenta entrar na estação e é detida.
 - **Ano 5, Vindima, dia 28:** a Companhia dos Mortos recebe ordem de preparar a primeira etapa da operação.
 - **Ano 5, Brumas, dia 12:** o protagonista recebe a oferta de comutação na Casa de Custódia de Pedra Fria.
