@@ -4,7 +4,7 @@
 
 ## Estado no momento de referência
 
-Edrik Sorn mantém o controle do pátio e da sala de registros. Os inspetores Rovan Pell e Tessa Vale estão vivos e retidos separadamente. Os trabalhadores civis evitam tomar partido abertamente. O antigo responsável, Lysa Arvenn, tenta preservar sua própria segurança.
+Edrik Sorn mantém o controle do pátio e da sala de registros. Os inspetores Rovan Pell e Tessa Vale estão vivos e retidos separadamente. A patrulha de Vardênia — cabo Jast Merrow e soldados Ilven Ro e Pera Doss — está desarmada e sob guarda em alojamento diferente. Os trabalhadores civis Noll e Sera Venn evitam tomar partido abertamente. Lysa Arvenn, antiga responsável pela estação, tenta preservar sua própria segurança.
 
 ## Reações condicionais
 
@@ -28,6 +28,9 @@ Sorn pode redistribuir vigias, buscar suprimentos ou tentar contato com a aldeia
 
 ### Se os inspetores forem libertados
 Rovan e Tessa não necessariamente concordam sobre o que fazer com os registros. Ambos têm motivos para retornar, mas podem discordar sobre o risco e a forma de transportar as provas.
+
+### Se a patrulha for libertada
+Jast quer regressar com seus soldados e relatar a tentativa de entrada. Ilven está ansioso para sair; Pera pode fornecer um relato mais detalhado sobre a abordagem inicial. Nenhum deles sabe o que aconteceu com os inspetores antes de sua própria captura.
 
 ## Limite de informação
 
