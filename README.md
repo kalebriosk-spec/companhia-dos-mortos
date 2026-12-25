@@ -6,9 +6,9 @@ Arquivo canônico e operacional da campanha de RPG *Companhia dos Mortos*.
 
 ## Premissa
 
-Um antigo soldado foi condenado por traição depois de anos de insubordinação e violência dentro do próprio exército. Durante uma batalha, rompeu com suas forças e mudou de lado — não por um plano cuidadosamente preparado, mas porque deixou de aceitar ser controlado. Foi capturado e condenado.
+Um antigo soldado foi condenado por traição depois de anos de insubordinação e violência dentro do próprio exército. Durante uma batalha, rompeu com suas forças e mudou de lado. O motivo íntimo dessa decisão permanece sob controle do jogador. Foi capturado e condenado.
 
-A Coroa oferece a certos condenados uma alternativa à execução: servir numa companhia militar destinada a missões de altíssimo risco. A liberdade é a recompensa prometida pelo cumprimento do serviço estipulado.
+A Coroa oferece a certos condenados uma alternativa à execução: servir numa companhia militar destinada a uma operação de risco extremo. A liberdade é a recompensa prometida pelo cumprimento dos critérios formais da operação.
 
 A companhia é conhecida como **Companhia dos Mortos**.
 
@@ -28,11 +28,12 @@ A companhia é conhecida como **Companhia dos Mortos**.
 - `MUNDO/`: geografia, política, instituições, história e contexto.
 - `PERSONAGENS/`: protagonista e NPCs.
 - `SISTEMA/`: regras leves de resolução e procedimentos.
-- `PLANEJAMENTO/`: preparação sigilosa do mestre, incluindo sessões e contingências.
+- `MESTRE/`: protocolos de causalidade, narração e estado vivo.
+- `PLANEJAMENTO/`: preparação sigilosa do mestre, incluindo a primeira sessão e suas contingências.
 - `HISTORICO/`: registro do que efetivamente aconteceu em jogo.
 
 ## Estado atual
 
-**Pré-produção.** Nenhuma sessão foi iniciada. Elementos ainda não definidos estão marcados como pendentes ou em desenvolvimento.
+**Pré-produção.** Nenhuma sessão foi iniciada. A fundação do cenário e a preparação reservada da primeira sessão estão em desenvolvimento. Não há planejamento detalhado das sessões futuras.
 
-Consulte `CANONE/ESTADO_DO_PROJETO.md` para distinguir fatos confirmados, decisões de bastidor e questões em aberto.
+Os documentos de bastidores não são leitura obrigatória do jogador. Toda informação necessária será apresentada na conversa, quando o protagonista puder conhecê-la.
