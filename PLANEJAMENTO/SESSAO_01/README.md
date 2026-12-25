@@ -1,6 +1,6 @@
 # Sessão 01 — preparação reservada
 
-**Status: PREPARAÇÃO CONCLUÍDA. Aguardando apenas o nome do protagonista e autorização do jogador para iniciar.**
+**Status: PREPARAÇÃO CONCLUÍDA. Protagonista nomeado; aguardando autorização do jogador para iniciar.**
 
 ## Entregáveis concluídos
 
@@ -18,10 +18,11 @@
 - [x] Estado inicial de recursos, equipamentos e ferimentos.
 - [x] Verificação de continuidade e causalidade.
 - [x] Mecânica central simples, sem subsistemas desnecessários.
+- [x] Nome do protagonista: Kylle Kharius.
 
 ## Dados ainda sob controle do jogador
 
-O nome do protagonista é o único dado necessário antes da primeira cena. Idade, aparência, estilo de combate, origem pessoal e outros detalhes podem ser definidos pelo jogador durante a criação ou ao longo da própria sessão.
+Idade, aparência, estilo de combate, origem pessoal e outros detalhes podem ser definidos pelo jogador durante a criação ou ao longo da própria sessão. Não inventar esses dados.
 
 ## Regra de preparação
 
@@ -29,8 +30,8 @@ Preparar o suficiente para responder com consistência às escolhas plausíveis,
 
 ## Controle de revelação
 
-Este diretório contém material reservado ao mestre. Não apresentar ao jogador detalhes que o protagonista ainda não teria como conhecer.
+Este diretório contém material reservado ao mestre. Não apresentar ao jogador detalhes que Kylle ainda não teria como conhecer.
 
 ## Início
 
-Não iniciar o RPG até receber o nome do protagonista e autorização explícita do jogador.
+Aguardar autorização explícita do jogador antes de abrir a primeira cena.
