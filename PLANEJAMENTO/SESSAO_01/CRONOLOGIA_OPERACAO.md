@@ -9,8 +9,10 @@
 - Um grupo reduzido permaneceu no forte para guardar arquivos e equipamento enquanto aguardava uma ordem formal de retirada.
 - O apoio logístico diminuiu e a comunicação tornou-se irregular.
 - Os registros de abastecimento passaram a apresentar discrepâncias.
-- Uma equipe de inspeção foi enviada para verificar a situação, mas não regressou.
-- A Coroa autorizou uma operação penal limitada para recuperar pessoas e documentos sem mobilizar tropas regulares.
+- Uma equipe de inspeção foi enviada para verificar a situação do forte, mas não regressou.
+- A Coroa autorizou a Operação Fio de Cinza, com uma rota preliminar que passa pela Estação de Sal Negro antes de seguir para Forte Karsen.
+- A Estação de Sal Negro deixou de responder e uma segunda equipe de inspeção foi enviada para verificar o problema.
+- A Companhia dos Mortos recebeu ordem de iniciar a operação pela estação, recuperar os inspetores e avaliar a rota.
 
 ## Dependências
 
