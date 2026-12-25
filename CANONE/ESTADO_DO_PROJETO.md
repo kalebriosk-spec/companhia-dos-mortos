@@ -3,7 +3,7 @@
 ## Estado geral
 
 - Projeto: **Companhia dos Mortos**
-- Fase: **Sessão 01 em andamento**
+- Fase: **Sessão 01 em andamento; Kylle formalmente incorporado**
 - Sessões iniciadas: 1
 - Protagonista: **Kylle Kharius**, antigo soldado condenado por traição
 - Ambientação: fantasia sombria em Vardênia e no continente de Ordel
@@ -46,8 +46,10 @@ Os detalhes de bastidores e os segredos associados permanecem reservados até qu
 - O objetivo inclui localizar e retirar cinco pessoas desaparecidas na região da Estação de Sal Negro e as 21 pessoas registradas em Forte Karsen, além de recuperar documentos especificados.
 - Kylle perguntou especificamente o que deveria fazer com os 21 em Karsen. Foi informado que deve organizar a retirada para território seguro, registrar recusas livres e comprovar impossibilidades materiais.
 - Kylle declarou: **"Aceito."**
-- A aceitação verbal foi registrada na cena. Deren apresentou o instrumento para assinatura.
-- **A assinatura física ainda não foi narrada.** A formalização permanece pendente até o jogador decidir como Kylle procede.
+- Kylle assinou o instrumento de comutação diante de Elira Voss e do escrivão Deren.
+- Elira confirmou a formalização: a execução foi comutada sob condição, e a custódia será transferida à Companhia dos Mortos.
+- Odran Kest informou que o próximo passo é a apresentação à tenente Sava Renn.
+- A incorporação jurídica está formalizada; a transferência física e integração à unidade ainda estão em andamento.
 
 ## Dados do protagonista sob controle do jogador
 
