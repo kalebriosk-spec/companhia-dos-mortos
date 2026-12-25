@@ -11,8 +11,10 @@
 - Os registros de abastecimento passaram a apresentar discrepâncias.
 - Em Brotação, Caldus Eren chegou a Forte Karsen para auditar registros e efetivo.
 - Em Brotação, dia 23, a Coroa autorizou a Operação Fio de Cinza, com uma rota preliminar que passa pela Estação de Sal Negro antes de seguir para Forte Karsen.
-- Durante Sol Alto, a Estação de Sal Negro deixou de responder e dois inspetores foram enviados para verificar o problema.
-- Em Colheita, dia 8, o grupo de Edrik Sorn consolidou o controle efetivo da estação; os inspetores não haviam regressado.
+- Em Sol Alto, dia 18, Edrik Sorn e seu grupo assumiram o controle da Estação de Sal Negro e interromperam a retransmissão regular.
+- Em Sol Alto, dia 20, dois inspetores foram enviados para verificar a estação.
+- Em Sol Alto, dia 28, os inspetores foram retidos por Sorn.
+- Em Colheita, dia 8, Sorn consolidou o controle efetivo da estação.
 - Em Colheita, dia 11, uma patrulha de Vardênia tentou entrar na estação e foi detida.
 - Em Vindima, dia 28, a Companhia dos Mortos recebeu ordem de preparar a operação pela estação, recuperar os inspetores e avaliar a rota.
 - Em Brumas, dia 12, a oferta de comutação é apresentada ao protagonista.
