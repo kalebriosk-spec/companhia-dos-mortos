@@ -12,6 +12,12 @@ A operação foi classificada como de risco extremo porque exige deslocamento po
 
 Localizar e retirar um pequeno grupo de funcionários e militares de Vardênia isolados no antigo posto de **Forte Karsen**, recuperar os documentos oficiais sob sua custódia e regressar a território sob controle seguro da Coroa.
 
+## Primeira etapa: Estação de Sal Negro
+
+A Estação de Sal Negro é um ponto de passagem e comunicação na rota prevista para Forte Karsen. Ela deixou de responder e uma equipe de inspeção enviada para verificar o problema não regressou.
+
+Verificar a estação, localizar os inspetores e recuperar registros relevantes é a primeira etapa conhecida da Operação Fio de Cinza. Não constitui uma missão independente nem altera o critério de liberdade. As informações obtidas ali podem confirmar, corrigir ou invalidar partes do plano de rota.
+
 ## Contexto
 
 Forte Karsen é uma antiga posição avançada, situada além de uma linha de controle cuja situação permaneceu ambígua após o armistício. A Coroa afirma que a guarnição foi dissolvida. Na prática, um pequeno grupo permaneceu no local por ordem de um oficial regional, sem apoio regular e com comunicação irregular.
@@ -27,7 +33,8 @@ Isso não torna a operação simples. A unidade precisa de pessoal, suprimentos,
 ## Etapas possíveis
 
 As etapas não são uma sequência obrigatória:
-- obter informação atualizada e estabelecer uma rota;
+- verificar a Estação de Sal Negro e obter informação atualizada;
+- estabelecer ou rever a rota;
 - atravessar áreas de controle incerto;
 - resolver obstáculos logísticos e políticos;
 - localizar o posto e avaliar a situação real;
@@ -35,7 +42,7 @@ As etapas não são uma sequência obrigatória:
 - retirar pessoas e documentos;
 - regressar e apresentar provas do cumprimento.
 
-A ordem pode mudar conforme as decisões do protagonista e as condições no terreno.
+A ordem pode mudar conforme as decisões do protagonista e as condições no terreno. Se a estação se tornar inacessível ou irrelevante, o comando poderá avaliar outra rota, desde que exista fundamento e recursos.
 
 ## O que a Coroa não sabe com certeza
 
