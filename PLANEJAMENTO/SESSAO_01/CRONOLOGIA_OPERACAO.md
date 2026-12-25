@@ -5,14 +5,17 @@
 ## Antes da campanha
 
 - Durante a Guerra das Duas Margens, Forte Karsen serviu como posto avançado de Vardênia.
-- O armistício alterou a situação política da região, mas não resolveu o destino de todos os efetivos e depósitos.
+- No início do Ano 5, o armistício alterou a situação política da região, mas não resolveu o destino de todos os efetivos e depósitos.
 - Um grupo reduzido permaneceu no forte para guardar arquivos e equipamento enquanto aguardava uma ordem formal de retirada.
 - O apoio logístico diminuiu e a comunicação tornou-se irregular.
 - Os registros de abastecimento passaram a apresentar discrepâncias.
-- Uma equipe de inspeção foi enviada para verificar a situação do forte, mas não regressou.
-- A Coroa autorizou a Operação Fio de Cinza, com uma rota preliminar que passa pela Estação de Sal Negro antes de seguir para Forte Karsen.
-- A Estação de Sal Negro deixou de responder e uma segunda equipe de inspeção foi enviada para verificar o problema.
-- A Companhia dos Mortos recebeu ordem de iniciar a operação pela estação, recuperar os inspetores e avaliar a rota.
+- Em Brotação, dia 16, uma equipe de inspeção foi enviada para verificar a situação do forte, mas não regressou.
+- Em Brotação, dia 23, a Coroa autorizou a Operação Fio de Cinza, com uma rota preliminar que passa pela Estação de Sal Negro antes de seguir para Forte Karsen.
+- Durante Sol Alto, a Estação de Sal Negro deixou de responder e uma segunda equipe de inspeção foi enviada para verificar o problema.
+- Em Colheita, dia 8, o grupo de Edrik Sorn assumiu controle efetivo da estação.
+- Em Colheita, dia 11, uma patrulha de Vardênia tentou entrar na estação e foi detida.
+- Em Vindima, dia 28, a Companhia dos Mortos recebeu ordem de preparar a operação pela estação, recuperar os inspetores e avaliar a rota.
+- Em Brumas, dia 12, a oferta de comutação é apresentada ao protagonista.
 
 ## Dependências
 
