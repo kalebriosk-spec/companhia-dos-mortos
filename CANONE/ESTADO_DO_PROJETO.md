@@ -3,9 +3,9 @@
 ## Estado geral
 
 - Projeto: **Companhia dos Mortos**
-- Fase: preparação concluída; aguardando início
+- Fase: preparação concluída; aguardando autorização para iniciar
 - Sessões jogadas: nenhuma
-- Protagonista: antigo soldado condenado por traição; identidade e dados pessoais permanecem sob controle do jogador
+- Protagonista: **Kylle Kharius**, antigo soldado condenado por traição; demais dados pessoais permanecem sob controle do jogador
 - Ambientação: fantasia sombria em Vardênia e no continente de Ordel
 - Tom: sério, brutal e imprevisível
 - Duração pretendida: 5–15 sessões
@@ -14,16 +14,17 @@
 
 ## Fatos confirmados pelo jogador
 
-1. O protagonista serviu num exército regular.
-2. Era insubordinado, altamente violento e frequentemente precisava ser contido durante as batalhas.
-3. Em determinado confronto, rompeu com seu exército e mudou de lado.
-4. Foi capturado e condenado.
-5. O jogador não definiu a motivação íntima da mudança de lado; esse dado permanece sob controle dele.
-6. A campanha parte da premissa de que condenados podem receber liberdade em troca de uma missão de risco extremo.
-7. O nome da companhia é **Companhia dos Mortos**.
-8. O jogador delegou ao mestre a escolha da natureza da missão e das condições exatas de liberdade.
-9. O planejamento deve ser preparado antes da primeira sessão, sem transformar o resultado num roteiro obrigatório.
-10. O jogador não quer ler documentos que revelem surpresas; informações necessárias devem ser apresentadas na conversa, no momento adequado.
+1. O protagonista se chama **Kylle Kharius**.
+2. Serviu num exército regular.
+3. Era insubordinado, altamente violento e frequentemente precisava ser contido durante as batalhas.
+4. Em determinado confronto, rompeu com seu exército e mudou de lado.
+5. Foi capturado e condenado.
+6. O jogador não definiu a motivação íntima da mudança de lado; esse dado permanece sob controle dele.
+7. A campanha parte da premissa de que condenados podem receber liberdade em troca de uma missão de risco extremo.
+8. O nome da companhia é **Companhia dos Mortos**.
+9. O jogador delegou ao mestre a escolha da natureza da missão e das condições exatas de liberdade.
+10. O planejamento deve ser preparado antes da primeira sessão, sem transformar o resultado num roteiro obrigatório.
+11. O jogador não quer ler documentos que revelem surpresas; informações necessárias devem ser apresentadas na conversa, no momento adequado.
 
 ## Fundação definida nos bastidores
 
@@ -36,11 +37,10 @@
 - Primeira etapa operacional: Estação de Sal Negro.
 - Destino central da operação: Forte Karsen.
 
-Os detalhes de bastidores e os segredos associados permanecem reservados até que o protagonista possa conhecê-los.
+Os detalhes de bastidores e os segredos associados permanecem reservados até que Kylle possa conhecê-los.
 
 ## Dados do protagonista que permanecem sob controle do jogador
 
-- nome;
 - idade;
 - aparência;
 - origem pessoal;
@@ -71,4 +71,4 @@ Todo documento deve deixar claro a qual categoria pertence cada informação:
 
 A preparação da Sessão 01 está concluída: cenário, instituições, cadeia de comando, personagens, situação da missão, contrato, logística, cronologia, contingências, regras leves e auditoria de consistência estão documentados.
 
-Nenhuma sessão foi iniciada. O único dado necessário para abrir a primeira cena é o nome do protagonista; os demais detalhes pessoais podem ser definidos pelo jogador no momento apropriado.
+O protagonista agora tem nome: Kylle Kharius. Nenhuma sessão foi iniciada; aguarda-se autorização explícita do jogador para abrir a primeira cena.
