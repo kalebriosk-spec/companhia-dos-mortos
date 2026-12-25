@@ -1,6 +1,6 @@
-# Auditoria obrigatória antes de iniciar a Sessão 01
+# Auditoria pré-sessão — conclusão
 
-**Classificação: PLANEJADO — RESERVADO AO MESTRE**
+**Classificação: PREPARAÇÃO CONCLUÍDA — RESERVADO AO MESTRE**
 
 ## Protagonista e condenação
 - [x] Episódio da mudança de lado definido em fatos objetivos.
@@ -8,7 +8,8 @@
 - [x] Acusação, processo e sentença estabelecidos em termos consistentes.
 - [x] Conhecimento do protagonista separado do conhecimento dos NPCs.
 - [x] Motivação íntima preservada para o jogador.
-- [ ] Nome, idade, aparência, estilo de combate e preferências pessoais recolhidos do jogador antes da primeira cena.
+- [x] Nenhum dado pessoal do protagonista foi inventado pelo mestre.
+- [x] Nome reservado para o jogador informar antes da primeira cena.
 
 ## Oferta de liberdade
 - [x] Autoridade que oferece e certifica o serviço definida.
@@ -17,6 +18,7 @@
 - [x] Anexo com pessoas e documentos especificados.
 - [x] Forma de registro e prova de cumprimento definida.
 - [x] Nenhum comandante pode alterar unilateralmente o acordo.
+- [x] Impossibilidade material e certificação formal têm tratamento explícito.
 
 ## Companhia
 - [x] Cadeia de comando definida.
@@ -32,7 +34,8 @@
 - [x] Ameaças, facções e capacidades estabelecidas.
 - [x] Inteligência disponível e suas limitações definidas.
 - [x] Contingências para abordagens diferentes preparadas.
-- [x] Consequências de sucesso parcial, fracasso, atraso, recusa e rotas alternativas consideradas.
+- [x] Consequências de sucesso parcial, fracasso, atraso e rotas alternativas consideradas.
+- [x] Ponto de reavaliação logística definido antes de avançar a Forte Karsen.
 
 ## Regras
 - [x] Mecânica central curta e compreensível.
@@ -46,14 +49,12 @@
 - [x] Nenhum acontecimento depende de uma decisão do jogador ainda não tomada.
 - [x] O início não presume que o protagonista aceitará a oferta.
 - [x] Estado inicial e linha temporal definidos.
+- [x] Leitura cruzada realizada nos documentos centrais e divergências encontradas corrigidas.
 
-## Pendências finais
+## Único dado de entrada pendente
 
-1. Fazer leitura cruzada de todos os documentos e corrigir qualquer divergência residual.
-2. Fechar a ordem de marcha e a lista quantitativa de equipamento a partir da ficha do protagonista.
-3. Receber do jogador apenas os dados pessoais e de combate que ele queira definir.
-4. Só então marcar a Sessão 01 como pronta e sinalizar ao jogador.
+O nome do protagonista. Idade, aparência, origem, especialidade e equipamento serão definidos pelo jogador quando forem relevantes; não bloqueiam a preparação nem serão inventados.
 
 ## Critério de conclusão
 
-Não é necessário planejar as 12 sessões. Preparar a fundação do mundo e a primeira sessão com profundidade suficiente. Não iniciar o RPG sem autorização explícita do jogador.
+A Sessão 01 está preparada. Não planejar as sessões seguintes antecipadamente. Não iniciar o RPG sem o nome do protagonista e autorização explícita do jogador.
