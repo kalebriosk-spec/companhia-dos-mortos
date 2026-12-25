@@ -2,51 +2,58 @@
 
 **Classificação: PLANEJADO — RESERVADO AO MESTRE**
 
-A sessão só está pronta quando todos os pontos abaixo estiverem resolvidos nos documentos reservados.
-
 ## Protagonista e condenação
-- [ ] Episódio da mudança de lado definido em detalhes consistentes.
-- [ ] Motivo imediato, contexto militar e sequência da captura definidos.
-- [ ] Acusação, processo, provas e sentença definidos.
-- [ ] Pontos conhecidos pelo protagonista separados dos fatos que ele desconhece.
-- [ ] Campos pessoais ainda não fornecidos pelo jogador tratados sem usurpar sua agência.
+- [x] Episódio da mudança de lado definido em fatos objetivos.
+- [x] Contexto militar, batalha, captura e testemunhas definidos.
+- [x] Acusação, processo e sentença estabelecidos em termos consistentes.
+- [x] Conhecimento do protagonista separado do conhecimento dos NPCs.
+- [x] Motivação íntima preservada para o jogador.
+- [ ] Nome, idade, aparência, estilo de combate e preferências pessoais recolhidos do jogador antes da primeira cena.
 
 ## Oferta de liberdade
-- [ ] Autoridade que pode oferecer e certificar o serviço definida.
-- [ ] Termos, duração ou critério de conclusão definidos.
-- [ ] Condições de cumprimento, sanções e direitos definidos.
-- [ ] Forma de registro e prova de cumprimento definida.
-- [ ] Nenhum comandante pode alterar unilateralmente o acordo sem base.
+- [x] Autoridade que oferece e certifica o serviço definida.
+- [x] Operação única e critério verificável de conclusão definidos.
+- [x] Condições de cumprimento, sanções e direitos definidos.
+- [x] Anexo com pessoas e documentos especificados.
+- [x] Forma de registro e prova de cumprimento definida.
+- [x] Nenhum comandante pode alterar unilateralmente o acordo.
 
 ## Companhia
-- [ ] Cadeia de comando definida.
-- [ ] Efetivo plausível e funções de apoio definidos.
-- [ ] NPCs presentes com objetivos, recursos, limites e conhecimento.
-- [ ] Rotina e disciplina definidas.
-- [ ] Relações iniciais e tensões fundamentadas.
+- [x] Cadeia de comando definida.
+- [x] Efetivo plausível e funções de apoio definidos.
+- [x] NPCs da abertura e do primeiro destacamento definidos com objetivos, recursos, limites e conhecimento.
+- [x] Rotina e disciplina definidas.
+- [x] Tensões iniciais fundamentadas sem impor relações predeterminadas ao protagonista.
 
 ## Primeira operação
-- [ ] Objetivo declarado e motivo da operação definidos.
-- [ ] Local, distâncias, rotas, clima e tempo definidos.
-- [ ] Recursos, equipamento, transporte e abastecimento definidos.
-- [ ] Ameaças e capacidades estabelecidas.
-- [ ] Inteligência disponível e suas limitações definidas.
-- [ ] Contingências para abordagens diferentes preparadas.
-- [ ] Consequências de sucesso parcial, fracasso, atraso e recusa consideradas.
+- [x] Objetivo global e primeira etapa definidos.
+- [x] Local, distâncias, rotas, clima e tempo definidos.
+- [x] Recursos, equipamento, transporte e abastecimento definidos em nível operacional.
+- [x] Ameaças, facções e capacidades estabelecidas.
+- [x] Inteligência disponível e suas limitações definidas.
+- [x] Contingências para abordagens diferentes preparadas.
+- [x] Consequências de sucesso parcial, fracasso, atraso, recusa e rotas alternativas consideradas.
 
 ## Regras
-- [ ] Mecânica central curta e compreensível.
-- [ ] Procedimento para combate e ferimentos definido.
-- [ ] Jogador mantém as próprias rolagens e decisões.
-- [ ] Nenhuma mecânica exige consulta constante a tabelas extensas.
+- [x] Mecânica central curta e compreensível.
+- [x] Procedimento para combate e ferimentos definido.
+- [x] Jogador mantém as próprias rolagens e decisões.
+- [x] Nenhuma mecânica exige consulta constante a tabelas extensas.
 
 ## Continuidade
-- [ ] Nomes, datas, distâncias e hierarquias consistentes entre arquivos.
-- [ ] Nenhum segredo é apresentado como conhecimento do protagonista.
-- [ ] Nenhum acontecimento depende de uma decisão do jogador ainda não tomada.
-- [ ] O início não presume que o protagonista aceitará a oferta.
-- [ ] Estado inicial pronto para ser registrado antes da primeira cena.
+- [x] Nomes, datas, distâncias e hierarquias principais registrados.
+- [x] Segredos separados do conhecimento do protagonista.
+- [x] Nenhum acontecimento depende de uma decisão do jogador ainda não tomada.
+- [x] O início não presume que o protagonista aceitará a oferta.
+- [x] Estado inicial e linha temporal definidos.
+
+## Pendências finais
+
+1. Fazer leitura cruzada de todos os documentos e corrigir qualquer divergência residual.
+2. Fechar a ordem de marcha e a lista quantitativa de equipamento a partir da ficha do protagonista.
+3. Receber do jogador apenas os dados pessoais e de combate que ele queira definir.
+4. Só então marcar a Sessão 01 como pronta e sinalizar ao jogador.
 
 ## Critério de conclusão
 
-Só sinalizar ao jogador que o planejamento está pronto quando todos os itens críticos estiverem resolvidos. Não é necessário planejar as 12 sessões: preparar a fundação do mundo e a primeira sessão com profundidade suficiente.
+Não é necessário planejar as 12 sessões. Preparar a fundação do mundo e a primeira sessão com profundidade suficiente. Não iniciar o RPG sem autorização explícita do jogador.
