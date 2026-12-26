@@ -70,3 +70,7 @@ Ao terminar cada sessão:
 - atualizar relações e agendas;
 - comparar o que aconteceu com o planejamento;
 - nunca reescrever o plano antigo para fingir que o resultado era inevitável.
+
+## 10. Desigualdade de poder e consequências
+
+Consultar [perigos](AMEACAS.md) e [fichas](FICHAS_NPCS.md) antes de mover um agente. Há conflitos que excedem o alcance de um combatente ou mesmo de todo o destacamento. Comunicar sinais perceptíveis e parar na possibilidade de reação. Uma escolha cruel pode ser deliberada e sem remorso. Manter intenção, limites e disposição ao risco de cada agente. Sem imunidade para figuras centrais, aliados, antagonistas ou protagonistas, sem cota de baixas e sem negar o resultado de uma vitória legítima. Registrar efeito da perda sobre sobreviventes, logística, provas e transmissão de notícias.

@@ -49,3 +49,7 @@ Não criar uma criatura com poderes novos no instante em que ela aparece. Se for
 ## Uso na primeira sessão
 
 Não há fenômeno sobrenatural confirmado na Casa de Custódia de Pedra Fria ou na Estação de Sal Negro no estado inicial. Rumores podem existir, mas não devem ser usados para transformar uma situação humana em mistério sobrenatural sem evidência.
+
+## Bestiário reservado e diferença de escala
+
+Consultar [fichas de criaturas](../MESTRE/FICHAS_NPCS.md) e [territórios e consequências](../MESTRE/AMEACAS.md). Há seres vivos, manifestações locais e catástrofes fora da escala de um combate humano. Aplicar o alcance e os custos inscritos em cada ficha. O fato de possuir uma descrição completa não estabelece encontro ou relação com qualquer ocorrência investigada.

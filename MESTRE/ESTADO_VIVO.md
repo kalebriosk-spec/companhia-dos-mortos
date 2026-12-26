@@ -43,3 +43,7 @@ Agentes continuam agindo quando o protagonista não está presente, desde que te
 - Forte Karsen: guarnição isolada, recursos em declínio.
 - Autoridades de Vardênia: aguardam resultado da operação autorizada.
 - Autoridades de Arven: sem conhecimento confirmado da oferta ou da expedição no momento de abertura.
+
+## Continuidade após a abertura · Brumas 13, 06h26
+
+A referência inicial acima é histórica. Usar [retomada](../PLANEJAMENTO/SESSOES_02_A_04.md), [dossiês individuais](FICHAS_NPCS.md) e [agenda e riscos](AMEACAS.md). Os agentes fora de cena avançam conforme o tempo do mundo, seus recursos e o que efetivamente lhes chegou. Registrar deslocamentos, incapacidades, sucessão de funções, luto e notícias em trânsito. Não transformar uma ameaça preparada ou um nome no Anexo A em encontro ou morte consumados.
