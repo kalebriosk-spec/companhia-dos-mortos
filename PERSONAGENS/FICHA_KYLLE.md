@@ -51,3 +51,6 @@ Cabelos pretos longos e desgrenhados, olhos escuros, cicatrizes no rosto, manto 
 | Dia 13 de Brumas, estrada para Sal Negro, cerca de 06h51 | Primeiro confronto sobrenatural: teste de SAN 12 contra CD 16 (−4 SAN); sem dano físico ou custo de estamina; Arsy intacta | 20 | 15 | 9 | 0 | 0 |
 
 [Regras de mesa](../SISTEMA/REGRAS_DE_MESA.md)
+
+takayanagi katsuya
+
