@@ -34,6 +34,6 @@ A companhia é conhecida como **Companhia dos Mortos**.
 
 ## Estado atual
 
-**Fundação e preparação da Sessão 01 concluídas.** Nenhuma sessão foi iniciada. A campanha está pronta para começar depois que o jogador fornecer o nome do protagonista. Idade, aparência, estilo de combate e detalhes pessoais serão definidos pelo jogador no momento apropriado.
+A campanha de Kylle está em andamento. O GitHub é a referência principal para continuidade e preparação. O arquivo `PLANEJAMENTO/SESSOES_02_A_04.md` reúne os 61 registros migrados do Airtable em 26/12/2026. A cópia no Airtable permanece como registro da migração.
 
-Não há planejamento detalhado das sessões futuras. Os documentos de bastidores não são leitura obrigatória do jogador. Toda informação necessária será apresentada na conversa, quando o protagonista puder conhecê-la.
+Os documentos de planejamento contêm spoilers. O mestre apresenta as informações em jogo quando o personagem puder conhecê-las.
