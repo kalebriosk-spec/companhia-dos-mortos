@@ -3,13 +3,13 @@
 **Moonshine Killers** · Companhia dos Mortos · Combatente sem patente  
 Antigo soldado de Vardênia, condenado por traição militar. A motivação pertence ao jogador.
 
-## Estado na carvoaria · 06h25
+## Estado após o encontro na estrada · aproximadamente 06h51
 
 | Reserva | Atual | Máximo | Limiar |
 |---|---:|---:|---|
 | Vida | 20 | 20 | 10 ou menos, −1 físico |
 | Estamina | 15 | 15 | 0, exausto |
-| Sanidade | 13 | 13 | 6 ou menos, −1 em concentração e vigílias |
+| Sanidade | 9 | 13 | 6 ou menos, −1 em concentração e vigílias |
 | Mana | 0 | 0 | Limiar fechado |
 
 Sem lesão ativa registrada. Cicatrizes faciais antigas sem penalidade. Reservas iniciais integrais na conversão, sem debitar treinos retroativamente. Marcas 0. Nenhuma prática aprendida.
@@ -39,7 +39,7 @@ Sem treino adicional, luta corporal +2, esquiva comum +3, vigilância +1, invest
 
 ## Pertences e aparência
 
-Falchion em posse confirmada pela cena da estrada. Impacto armado comum 6 antes de margem e proteção. Cota de couro usada (proteção leve 1 se vestida e cobrindo o local), espada antiga enferrujada e livro *Os Aventureiros Stark contra o Vilão Akino* constam dos pertences. Carga exata em mãos e dinheiro não confirmados.
+Falchion em posse confirmada pela cena da estrada. Dano de Arsy: 1d8 + 2 em teste desde a segunda ação ofensiva do primeiro confronto sobrenatural; o primeiro golpe conserva o dano fixo 6. Margem e proteção seguem as regras da mesa. Cota de couro usada (proteção leve 1 se vestida e cobrindo o local), espada antiga enferrujada e livro *Os Aventureiros Stark contra o Vilão Akino* constam dos pertences. Carga exata em mãos e dinheiro não confirmados.
 
 Cabelos pretos longos e desgrenhados, olhos escuros, cicatrizes no rosto, manto de pele azul-escura e roupas pretas com ornamentos bronzeados.
 
@@ -48,5 +48,6 @@ Cabelos pretos longos e desgrenhados, olhos escuros, cicatrizes no rosto, manto 
 | Momento | Evento | PV | PE | SAN | PM | Marcas |
 |---|---|---:|---:|---:|---:|---:|
 | Carvoaria, 06h25 | Entrada na versão 2.0 | 20 | 15 | 13 | 0 | 0 |
+| Dia 13 de Brumas, estrada para Sal Negro, cerca de 06h51 | Primeiro confronto sobrenatural: teste de SAN 12 contra CD 16 (−4 SAN); sem dano físico ou custo de estamina; Arsy intacta | 20 | 15 | 9 | 0 | 0 |
 
 [Regras de mesa](../SISTEMA/REGRAS_DE_MESA.md)
