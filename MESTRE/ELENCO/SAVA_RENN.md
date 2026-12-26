@@ -37,7 +37,7 @@ Voz controlada, vocabulário de campo. Permite objeção técnica e interrompe d
 
 > *“Se não der para voltar por aqui, onde devo procurar vocês?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -60,6 +60,27 @@ Voz controlada, vocabulário de campo. Permite objeção técnica e interrompe d
 | Orientação | Intelecto | 2 | 1d20 + 4 | Expansão |
 | Negociação | Determinação | 1 | 1d20 + 4 | Expansão |
 | Compostura | Determinação | 2 | 1d20 + 5 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +2 (DEF 12), aparo compatível +4 com o item (DEF 14). **Proteção** · 1, leve observada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+Uma só ficha para Sava Renn, chamada de Sara na conversa da carroça. A espada apareceu na estrada. Usar proteção leve onde a peça estiver confirmada.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada | visto | Espadas +4 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Ordem de regresso** · Golpe com espada, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 4 contra DEF ou reação. No acerto, 1d6 de dano físico. Se um companheiro precisar se retirar, o alvo fica em desequilíbrio quando tentar impedir essa retirada. A marca vale para uma tentativa e termina se a pessoa escolher permanecer. Em falha perde o custo e não aplica efeito.
+
+**Todos de volta** · Ação, 2 PE, uma vez por cena. Comando +6 contra CD 16 quando houver pressão. Até dois aliados que ouvem a ordem ganham Guarda contra o mesmo perigo anunciado se optarem por se retirar. A proteção acaba para quem escolher atacar. A ordem não movimenta ninguém. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Nome na chamada** · Reação, 1 PE, intervalo 1. Se um aliado que a ouve tiver de verificar SAN por horror, concede +1 circunstancial ao teste dele antes do dado. Não substitui a reação do aliado nem recupera SAN. Conta na cota de defesas.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

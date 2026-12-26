@@ -41,10 +41,24 @@ Um carreteiro reconhece o lamento do eixo que vendeu no verão e quer localizar 
 
 [Preparação original](../../PLANEJAMENTO/SESSOES_02_A_04.md)
 
+## Ações de campo · Mesa 2.1
+
+**Vigília involuntária · sem dano direto.** Não é um conjurador. Um único som retido na bolha funciona como recurso. Sem carga é silenciosa. Uma nova absorção válida substitui o registro, sem sobreposição. Só um evento sonoro por troca. A vibração do cristal avisa o observador antes da reprodução.
+
+| Efeito | Alvo e condição | Disputa e resposta |
+|---|---|---|
+| Voz emprestada | Uma superfície ligada ao gelo e um som real do degelo. Duração limitada à do som original. | Repetição automática. Só em disputa de nitidez contra um ruído concorrente, Eco +5 contra a fonte. Empate mistura os dois. Derrota deixa a cópia inaudível. Não rolar também a CD de reconhecimento pela mesma dúvida. |
+| Pausa roubada | Quem depende da mensagem naquele instante. Só uma interferência para a mesma mensagem. | Escuta CD 12. Sucesso distingue o eco. Empate gasta outra ação de comparação. Falha perde aquela comunicação até repetição direta ou mudança de meio. Sem perda de PV, PE ou SAN. |
+| Bolha à sombra | Ação de deslocamento sobre a mesma massa de gelo contínuo. Uma vez até mudar a luz. | Se houver disputa por alcançá-la, Flutuação +5 contra o teste pertinente. Vitória recua até a sombra adjacente, empate fica visível na borda, falha permite contato. Sem gelo contíguo não há fuga. |
+
+**Resposta observável.** O lado da superfície coberto de neve não vibra. Abafar a ligação interrompe o som enquanto durar. Derreter a bolha apaga o registro. DEF 13 só serve para acesso plausível a um suporte imóvel. Não há PV, alvo mental ou ataques físicos.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Marcar alvos, custo, efeito e próxima janela no registro abaixo.
+
 ## Continuidade em mesa
 
 | Hora e lugar | Gatilho e testemunha | Ação, custo e condição | Próxima iniciativa |
 |---|---|---|---|
 | Preparação | Sem encontro imposto | Sem consumo em jogo | Verificar habitat e condição |
 
-[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.0](../../SISTEMA/REGRAS_DE_MESA.md)
+[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.1](../../SISTEMA/REGRAS_DE_MESA.md)

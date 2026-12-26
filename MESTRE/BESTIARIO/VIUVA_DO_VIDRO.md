@@ -43,10 +43,24 @@ O desenho invertido pode identificar uma vidraça transferida de outra casa. Uma
 
 [Preparação original](../../PLANEJAMENTO/SESSOES_02_A_04.md)
 
+## Ações de campo · Mesa 2.1
+
+**A despedida · manifestação do Limiar.** Uma figura, uma vidraça e um gesto pendente. Marcar o gesto observado na troca T e resolver a cópia em T+1. A imagem não age como segundo combatente. Sem PE, PM ou dano físico. DEF 12 só para uma interação possível com a superfície, sem PV.
+
+| Efeito | Condição, prazo e alvos | Regra |
+|---|---|---|
+| Mão atrasada | A geada marca o vidro. Um observador faz um gesto visível. | A cópia ocupa a ação seguinte. Havendo dois gestos concorrentes e dúvida real, Reflexos +4 contra CD 12 para seguir o último. Empate conserva o primeiro. Falha perde os dois. Nenhuma fala ou ordem é copiada. |
+| Porta invertida | Uma imagem já copiada. Afeta somente quem se orienta por ela. Uma vez por mudança real de ângulo. | P + Observação CD 16 ou CD 12 em comparação conjunta. Vitória preserva a direção, empate exige mais uma ação, falha aplica Sem rumo até guia, saída ou interrupção da imagem. Sem deslocamento forçado. |
+| Aceno incompleto | Alguém começa a despedida mas é interrompido. Uma vez por ciclo. | Imitação +4 contra CD 12 apenas se houver dúvida se reteve o gesto. Sucesso deixa o início visível por outra troca, empate por um instante, falha apaga o traço. Um aceno completo válido encerra a cena sem disputa. |
+
+A luz não atravessa o remendo opaco. Cobrir o vidro suspende o ciclo e apaga o gesto pendente. Nenhuma cópia cobra SAN por repetição. Se o contexto for excepcionalmente perturbador, uma verificação de Compostura CD 12 pela fonte, ressalvada escalada nova.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Marcar alvos, custo, efeito e próxima janela no registro abaixo.
+
 ## Continuidade em mesa
 
 | Hora e lugar | Gatilho e testemunha | Ação, custo e condição | Próxima iniciativa |
 |---|---|---|---|
 | Preparação | Sem encontro imposto | Sem consumo em jogo | Verificar habitat e condição |
 
-[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.0](../../SISTEMA/REGRAS_DE_MESA.md)
+[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.1](../../SISTEMA/REGRAS_DE_MESA.md)

@@ -54,7 +54,7 @@ Os Banhos de Amora ficam num vale lateral das Terras Cinzentas, a 5 km do km 43 
 
 **Antes do risco.** Mostrar o fruto congelado sobre a brita e a poça fervilhando a um palmo dele, a mão que para no recorte do piso e as cavidades de corpos no gelo antigo. A diferença de escala é visível sem rolar. Quem estudar a galeria percebe o caminho de terra interrompido. Rastreio CD 12 sob pressão economiza um deslocamento até uma ilha fria existente. Uma falha mantém o caminho mais longo. Sem deslocamento retroativo da criatura.
 
-## Ficha de manifestação · Mesa 2.0
+## Ficha de manifestação · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -79,15 +79,33 @@ Os Banhos de Amora ficam num vale lateral das Terras Cinzentas, a 5 km do km 43 
 | Ação | Preço, sinal e resolução |
 |---|---|
 | Erguer-se | 2 PM e uma ação. As juntas acendem de baixo para cima. Fica móvel até o próximo amanhecer ou até zerar. Não causa dano nessa troca. |
-| Passo de procissão | Móvel. Escolhe uma faixa de piso visível e anuncia o gesto ocupando a ação. Na **ação seguinte** conclui sem mudar a faixa. Quem a abandonou está livre. Quem ainda está nela pode reagir contra F +6. Impacto esmagador 9 somente em vitória. A estatura impede aparo humano comum. Interromper ou desistir perde a preparação. |
-| Sede de verão | 1 PM, uma ação, um ser vivo sobre o mosaico. A sombra da vítima embranquece antes da ação e há oportunidade de defesa. V + Resistência CD 16. Em sucesso pleno nada perde. Empate custa 2 PE. Falha custa 4 PV por frio interno e 2 PE, restituindo 2 PM à criatura apenas se retirou PV. Nenhum custo passa abaixo de zero. Não soma dano de margem. |
-| Meio-dia | 5 PM, móvel. Gasta a primeira ação e o custo para aquecer todos os desenhos do pátio central, que ficam brancos. Na ação seguinte libera uma única onda ali. Há uma troca inteira para reagir. Quem permanecer no pátio enfrenta V + Resistência CD 20. Sucesso pleno evita o dano, empate custa 3 PE, falha custa 9 PV de calor, sem margem. A galeria fica fora. A descarga já paga ocorre mesmo se restarem 0 PM, salvo interrupção física da continuidade do piso. |
+| Passo de procissão | Móvel. Escolhe uma faixa de piso visível e anuncia o gesto ocupando a ação. Na **ação seguinte** conclui sem mudar a faixa. Quem a abandonou está livre. Quem ainda está nela pode reagir contra F +6. Impacto de 2d8 físicos somente em vitória. A estatura impede aparo humano comum. Interromper ou desistir perde a preparação. |
+| Sede de verão | 1 PM, uma ação, um ser vivo sobre o mosaico. A sombra da vítima embranquece antes da ação e há oportunidade de defesa. V + Resistência CD 16. Em sucesso pleno nada perde. Empate custa 2 PE. Falha custa 1d8 PV por frio interno e 2 PE, restituindo 2 PM à criatura apenas se retirou PV. Nenhum custo passa abaixo de zero. Não soma dano de margem. |
+| Meio-dia | 5 PM, móvel. Gasta a primeira ação e o custo para aquecer todos os desenhos do pátio central, que ficam brancos. Na ação seguinte libera uma única onda ali. Há uma troca inteira para reagir. Quem permanecer no pátio enfrenta V + Resistência CD 20. Sucesso pleno evita o dano, empate custa 3 PE, falha custa 2d8 PV de calor interno, sem margem. A galeria fica fora. A descarga já paga ocorre mesmo se restarem 0 PM, salvo interrupção física da continuidade do piso. |
 
 **Resolução dos custos.** Sede exige ao menos 1 PM antes do gasto. Resolver a restituição na mesma ação e só então verificar se zerou. A descarga de Meio-dia, se já iniciada, permanece no mosaico mesmo se o corpo ficar imóvel. Calor interno não é reduzido por proteção física comum. Iniciar qualquer poder exige as condições escritas, sem agir de novo na mesma troca. A 0 PM o corpo não ataca, não absorve calor e não usa o movimento para fechar a distância.
 
 **Abertura observável.** Depois de Sede ou Meio-dia as juntas ficam abertas até o fim da próxima troca completa, mesmo se a prática falhar. A chuva produz vapor nessas fendas. Nas outras trocas o esmalte fecha. Com 12 PV ou menos a fissura principal permanece aberta e a condição física da mesa se aplica. A zero PV o corpo se desfaz definitivamente. Não há ressurreição. A estátua não tem sangue, PE, SAN ou socorro humano. O relógio de morte continua valendo para suas vítimas vivas.
 
 **Horror.** Presenciar a primeira extração de calor de uma pessoa conhecida pode justificar Compostura CD 16, uma vez pelo acontecimento. Evitar repetir perda de SAN a cada ação. Diante de impacto impossível de deter, informar o perigo e parar para a escolha.
+
+## Ações de campo · Mesa 2.1
+
+**Estado inicial deste perfil.** Imóvel, 5/11 PM. Corpo 24/24, DEF 11, proteção 2 nas aberturas. Sem PE ou SAN. Os efeitos principais acima usam os dados da mesa. O calor extraído não é dano físico. Um mesmo pulso rola o dano uma vez. Só 0 PV desfaz a estrutura.
+
+| Capacidade | Aviso e janela | Impedimento ou repetição |
+|---|---|---|
+| Erguer-se | Uma ação e 2 PM. O brilho sobe pelas juntas. A 0 PM não mantém mobilidade. | Não recomeça na mesma troca. Com os 5 PM iniciais sobram 3. |
+| Passo de procissão | 0 PM, faixa marcada na preparação. Na ação seguinte, uma única rolagem de Peso +6 contra uma defesa por alvo ainda na faixa, 2d8 físicos. | Cada defesa gera sua margem. Uma rolagem base para a faixa. Sair dela evita. A cada passada precisa preparar a próxima. |
+| Sede de verão | 1 PM, uma ação, uma sombra sobre piso conectado. Resistência CD 16. Falha, 1d8 interno e −2 PE. Empate, −2 PE. | A sombra branca identifica o alvo. Deixar o mosaico antes do efeito corta a ligação. Só restituir 2 PM se ocorreu perda de PV, até 11. Intervalo 1. |
+| Meio-dia | 5 PM, uma preparação e uma conclusão. Todos no pátio marcado fazem Resistência CD 20. Falha, 2d8 internos. Empate, −3 PE. | A galeria está fora. Descontinuidade do piso cancela a onda. Mesmo a zero o piso já carregado resolve uma vez. Intervalo 2. |
+| Pomar de inverno | 2 PM, uma ação, intervalo 2. A seiva escurece em uma faixa contínua entre canteiros. Requer raiz viva. | Voto do forno +6 CD 16. Vitória cobre a faixa com geada visível até o fim da próxima troca. Empate só até a próxima ação dela. Falha apaga a marca. Cruzar a faixa custa o deslocamento e uma ação, salvo desvio. Sem PV. Não atravessa brita. |
+
+**Limites práticos.** Se a reserva chegar a 0, encerrar a mobilidade após a resolução em curso. As juntas de Sede e Meio-dia continuam expostas pela janela indicada, mesmo quando ninguém sofreu dano. Se o preço da prática exceder o saldo, não iniciar. Ao alcançar 12 PV, a fissura é permanente. Não recobrir a abertura ao mudar de fase. Uma recuperação solar exige a hora real de luz contínua.
+
+**Exemplo de reserva, sem uso em cena.** 5 → 3 ao erguer-se. Sede bem-sucedida contra um alvo que perdeu PV, 3 → 2 → 4. Não cabe Meio-dia com 4. É preciso novo ganho, respeitando o intervalo. Se chegar a 5, pode anunciar a onda, pagar e ficar imóvel enquanto o piso completa a descarga.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Registrar a próxima janela e as despesas na mesma ficha.
 
 ## A ameixeira e os finais abertos
 

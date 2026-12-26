@@ -37,7 +37,7 @@ Fala olhando para o objeto e não para o dono.
 
 > *“Espera minha irmã chegar.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,22 @@ Fala olhando para o objeto e não para o dono.
 | Carga | Força | 2 | 1d20 + 3 | Mesa 2.0 |
 | Cozinha | Intelecto | 1 | 1d20 + 2 | Mesa 2.0 |
 | Avaliação de estrutura | Percepção | 1 | 1d20 + 2 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Ainda aguenta?** · Ação, 0 PE, uma vez por cena. Avaliação de estrutura +2 contra CD 12 quando houver pressão. Com acesso à estrutura, delimita o trecho que ainda suporta passagem ordinária. Uma pessoa que use o trecho recebe +1 em seu próximo teste de travessia. Não reforça uma peça nem garante o retorno. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

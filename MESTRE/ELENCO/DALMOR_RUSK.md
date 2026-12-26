@@ -37,7 +37,7 @@ Fala por correções curtas. Usa o nome inteiro quando resolve confiar.
 
 > *“Morn, qual dos dois caminhos me traz de volta?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,30 @@ Fala por correções curtas. Usa o nome inteiro quando resolve confiar.
 | Defesa | Agilidade | 2 | 1d20 + 3 | Mesa 2.0 |
 | Leitura de terreno | Percepção | 1 | 1d20 + 3 | Expansão |
 | Compostura | Determinação | 2 | 1d20 + 4 | Expansão |
+| Lâminas curtas | Agilidade | 1 | 1d20 + 2 | Perfil 2.1 |
+| Hastes | Força | 2 | 1d20 + 4 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11), Defesa +3 com espaço (DEF 13). **Proteção** · 0 sem confirmação, 2 se média equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+A faca apareceu no alojamento. O serviço de infantaria não prova posse de outro item em viagem.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Faca | visto | Lâminas curtas +2 | 1d4 | contato | controle em vez de dano |
+| Lança de serviço | condicional | Hastes +4 | 1d6 | próximo | negar aproximação em vez de dano |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Passo contado** · Golpe com lança de serviço, uma ação, 2 PE, intervalo 1. Um alvo em alcance próximo. 1d20 + 4 contra DEF ou reação. No acerto, 1d6 de dano físico. Se estiver junto de um companheiro em formação, interrompe a mudança de zona do adversário até a próxima ação dele. Uma perda de contato dos aliados desfaz a restrição. Em falha perde o custo e não aplica efeito.
+
+**Passo de fronteira** · Ação, 1 PE, uma vez por cena. Formação +4 contra CD 12 quando houver pressão. Um companheiro que permaneça próximo pode acompanhar seu ritmo e ignorar desequilíbrio num deslocamento da próxima troca. Dalmor abre mão de avançar além da mesma zona. Preservar o −1 da lesão em marcha longa. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Sem quebrar o passo** · Reação, 1 PE, intervalo 1. Antes da defesa de um parceiro em formação próxima, oferece Guarda se ambos permanecerem juntos. Termina se o terreno impedir que mantenham o ritmo. Conta na cota de defesas.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

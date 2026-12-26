@@ -1,6 +1,6 @@
-# Companhia dos Mortos · Regras de mesa 2.0
+# Companhia dos Mortos · Regras de mesa 2.1
 
-Em vigor a partir da pausa na carvoaria. Substitui a versão 1.0 e as notas mecânicas anteriores, inclusive as da preparação 02–04. Preservar os resultados já jogados. Fichas em PERSONAGENS/FICHA_KYLLE.md e MESTRE/FICHAS_NPCS.md. As fichas do mestre contêm spoilers.
+Em vigor na próxima resolução. Mantém atributos, reservas, agência, progressão e consequências da mesa 2.0. [Dano, equipamentos e técnicas](DANO_E_ACOES.md) é parte destas regras. Substitui os antigos impactos fixos para ações futuras. Os resultados já jogados permanecem como ocorreram. Consultar a [ficha de Kylle](../PERSONAGENS/FICHA_KYLLE.md) e, só nos bastidores, o índice MESTRE/FICHAS_NPCS.md.
 
 ## Uma ação, um teste
 
@@ -53,22 +53,30 @@ Fora de conflitos simultâneos, seguir a ficção. Em troca disputada cada um di
 | Recuperar o fôlego | Gastar ação em posição segura para recuperar 3 PE, uma vez por conflito |
 | Marcha forçada | Por trecho extenuante de duas horas, V + Resistência CD 12. Perder 1 PE em sucesso, 2 no empate, 3 na falha |
 
-Escolher impulso ou manobra por ação. Não gastar além do saldo. A zero PE, −2 físico e sem opções pagas. Dez minutos de repouso seguro recuperam 4 PE, uma hora recupera tudo. Esforço de rotina não exige contabilidade.
+Escolher ataque simples, impulso, manobra ou técnica por ação, sem acumular essas opções. O custo de uma reação especial soma-se ao da defesa adicional. Não gastar além do saldo. A zero PE, −2 físico e sem opções pagas. Dez minutos de repouso seguro recuperam 4 PE, uma hora recupera tudo. Esforço de rotina não exige contabilidade.
 
 ## Confrontos e ferimentos
 
 Defesa ativa usa esquiva, aparo compatível ou outra resposta plausível. Uma vitória defensiva evita o efeito, sem ataque grátis. Fixar antes do dado se o objetivo é dano, contenção ou outra mudança. Uma contenção bem-sucedida restringe movimento até vencer nova disputa de fuga ou a condição cessar.
 
-| Impacto ficcional | Dano base |
+### Dano por dados
+
+Acertou com intenção de dano, role o perfil uma vez. O [catálogo de ações e equipamentos](DANO_E_ACOES.md) define alcance, custo, disponibilidade, reações, condições e exceções. Um ataque comum custa 0 PE. Cada ficha de NPC ou criatura detalha os próprios golpes. Sem perfil específico, adotar a referência **antes** do teste.
+
+| Impacto | Dano base |
 |---|---:|
-| Contusão menor, treino controlado | 2 |
-| Impacto forte ou queda curta | 4 |
-| Ataque armado comum | 6 |
-| Ameaça esmagadora anunciada | 9 |
+| Leve | 1d4 |
+| Comum | 1d6 |
+| Forte | 1d8 |
+| Arsy de Kylle | 1d8 + 2 |
+| Poderoso | 2d8 |
+| Colossal anunciado | 3d10 |
 
-Margem de 5 ou mais soma 2. Um 20 vencedor soma 3 em vez desse bônus ou permite efeito adicional proporcional. Empate ofensivo custa 2 PE ao iniciador ou dá +1 circunstancial à próxima resposta adversária se faltar PE. Proteção na área atingida reduz 1 (leve), 2 (média) ou 3 (pesada), mínimo zero. Sem proteção confirmada, zero. Dano não letal de treino pode encerrar o treino por incapacidade a 1 PV se o risco pactuado permitir.
+**Dano líquido = máx(0, dado do perfil + parcela fixa + prêmio − proteção aplicável).** Não repetir o atributo no acerto ou no dano. Uma sequência contra o mesmo alvo é uma ação e uma rolagem de dano. Se o acerto é certo, rolar apenas o dano, sem prêmio. Um efeito de exposição usa a resistência indicada, sem margem ou crítico de ataque, com um só dano por onda e resposta individual. Uma ação de controle ou apoio sem dano não gera PV perdidos.
 
-Registrar local, gravidade e limitação. Dano líquido 1–3 leve, 4–6 sério (−1 pertinente), 7–9 grave (−2 pertinente e atendimento urgente), 10+ crítico. A metade dos PV ou menos, −1 físico se não houver penalidade pior de lesão. O mesmo golpe não acumula penalidades. Uma lesão crítica ou zero PV incapacita. Risco mortal concreto pode existir acima de zero, sempre sinalizado quando perceptível.
+Margem de 5 ou mais soma 2. Um 20 natural vencedor soma 3 em vez desse bônus ou permite efeito adicional proporcional. Empate ofensivo custa 2 PE ao iniciador ou dá +1 circunstancial à próxima resposta adversária contra ele até o fim da troca seguinte se faltar PE. Proteção na área atingida reduz 1 (leve), 2 (média) ou 3 (pesada), mínimo zero. Sem proteção confirmada, zero. Dano não letal de treino pode encerrar o treino por incapacidade a 1 PV se o risco pactuado permitir.
+
+Registrar local, gravidade e limitação. Dano líquido 1–3 leve, 4–6 sério (−1 pertinente), 7–9 grave (−2 pertinente e atendimento urgente), 10+ crítico. A metade dos PV ou menos, −1 físico se não houver penalidade pior de lesão. O mesmo golpe não acumula penalidades. Uma lesão crítica ou zero PV incapacita um ser vivo. Estruturas e manifestações seguem o limiar específico da ficha. Risco mortal concreto pode existir acima de zero, sempre sinalizado quando perceptível.
 
 Em risco mortal sem socorro, marcar uma de três caixas por troca completa posterior ou por minuto fora de combate, nunca ambos. Novo dano positivo marca mais uma. Na terceira, morte. Atendimento é uma ação de Medicina CD 12, ou 16 em condição precária. Sucesso estabiliza, empate também consome material ou tempo, falha deixa o relógio correr. Estável a zero continua incapacitado até recuperar PV. Novo dano reabre a urgência. Mesmos limites para todos.
 
@@ -83,7 +91,7 @@ O Limiar é raro. Abrir PM exige acontecimento em jogo, aprendizado e registro d
 - Vigília de vestígio · 2 PM, dez minutos junto de sinal existente, D + Vigília CD 12. Percebe repetição local sem identificar autoria. Empate custa 1 SAN, falha consome tempo e mana.
 - Selo de resguardo · 3 PM, material e marca compatíveis, I + Selos CD 16. Atenua uma manifestação conhecida no objeto até amanhecer. Empate dura uma hora. Falha deixa marca inerte.
 
-Pagar antes do teste. Sem saldo, prática indisponível. Uma noite segura recupera 2 PM. Não ressuscita, controla mentes nem fornece prova automática. Fenômenos do bestiário seguem seus próprios gatilhos.
+Pagar antes do teste. Sem saldo, prática indisponível. Uma noite segura recupera 2 PM. Não ressuscita, controla mentes nem fornece prova automática. Fenômenos do bestiário seguem seus próprios gatilhos. O [Voto da testemunha e as janelas de interrupção](DANO_E_ACOES.md) seguem o mesmo princípio. Não conceder PM ou práticas por conversão.
 
 ## Evolução e registro
 

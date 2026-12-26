@@ -37,7 +37,7 @@ Econômica, deixa espaço para objeções e repete a palavra exata que rejeita.
 
 > *“Diga agora, com as suas palavras, quando termina o serviço.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,22 @@ Econômica, deixa espaço para objeções e repete a palavra exata que rejeita.
 | Contradições | Percepção | 2 | 1d20 + 4 | Mesa 2.0 |
 | Exame de autos | Intelecto | 2 | 1d20 + 5 | Expansão |
 | Compostura | Determinação | 2 | 1d20 + 5 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +0 | 1d4 | contato | conter em vez de dano |
+
+**Consta nos autos** · Ação, 0 PE, uma vez por cena. Direito +6 contra CD 16 quando houver pressão. Se tiver jurisdição e o texto aplicável, identifica uma cláusula que permite suspender uma decisão administrativa por uma intervenção. Cessa ao ouvir a resposta. Não obriga combatentes a interromper uma disputa. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

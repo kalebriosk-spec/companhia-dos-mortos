@@ -37,7 +37,7 @@ Cadenciada, com gosto por pequenos acertos de precisão.
 
 > *“Assina aqui se você lembra. Se não lembra, deixa.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,26 @@ Cadenciada, com gosto por pequenos acertos de precisão.
 | Conferência | Percepção | 2 | 1d20 + 4 | Mesa 2.0 |
 | Formação | Vigor | 1 | 1d20 + 2 | Mesa 2.0 |
 | Memória de horários | Intelecto | 2 | 1d20 + 4 | Expansão |
+| Espadas | Agilidade | 1 | 1d20 + 2 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11), aparo compatível +2 com o item (DEF 12). **Proteção** · 0 sem confirmação, 1 se leve equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada | condicional | Espadas +2 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Fim da vigília** · Golpe com espada, uma ação, 1 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 2 contra DEF ou reação. No acerto, 1d6 de dano físico. Se a substituição estiver combinada, a pessoa que chega pode ocupar o lugar de Dessa com o próprio movimento. Dessa precisa ceder a posição gastando o seu. Em falha perde o custo e não aplica efeito.
+
+**Turno trocado** · Ação, 0 PE, uma vez por cena. Turnos +4 contra CD 12 quando houver pressão. Reúne dois voluntários que poderiam cobrir uma ausência real. Se concordarem, a troca de turno não cria uma lacuna adicional na próxima passagem. Atualizar o tempo de vigília individual. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

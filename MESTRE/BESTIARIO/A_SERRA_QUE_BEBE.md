@@ -28,9 +28,9 @@ Procura outra nascente salobra. Com duas disponíveis segue o vento úmido mais 
 |---|---|
 | Contra o corpo inteiro | Nenhum alvo humano alcança uma estrutura vital em confronto ordinário. **Sem DEF ou PV pessoais.** Não aceitar uma rolagem enganosa. Nem um 20 afeta uma montanha viva. |
 | Antes da passagem | Escolher que ponto alcançar, quem pode andar e o que transporta. Sem oposição e com tempo, sair da faixa funciona. Orientação CD 12 para achar rota de rodas depressa. No empate custa dez minutos, na falha trinta ou volta-se a pé. |
-| Primeira onda de terra | Delimitar a borda e mostrar as raízes levantando antes do impacto. Quem ainda estiver nela pode reagir. Agilidade com perícia cabível CD 16. Sucesso chega a solo firme, empate também perde 2 PE. Falha causa 6 PV e deixa a pessoa presa no solo solto. |
+| Primeira onda de terra | Delimitar a borda e mostrar as raízes levantando antes do impacto. Quem ainda estiver nela pode reagir. Agilidade com perícia cabível CD 16. Sucesso chega a solo firme, empate também perde 2 PE. Falha causa 1d8 + 2 PV físicos e deixa a pessoa presa no solo solto. |
 | Socorro | Uma ação para libertar alguém com Força e perícia pertinente CD 12. Empate consome a ação de ambos, falha deixa a pessoa presa até outra ação. Duas pessoas com apoio sólido e tempo livre conseguem sem teste. |
-| Afundamento | No fim da terceira troca completa depois da onda, a faixa atingida cede. Quem ainda estiver ali sofre 9 PV e fica soterrado. Sinalizar antes da escolha. A partir daí há risco mortal por soterramento conforme o relógio de três caixas. Retirar interrompe o soterramento, não cura ferimentos. Sem repetir a mesma onda sobre a mesma faixa. |
+| Afundamento | No fim da terceira troca completa depois da onda, a faixa atingida cede. Quem ainda estiver ali sofre 3d10 PV físicos e fica soterrado. Sinalizar antes da escolha. A partir daí há risco mortal por soterramento conforme o relógio de três caixas. Retirar interrompe o soterramento, não cura ferimentos. Sem repetir a mesma onda sobre a mesma faixa. |
 
 Impactos de solo usam proteção se o local protegido for pertinente. Sem margem de disputa. Se alguém já estiver na trajetória direta de uma pata, informar expressamente o limite físico antes de qualquer compromisso. A sequência acima rege o desabamento, não uma chance de bloquear o passo. Uma visão de perda catastrófica pode exigir Compostura CD 20, uma vez pelo evento.
 
@@ -40,10 +40,25 @@ O colosso não sobe encostas de rocha nua nem muda o rumo por causa de barulho. 
 
 Depois, uma nova corrente de água pode devolver vida a uma aldeia e secar outra. O mel branco desaparece da feira até a próxima migração. Registrar a geografia alterada, as notícias e as perdas reais. Não exigir que os personagens presenciem o despertar para haver uma consequência econômica.
 
+## Ações de campo · Mesa 2.1
+
+**Evento colossal · a terra se move.** Não tem turno de duelista, magia ou reserva individual. Cada faixa realmente atingida tem um relógio próprio. Um só lançamento por onda, aplicado a quem ficou, com proteção compatível, sem margem de ataque. Um 20 não para o colosso.
+
+| Marco | Sinal | Custo e escolha |
+|---|---|---|
+| Dois amanheceres comprovados | A crista se inclina. | **Raízes de pé.** Uma hora para a primeira passada. Uma saída desimpedida é gratuita. Para uma rota de carroças às pressas, Orientação CD 12. Empate perde dez minutos. Falha trinta ou mudança para deslocamento a pé. |
+| T0 · onda | Raízes levantam na borda marcada. | **Maré de chão.** Agilidade CD 16 com perícia aplicável. Sucesso alcança solo firme. Empate também gasta 2 PE. Falha causa 1d8 + 2 físicos e prende no solo. |
+| T1, T2, T3 | O sulco enche de lama. Anunciar quantas trocas ainda restam. | **A margem encolhe.** Uma ação por tentativa de soltar uma pessoa acessível, F + perícia CD 12. Empate consome também a ação da pessoa ajudada, se a tiver, ou sua próxima ação. Falha mantém a prisão. Se solta, ainda precisa sair da faixa. |
+| Fim de T3 | O piso cede uma única vez nessa faixa. | **Baixa da serra.** 3d10 físicos e soterramento para quem permaneceu. Sem novo ataque. Registrar risco mortal em 0/3 e contar a partir de T4. Não somar relógios pela mesma causa. |
+
+**Após a baixa.** Se alguém ainda for alcançável pela borda firme, uma ação de socorro com apoio real, Força + Atletismo CD 16. Sucesso encerra a exposição ao soterramento para uma pessoa. Empate também custa 2 PE. Falha gasta a ação. Sem acesso, estabelecer primeiro como o socorro chega. A retirada não estabiliza outras lesões. Um único teste de SAN CD 20 pelo evento se couber. A passada direta continua fora de escala. Esse dado resolve o desabamento da faixa, nunca uma disputa contra o corpo.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Marcar alvos, custo, efeito e próxima janela no registro abaixo.
+
 ## Continuidade em mesa
 
 | Hora e lugar | Gatilho e testemunha | Ação, custo e condição | Próxima iniciativa |
 |---|---|---|---|
 | Preparação | Sem encontro imposto | Sem consumo em jogo | Verificar habitat e condição |
 
-[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.0](../../SISTEMA/REGRAS_DE_MESA.md)
+[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.1](../../SISTEMA/REGRAS_DE_MESA.md)

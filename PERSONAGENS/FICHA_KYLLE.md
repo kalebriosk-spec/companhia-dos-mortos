@@ -37,9 +37,19 @@ Sem treino adicional, luta corporal +2, esquiva comum +3, vigilância +1, invest
 - Primeira defesa ativa gratuita, segunda por 2 PE. Recuperar o fôlego devolve 3 PE em posição segura uma vez por conflito.
 - Dez minutos de repouso seguro devolvem 4 PE. Noite segura recupera 4 PV, toda a estamina e 2 SAN, respeitando limites e cuidados.
 
+### Dano · Mesa 2.1
+
+| Perfil | Acerto | Dano | Condição |
+|---|---|---|---|
+| Arsy | 1d20 + 5 | 1d8 + 2 | Contato, 0 PE na ação comum. Total de Espadas já inclui A 3. |
+| Espada antiga | 1d20 + 5 | 1d6 | Apenas se disponível e apta. Não presumir que esteja em mãos. |
+| Desarmado | 1d20 + 2 | 1d4 | Contato, sem grau de Luta. Conter substitui o dano. |
+
+O jogador decide intenção e rola por Kylle. Defesa com movimento acrobático +5 exige espaço. Uma defesa vitoriosa pode ser seguida pela ação ainda disponível, sem conceder outro ataque. Margem ≥ 5 soma 2 ou 20 natural vencedor soma 3 ou efeito. Aplicar a proteção uma vez. [Perfis, efeitos e exemplos](../SISTEMA/DANO_E_ACOES.md).
+
 ## Pertences e aparência
 
-Falchion em posse confirmada pela cena da estrada. Dano de Arsy: 1d8 + 2 em teste desde a segunda ação ofensiva do primeiro confronto sobrenatural; o primeiro golpe conserva o dano fixo 6. Margem e proteção seguem as regras da mesa. Cota de couro usada (proteção leve 1 se vestida e cobrindo o local), espada antiga enferrujada e livro *Os Aventureiros Stark contra o Vilão Akino* constam dos pertences. Carga exata em mãos e dinheiro não confirmados.
+Falchion em posse confirmada pela cena da estrada. **Arsy · 1d8 + 2** oficial na mesa 2.1. O teste desse perfil começou na segunda ação ofensiva da estrada. O primeiro golpe conserva o dano fixo 6. Margem e proteção seguem as regras da mesa. Cota de couro usada (proteção leve 1 se vestida e cobrindo o local), espada antiga enferrujada e livro *Os Aventureiros Stark contra o Vilão Akino* constam dos pertences. Carga exata em mãos e dinheiro não confirmados.
 
 Cabelos pretos longos e desgrenhados, olhos escuros, cicatrizes no rosto, manto de pele azul-escura e roupas pretas com ornamentos bronzeados.
 

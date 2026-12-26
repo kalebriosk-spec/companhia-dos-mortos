@@ -37,7 +37,7 @@ Baixa, quase didática. Fica brusca quando alguém quer simplificar uma diferen�
 
 > *“Tire o dedo da margem. É lá que começa.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,22 @@ Baixa, quase didática. Fica brusca quando alguém quer simplificar uma diferen�
 | Memória | Intelecto | 2 | 1d20 + 5 | Mesa 2.0 |
 | Comparação de datas | Intelecto | 2 | 1d20 + 5 | Expansão |
 | Compostura | Determinação | 1 | 1d20 + 2 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +0 | 1d4 | contato | conter em vez de dano |
+
+**Data impossível** · Ação, 0 PE, uma vez por cena. Comparação de datas +5 contra CD 16 quando houver pressão. Com duas vias presentes, ordena expedição e recebimento. Concede +1 na primeira tentativa de verificar a divergência com uma terceira fonte. Não inventa o horário ausente. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

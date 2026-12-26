@@ -30,6 +30,10 @@ A entrega foi vista. A leitura foi de Kylle. Sava não obteve acesso. A coerçã
 - Se houver duas fontes, Investigação CD 12 para organizar rapidamente as datas. Com só uma via danificada, CD 16 para distinguir correção de rasura. Sem pressão, dar a leitura acessível. Falha consome tempo, sem criar documento.
 - Se a via desaparecer, registrar o último custodiante e procurar a outra ponta da cadeia. Uma cópia ajuda a localizar a fonte, sem substituir automaticamente o original.
 
+### Verificação de campo · Mesa 2.1
+
 **Ficha física suspensa.** Sem atribuir PV, PE, SAN, PM, capacidades ou imunidade a uma assinatura. Antes de uma intervenção física, estabelecer e registrar o agente real e a origem da identificação. Se for NPC já existente, usar a mesma ficha com o mesmo desgaste.
 
 [Continuidade e relatos](../../PLANEJAMENTO/SESSOES_02_A_04.md) · [Índice](../FICHAS_NPCS.md)
+
+**Sem turno, arma, dano ou magia até a identificação.** Se for uma referência duplicada, consultar o dossiê existente com seus gastos e intervalos reais. Se for um novo agente, fixar a natureza e completar um [perfil de ação](../../SISTEMA/DANO_E_ACOES.md) antes da primeira disputa. Não tratar a lacuna como imunidade.

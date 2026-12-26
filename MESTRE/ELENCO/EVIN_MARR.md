@@ -37,7 +37,7 @@ Acelera nos nomes próprios e hesita diante do adeus.
 
 > *“Dá pra dizer que eu lembrei do aniversário?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Acelera nos nomes próprios e hesita diante do adeus.
 | Vigilância | Percepção | 1 | 1d20 + 2 | Mesa 2.0 |
 | Memória de recados | Intelecto | 2 | 1d20 + 3 | Expansão |
 | Orientação | Intelecto | 1 | 1d20 + 2 | Expansão |
+| Espadas | Agilidade | 1 | 1d20 + 3 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +2 (DEF 12), aparo compatível +3 com o item (DEF 13). **Proteção** · 0 sem confirmação, 1 se leve equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada curta | condicional | Espadas +3 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Frase de volta** · Golpe com espada curta, uma ação, 1 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 3 contra DEF ou reação. No acerto, 1d6 de dano físico. Se ainda ouvir o destinatário, pode confirmar a última frase recebida em meio ao tumulto. O próximo aliado a agir com base nela ignora o −1 de ruído. Em falha perde o custo e não aplica efeito.
+
+**A última palavra** · Ação, 0 PE, uma vez por cena. Memória de recados +3 contra CD 12 quando houver pressão. Ao receber uma ordem partida por ruído, conserva a última parte inteira que ouviu. Quem comparar o recado com a fonte ganha +1. Não completa a parte inaudível. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

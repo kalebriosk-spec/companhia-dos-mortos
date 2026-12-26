@@ -47,3 +47,12 @@ Agentes continuam agindo quando o protagonista não está presente, desde que te
 ## Continuidade após a abertura · Brumas 13, 06h26
 
 A referência inicial acima é histórica. Usar [retomada](../PLANEJAMENTO/SESSOES_02_A_04.md), [dossiês individuais](FICHAS_NPCS.md) e [agenda e riscos](AMEACAS.md). Os agentes fora de cena avançam conforme o tempo do mundo, seus recursos e o que efetivamente lhes chegou. Registrar deslocamentos, incapacidades, sucessão de funções, luto e notícias em trânsito. Não transformar uma ameaça preparada ou um nome no Anexo A em encontro ou morte consumados.
+
+## Continuidade mecânica · Mesa 2.1
+
+A preparação das 06h26 é anterior ao resgate da estrada. Usar a posição da última troca de falas já jogada, na carroça a caminho de Sal Negro. Último horário explícito nessa conversa, 07h16 do Dia 13. O tempo exato depois dele não foi cronometrado. Esta revisão não avança relógios nem conclui a viagem.
+
+- [Kylle](../PERSONAGENS/FICHA_KYLLE.md) encerrou o confronto com 20/20 PV, 15/15 PE, 9/13 SAN, 0/0 PM. A [manifestação da estrada](BESTIARIO/VOZES_DA_ESTRADA.md) se desfez. A insígnia foi recolhida, a origem do efeito segue por apurar.
+- [Merena](ELENCO/MERENA_TALVEN.md) e [Oren](ELENCO/OREN.md) receberam auxílio. Não inferir reservas atuais, recuperação, localização de pessoas fora do quadro ou identidade de outra testemunha.
+- A tenente identificada como Sava Renn foi chamada de Sara na conversa da carroça. Há uma só ficha e uma só reserva. Não afirmar que se trata de um nome civil diferente. A alternância entre Thunder e Eclipse também não cria outro participante.
+- [Índice de perfis](FICHAS_NPCS.md). As opções novas entram em vigor antes do próximo teste. Não contabilizar usos na atividade passada.

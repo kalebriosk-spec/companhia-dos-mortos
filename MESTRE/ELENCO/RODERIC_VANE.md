@@ -37,7 +37,7 @@ Explica por imagens do exercício. Irritado fala ainda mais baixo.
 
 > *“Quero ouvir o último homem da fila.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Explica por imagens do exercício. Irritado fala ainda mais baixo.
 | Disciplina | Percepção | 2 | 1d20 + 3 | Mesa 2.0 |
 | Instrução | Determinação | 2 | 1d20 + 4 | Expansão |
 | Observação | Percepção | 1 | 1d20 + 2 | Expansão |
+| Espadas | Agilidade | 2 | 1d20 + 3 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11), aparo compatível +3 com o item (DEF 13). **Proteção** · 0 sem confirmação, 2 se média equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada | condicional | Espadas +3 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**A bandeira fica** · Golpe com espada, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 3 contra DEF ou reação. No acerto, 1d6 de dano físico. Disputando um objeto à vista, mantém a posse do objeto que já defendia até a próxima troca. Ainda pode perdê-lo por incapacidade ou por uma nova disputa vencida pelo adversário. Em falha perde o custo e não aplica efeito.
+
+**Quem ficou com a bandeira?** · Ação, 1 PE, uma vez por cena. Tática +4 contra CD 12 quando houver pressão. Uma vez indicado o responsável por um objetivo visível, dois aliados que ainda não agiram podem trocar a ordem de iniciativa entre si. Ambos precisam concordar. A nova ordem dura só esta troca. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**A ordem chegou tarde** · Reação, 1 PE, intervalo 1. Ao perceber uma mudança objetiva de risco, alerta um aliado que ainda está preparando uma ação. Ele pode cancelar a conclusão e receber Guarda contra o perigo. Não recupera a ação já paga. Conta na cota de defesas.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

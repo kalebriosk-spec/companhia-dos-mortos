@@ -44,7 +44,7 @@ Baixa e precisa em campo. Em particular deixa o outro terminar e devolve uma pal
 
 > *“Leia essa página outra vez. Quero saber se ele foi embora antes ou depois de ela parar de chorar.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -67,6 +67,28 @@ Baixa e precisa em campo. Em particular deixa o outro terminar e devolve uma pal
 | Furtividade | Agilidade | 2 | 1d20 + 5 | Expansão |
 | Leitura de terreno | Percepção | 2 | 1d20 + 4 | Expansão |
 | Esquiva | Agilidade | 1 | 1d20 + 4 | Expansão |
+| Lâminas curtas | Agilidade | 2 | 1d20 + 5 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +3 (DEF 13), Esquiva +4 com espaço (DEF 14). **Proteção** · 1, leve observada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+Adaga e couro reforçado vistos na trilha. Acesso à montaria [Bruma](../BESTIARIO/BRUMA.md) depende de localização e tempo. Conferir a mobilidade antes de qualquer retirada.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Adaga | visto | Lâminas curtas +5 | 1d4 | contato | controle em vez de dano |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Passo da Crescente** · Golpe com adaga, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 5 contra DEF ou reação. No acerto, 1d4 de dano físico. Depois de mudar de zona por terreno já lido, pode voltar ao ponto de partida se a rota continuar livre. O retorno faz parte do efeito, mesmo que tenha gastado o deslocamento. Em falha perde o custo e não aplica efeito.
+
+**A volta pela trilha** · Ação, 1 PE, uma vez por cena. Leitura de terreno +4 contra CD 12 quando houver pressão. Identifica uma saída que viu de dois ângulos. Ela e um aliado que a escute podem ignorar o −1 de terreno nessa passagem por uma troca. Se não houver saída, só pode confirmar o obstáculo. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Fora da trilha** · Reação, 1 PE, intervalo 1. Se o perigo permitir esquiva em terreno que ela já examinou, usa Esquiva +4. Vencendo, pode gastar seu deslocamento disponível para alcançar um aliado à vista. Conta na cota de defesas.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

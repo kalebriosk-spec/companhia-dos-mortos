@@ -37,7 +37,7 @@ Começa afável. A frase encolhe a cada repetição do sobrenome.
 
 > *“Aren, lê desde o começo.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Começa afável. A frase encolhe a cada repetição do sobrenome.
 | Relato | Determinação | 1 | 1d20 + 2 | Mesa 2.0 |
 | Atletismo | Força | 1 | 1d20 + 3 | Expansão |
 | Compostura | Determinação | 1 | 1d20 + 2 | Expansão |
+| Hastes | Força | 1 | 1d20 + 3 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0 sem confirmação, 1 se leve equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Lança de serviço | condicional | Hastes +3 | 1d6 | próximo | negar aproximação em vez de dano |
+| Desarmado | sem item | Luta +4 | 1d4 | contato | conter em vez de dano |
+
+**Nome inteiro** · Golpe com desarmado, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 4 contra DEF ou reação. No acerto, 1d4 de dano físico. Contra quem bloqueia a saída de um aliado reconhecido, deixa o alvo em desequilíbrio para a próxima disputa física com esse aliado. Em falha perde o custo e não aplica efeito.
+
+**Não fico para trás** · Ação, 2 PE, uma vez por cena. Atletismo +3 contra CD 12 quando houver pressão. Ao acompanhar um aliado lento por terreno difícil, assume o esforço de sustentar a marcha. O outro ignora a penalidade circunstancial de desnível em um teste. As lesões permanecem. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

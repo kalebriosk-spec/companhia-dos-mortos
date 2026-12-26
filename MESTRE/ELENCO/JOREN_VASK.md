@@ -37,7 +37,7 @@ Concreto e persistente, usa nomes com cuidado.
 
 > *“Me dá um minuto com a última fileira.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Concreto e persistente, usa nomes com cuidado.
 | Formação | Vigor | 2 | 1d20 + 4 | Mesa 2.0 |
 | Memória de nomes | Intelecto | 2 | 1d20 + 3 | Expansão |
 | Organização | Intelecto | 1 | 1d20 + 2 | Expansão |
+| Espadas | Agilidade | 1 | 1d20 + 2 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11), aparo compatível +2 com o item (DEF 12). **Proteção** · 0 sem confirmação, 1 se leve equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada | condicional | Espadas +2 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Faltou um** · Golpe com espada, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 2 contra DEF ou reação. No acerto, 1d6 de dano físico. Se tiver identificado um companheiro ausente da formação e agora o enxergar, abre espaço na mesma zona e lhe concede +1 no próximo teste para reunir-se ao grupo. Em falha perde o custo e não aplica efeito.
+
+**Uma só chamada** · Ação, 1 PE, uma vez por cena. Contagem +4 contra CD 12 quando houver pressão. Conta uma fila visível conferindo os nomes uma vez. Durante a próxima troca indica a última posição confirmada de quem não respondeu e dá +1 à primeira busca ali. Não atesta ausência física pelo silêncio. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

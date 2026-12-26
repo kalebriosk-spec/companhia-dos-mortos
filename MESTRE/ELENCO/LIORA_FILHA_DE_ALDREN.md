@@ -21,7 +21,7 @@ Puxa a manga de Sava para obter atenção. Responde a Teren quando ele pergunta 
 
 ## O que tem e o que sabe
 
-Recorda intervalos, o que o homem disse e o que lhe pareceu ver pelo vidro. Não identificou o rosto, não confirmou o posto dele nem mediu a hora. Uma tigela conhecida pode ajudá-la a situar a refeição, sem revelar quem a levou.
+A cena da carvoaria é anterior ao socorro prestado na estrada; conferir estado e localização vigentes. Recorda intervalos, o que o homem disse e o que lhe pareceu ver pelo vidro. Não identificou o rosto, não confirmou o posto dele nem mediu a hora. Uma tigela conhecida pode ajudá-la a situar a refeição, sem revelar quem a levou.
 
 ## Quando ninguém dá uma ordem
 
@@ -37,7 +37,7 @@ Baixo, corrigindo os próprios verbos. Quando se decide a falar, olha para uma p
 
 > *“Bate na mesa uma vez. Agora espera eu dizer quando.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,22 @@ Baixo, corrigindo os próprios verbos. Quando se decide a falar, olha para uma p
 | Observação | Percepção | 1 | 1d20 + 3 | Mesa 2.0 |
 | Relato | Determinação | 1 | 1d20 + 1 | Mesa 2.0 |
 | Orientação por som | Percepção | 1 | 1d20 + 3 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+Testemunha civil. Não entra como combatente. Se em perigo, procura a família ou pede socorro onde estiver.
+
+**Sem ataque próprio.** “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Retirada civil | sem item | Agilidade +1 | — | pessoal | procurar abrigo ou chamar alguém |
+
+**O intervalo entre sons** · Ação, 0 PE, uma vez por cena. Memória sonora +4 contra CD 12 quando houver pressão. Em segurança e se quiser falar, compara um novo toque aos três já ouvidos. Uma pessoa que a escute recebe +1 na próxima comparação do ritmo. Não revela a origem do som. Sob pressão para depor, encerra o relato. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

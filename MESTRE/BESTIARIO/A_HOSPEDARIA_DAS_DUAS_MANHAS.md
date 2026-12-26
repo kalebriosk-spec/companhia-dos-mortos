@@ -30,10 +30,25 @@ Uma comitiva pode ter partido sem um companheiro há um dia. Um portador pode se
 
 Não atribuir a este efeito nenhuma data já em discussão no processo de Kylle. Para interferir na campanha alguém precisa ter feito a viagem até a hospedaria e encontrado as condições acima.
 
+## Ações de campo · Mesa 2.1
+
+**Vigília fechada · passagem de tempo.** Uma ativação por chuva elegível. Nenhuma ação própria, nenhum ataque, nenhum dano de PV pela porta. Não atribuir mana, acerto ou DEF ao quarto. O custo é o tempo externo. O gesto de fechar fornece a única janela de prevenção.
+
+| Estado | Disparador e alvo | Efeito e resposta |
+|---|---|---|
+| Duas sombras | Primeira noite de chuva após três dias secos e corredor molhado. | Sob urgência, Investigação CD 12 identifica as datas. Empate requer testemunha, falha deixa os avisos visíveis. Porta aberta permite sair. |
+| Última fresta | A porta esfria, as duas sombras se juntam e existe alguém dentro. | Pode-se impedir o fechamento sem teste quando livre. Se duas pessoas disputarem a porta, uma disputa de força contra força. Empate favorece o iniciador com custo comum. Não rolar disputa contra a casa. |
+| Noite emprestada | Fechamento total na janela ativa. Fixar hora e lista de ocupantes. | Para cada hora interna passam quatro fora. Intercalar decisões por ordem temporal. Ninguém ataca ou comunica entre as duas linhas. |
+| Devolução | Após 8 h internas e 32 h externas. | Retorno único na entrada, sem reposição automática. A diferença é de 24 h. Se houver horror real, SAN CD 12 uma vez. Chuva já usada. |
+
+**Exemplo de relógio.** Fechamento no dia 1 às 20h. Quando se completa a terceira hora interna, são 08h do dia 2 lá fora. O retorno é ao meio-dia do dia 3. Alimentação, repouso e socorro usam a duração de quem os vive. Uma decisão iminente interrompe o avanço automático.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Marcar alvos, custo, efeito e próxima janela no registro abaixo.
+
 ## Continuidade em mesa
 
 | Hora e lugar | Gatilho e testemunha | Ação, custo e condição | Próxima iniciativa |
 |---|---|---|---|
 | Preparação | Sem encontro imposto | Sem consumo em jogo | Verificar habitat e condição |
 
-[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.0](../../SISTEMA/REGRAS_DE_MESA.md)
+[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.1](../../SISTEMA/REGRAS_DE_MESA.md)

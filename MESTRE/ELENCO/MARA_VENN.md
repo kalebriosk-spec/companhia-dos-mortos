@@ -37,7 +37,7 @@ Seca, com humor de alojamento. Enuncia até as perguntas como tarefas.
 
 > *“Segure essa ponta. Agora pode me contar.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Seca, com humor de alojamento. Enuncia até as perguntas como tarefas.
 | Vigilância | Percepção | 2 | 1d20 + 4 | Mesa 2.0 |
 | Avaliação de fadiga | Percepção | 2 | 1d20 + 4 | Expansão |
 | Organização de abrigo | Intelecto | 1 | 1d20 + 2 | Expansão |
+| Lâminas curtas | Agilidade | 1 | 1d20 + 2 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 1, leve observada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Faca | visto | Lâminas curtas +2 | 1d4 | contato | controle em vez de dano |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Último aviso** · Golpe com faca, uma ação, 1 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 2 contra DEF ou reação. No acerto, 1d4 de dano físico. Se já avisou alguém da aproximação desse adversário, a pessoa avisada pode sair do contato usando o deslocamento que ainda tiver. Mara não se move com ela. Em falha perde o custo e não aplica efeito.
+
+**Conferência por pares** · Ação, 1 PE, uma vez por cena. Disciplina +4 contra CD 12 quando houver pressão. Reúne dois aliados dispersos na mesma zona. O primeiro deles a ajudar o outro pode também usar seu deslocamento para conduzi-lo se tiverem mobilidade e consentimento. Descontar o movimento dos dois. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Troca comigo** · Reação, 1 PE, intervalo 1. Quando um companheiro em contato vai ceder a um esforço de carga, Mara pode assumir o volume compatível se tiver capacidade, sem dar PE a ele. Novo portador responde pelo esforço seguinte. Conta na cota de defesas.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

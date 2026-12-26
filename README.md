@@ -38,6 +38,8 @@ A campanha de Kylle está em andamento. O GitHub é a referência principal para
 
 Os documentos de planejamento contêm spoilers. O mestre apresenta as informações em jogo quando o personagem puder conhecê-las.
 
-## Mesa 2.0
+## Mesa 2.1
 
-Usar [regras vigentes](SISTEMA/REGRAS_DE_MESA.md) e [ficha de Kylle](PERSONAGENS/FICHA_KYLLE.md). O mestre consulta MESTRE/FICHAS_NPCS.md antes de resolver ações dos demais personagens. As anotações mecânicas da versão 1.0 ficam como histórico.
+[Resolução rápida](SISTEMA/RESOLUCAO.md) · [Regras](SISTEMA/REGRAS_DE_MESA.md) · [Dano e ações](SISTEMA/DANO_E_ACOES.md) · [Ficha de Kylle](PERSONAGENS/FICHA_KYLLE.md)
+
+O mestre consulta MESTRE/FICHAS_NPCS.md e o bloco de ações do dossiê antes de resolver a troca. A versão 2.1 substitui os danos fixos da 2.0 para novas ações. Preservar os resultados jogados, as escolhas do jogador e a incerteza dos registros de bastidores.

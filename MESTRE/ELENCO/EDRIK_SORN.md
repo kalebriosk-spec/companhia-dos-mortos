@@ -37,7 +37,7 @@ Frases curtas de quartel. Conta ouvintes antes de dizer algo comprometedor.
 
 > *“Quero a audiência marcada e alguém daqui sentado ao meu lado.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Frases curtas de quartel. Conta ouvintes antes de dizer algo comprometedor.
 | Formação | Vigor | 2 | 1d20 + 4 | Mesa 2.0 |
 | Intimidação | Determinação | 2 | 1d20 + 4 | Expansão |
 | Contabilidade de rações | Intelecto | 1 | 1d20 + 2 | Expansão |
+| Espadas | Agilidade | 2 | 1d20 + 3 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11), aparo compatível +3 com o item (DEF 13). **Proteção** · 0 sem confirmação, 2 se média equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada | condicional | Espadas +3 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Dono do pátio** · Golpe com espada, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 3 contra DEF ou reação. No acerto, 1d6 de dano físico. Se estiver protegendo um acesso que controla, impede o alvo de atravessá-lo até a próxima ação de Sorn ou até ele sair da passagem. Outra rota permanece válida. Em falha perde o custo e não aplica efeito.
+
+**A chave fica comigo** · Ação, 1 PE, uma vez por cena. Comando +4 contra CD 16 quando houver pressão. Indica uma posição fixa e dois presentes que ainda o reconhecem. Quem escolher permanecer nela recebe Guarda até a troca seguinte. Afastamento ou perda de autoridade encerra o efeito individualmente. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

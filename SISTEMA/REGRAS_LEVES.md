@@ -15,9 +15,11 @@ A versão normativa e completa está em [REGRAS_DE_MESA.md](REGRAS_DE_MESA.md). 
 
 ## Resolução
 
-Usar 1d20, competência relevante e poucos modificadores, conforme a dificuldade estabelecida antes do teste. Os valores e resultados completos estão em [REGRAS_DE_MESA.md](REGRAS_DE_MESA.md).
+Usar 1d20 + atributo + grau de uma perícia e modificadores pertinentes, conforme a dificuldade estabelecida antes do teste. Os valores e resultados completos estão em [REGRAS_DE_MESA.md](REGRAS_DE_MESA.md).
 
-## Combate
+## Combate · Mesa 2.1
+
+Usar [resolução rápida](RESOLUCAO.md) e [dano por perfil](DANO_E_ACOES.md). Rolar dano só após acerto e aplicar um único prêmio, depois a proteção pertinente.
 
 - Descrever posições, obstáculos, intenções observáveis e consequências.
 - Ferimentos afetam a capacidade de agir de maneira coerente.

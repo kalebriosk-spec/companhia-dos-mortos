@@ -37,7 +37,7 @@ Perguntas de uma variável por vez. A voz adquire gentileza quando precisa dizer
 
 > *“Quer que eu fique ou que eu chame alguém?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,22 @@ Perguntas de uma variável por vez. A voz adquire gentileza quando precisa dizer
 | Compostura | Determinação | 2 | 1d20 + 4 | Mesa 2.0 |
 | Histórico de sintomas | Intelecto | 2 | 1d20 + 5 | Expansão |
 | Entrevista | Percepção | 2 | 1d20 + 4 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +0 | 1d4 | contato | conter em vez de dano |
+
+**Uma urgência de cada vez** · 1 PE, uma vez por cena. Medicina +6. Ação de estabilização em contato, CD 12 ou 16 em condição precária. Antes de rolar, designa um auxiliar com material. Em sucesso o paciente estabiliza e o auxiliar ganha +1 na próxima ação de cuidado a outra pessoa. Empate só estabiliza com gasto de material ou tempo. Falha não interrompe o relógio.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

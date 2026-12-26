@@ -37,7 +37,7 @@ Frases protocoladas entre respirações curtas. Passa a falar mais devagar ao le
 
 > *“O que a senhora quer que eu diga quando voltar?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,25 @@ Frases protocoladas entre respirações curtas. Passa a falar mais devagar ao le
 | Rotas | Intelecto | 2 | 1d20 + 3 | Mesa 2.0 |
 | Resistência | Vigor | 2 | 1d20 + 3 | Mesa 2.0 |
 | Transmissão fiel | Intelecto | 1 | 1d20 + 2 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +2 (DEF 12). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada curta | condicional | Espadas +2 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**O aviso passa** · Golpe com espada curta, uma ação, 1 PE, intervalo 2. Um alvo em alcance contato. 1d20 + 2 contra DEF ou reação. No acerto, 1d6 de dano físico. Se um portador substituto estiver junto e aceitar, transfere o aviso selado sem uma segunda ação. Registrar troca de custódia. Não cria cópia. Em falha perde o custo e não aplica efeito.
+
+**Recado inteiro** · Ação, 1 PE, uma vez por cena. Transmissão fiel +2 contra CD 12 quando houver pressão. Sob ruído, repete uma frase que recebeu sem perder sua ressalva. O ouvinte distingue ordem de alerta e pode agir em sua própria vez. Não autentica o remetente. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

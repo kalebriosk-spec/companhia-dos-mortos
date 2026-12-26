@@ -37,7 +37,7 @@
 
 Os detalhes de bastidores e os segredos associados permanecem reservados até que Kylle possa conhecê-los.
 
-## Estado atual da cena
+## Cena de abertura (histórico)
 
 **Ano 5 · Brumas · Dia 12 · aproximadamente 08h51 — Casa de Custódia de Pedra Fria.**
 
@@ -50,6 +50,10 @@ Os detalhes de bastidores e os segredos associados permanecem reservados até qu
 - Elira confirmou a formalização: a execução foi comutada sob condição, e a custódia será transferida à Companhia dos Mortos.
 - Odran Kest informou que o próximo passo é a apresentação à tenente Sava Renn.
 - A incorporação jurídica está formalizada; a transferência física e integração à unidade ainda estão em andamento.
+
+## Estado atual da cena
+
+**Ano 5 · Brumas · Dia 13 · depois de 07h16 — carroça a caminho de Sal Negro.** O horário depois da última marca explícita não foi medido. A saída da carvoaria e o confronto já jogado na estrada são anteriores à conversa corrente. Usar a [continuidade do mestre](../MESTRE/ESTADO_VIVO.md); esta revisão das regras não constitui passagem de tempo.
 
 ## Dados do protagonista sob controle do jogador
 

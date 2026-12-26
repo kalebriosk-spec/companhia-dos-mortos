@@ -37,7 +37,7 @@ Grave e tranquilo, irrita-se com elogios no momento errado.
 
 > *“Se eu tiver que ir agora, olha a última sala por mim.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,26 @@ Grave e tranquilo, irrita-se com elogios no momento errado.
 | Carga | Força | 2 | 1d20 + 4 | Mesa 2.0 |
 | Compostura | Determinação | 2 | 1d20 + 4 | Mesa 2.0 |
 | Atletismo | Força | 2 | 1d20 + 4 | Expansão |
+| Hastes | Força | 2 | 1d20 + 4 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0 sem confirmação, 2 se média equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Lança de serviço | condicional | Hastes +4 | 1d6 | próximo | negar aproximação em vez de dano |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Por último** · Golpe com lança de serviço, uma ação, 2 PE, intervalo 1. Um alvo em alcance próximo. 1d20 + 4 contra DEF ou reação. No acerto, 1d6 de dano físico. Se for o último da fila na zona, ganha Guarda contra o próximo oponente que entrar ali. O efeito cessa ao deixar a zona. Em falha perde o custo e não aplica efeito.
+
+**Fecho de coluna** · Ação, 2 PE, uma vez por cena. Formação +4 contra CD 12 quando houver pressão. Se permanecer na zona até a saída do último aliado visível, até dois retirantes ganham Guarda contra a mesma ameaça enquanto cruzam a passagem. Rurik não usa seu deslocamento nessa troca. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

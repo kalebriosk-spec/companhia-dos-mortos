@@ -37,7 +37,7 @@ Voz que alcança longe. Baixa o tom para pronunciar um nome difícil.
 
 > *“Como é que a sua mãe pronuncia?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,26 @@ Voz que alcança longe. Baixa o tom para pronunciar um nome difícil.
 | Chamada | Determinação | 2 | 1d20 + 3 | Mesa 2.0 |
 | Formação | Vigor | 1 | 1d20 + 2 | Mesa 2.0 |
 | Memória de vozes | Percepção | 2 | 1d20 + 4 | Expansão |
+| Hastes | Força | 1 | 1d20 + 3 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0 sem confirmação, 1 se leve equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Lança de serviço | condicional | Hastes +3 | 1d6 | próximo | negar aproximação em vez de dano |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Quem respondeu?** · Golpe com lança de serviço, uma ação, 1 PE, intervalo 1. Um alvo em alcance próximo. 1d20 + 3 contra DEF ou reação. No acerto, 1d6 de dano físico. Após uma chamada, um aliado que respondeu pode localizar Aren mesmo com visibilidade ruim e recebe +1 no próximo teste de orientação até ele. Em falha perde o custo e não aplica efeito.
+
+**Duas vozes iguais** · Ação, 0 PE, uma vez por cena. Memória de vozes +4 contra CD 16 quando houver pressão. Distingue duas respostas de um mesmo interlocutor conhecido de duas pessoas distintas quando há diferença audível. Se forem idênticas, assinala a dúvida e poupa a próxima contagem de uma duplicação. Não desfaz uma ilusão. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

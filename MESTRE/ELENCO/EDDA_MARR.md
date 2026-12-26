@@ -37,7 +37,7 @@ Fala devagar, chama pelo ofício. Não levanta a voz para o conselho.
 
 > *“Leva essa panela. No caminho você me conta quem está procurando.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,22 @@ Fala devagar, chama pelo ofício. Não levanta a voz para o conselho.
 | Leitura | Percepção | 2 | 1d20 + 4 | Mesa 2.0 |
 | Organização | Intelecto | 2 | 1d20 + 4 | Expansão |
 | Negociação | Determinação | 2 | 1d20 + 5 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +0 (DEF 10). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +0 | 1d4 | contato | conter em vez de dano |
+
+**Fala a testemunha** · Ação, 0 PE, uma vez por cena. Mediação +5 contra CD 16 quando houver pressão. Entre interlocutores dispostos, estabelece uma intervenção sem interrupções. Uma testemunha pode fazer um relato curto, sem a penalidade do tumulto. Acordo ou trégua posterior depende de cada presente. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

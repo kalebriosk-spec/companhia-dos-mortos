@@ -12,11 +12,11 @@ Origem em 26/12/2026 · Airtable, Companhia dos Mortos · Mestre (spoilers). A p
 
 ## Continuidade
 
-### 00 · Retomada
+### 00 · Retomada (registro histórico)
 
 **Estado** · Jogado · 13 Brumas A5 06h26
 
-Carvoaria na estrada. Última fala de Kylle “Nossa”. Liora relata mulher à porta, ausente na abertura. Sava ordenou levar civis a Sal Negro. Ninguém embarcou ainda em cena. Sem salto ou reação imposta.
+Carvoaria na estrada. Última fala de Kylle “Nossa”. Liora relata mulher à porta, ausente na abertura. Sava ordenou levar civis a Sal Negro. Ninguém embarcara naquele ponto da cena. Este registro histórico não é o ponto de retomada vigente; conferir [estado vivo](../MESTRE/ESTADO_VIVO.md).
 
 **Consequências** · Sessão 02 é divisão editorial. Plano 01 já cobria a estação. Manter preparação original. Não declarar sessão encerrada por destino.
 

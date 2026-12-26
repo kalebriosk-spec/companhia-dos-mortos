@@ -1,10 +1,17 @@
 # Fichas do mestre · Companhia dos Mortos
 
-**Bastidores com spoilers · Mesa 2.0.** Este índice abre os dossiês individuais. A ficha no destino de cada nome é a referência para interpretar, resolver e persistir alterações. Os números desta página são máximos de referência.
+**Bastidores com spoilers · Mesa 2.1.** Este índice abre os dossiês individuais. A ficha no destino de cada nome é a referência para interpretar, resolver e persistir alterações. Os números desta página são máximos de referência.
 
 ## Consulta antes de narrar
 
-1. Conferir [retomada e preparação](../PLANEJAMENTO/SESSOES_02_A_04.md), [estado vivo](ESTADO_VIVO.md) e [regras vigentes](../SISTEMA/REGRAS_DE_MESA.md). A cena permanece na carvoaria, Dia 13 de Brumas do Ano 5, 06h26. Nenhum embarque ou encontro novo foi jogado.
+[Consulta de ações](ACOES_RAPIDAS.md) · [Perfis, alcance e dano](../SISTEMA/DANO_E_ACOES.md) · [Procedimento curto](../SISTEMA/RESOLUCAO.md)
+
+**Cobertura 2.1.** 74 humanos do índice anterior e dois civis encontrados depois. As duas referências sem corpo identificado continuam suspensas. Dois antagonistas, dez dossiês do bestiário original, uma montaria conhecida e uma manifestação já encerrada têm regras específicas. Os postos sem nome da casa têm recursos individuais no dossiê do responsável. Não contar os três indivíduos de uma espécie como três dossiês. Não duplicar uma pessoa por nome de guerra.
+
+**Leitura de uma ficha.** Ver primeiro condição e disponibilidade, depois “Ações de campo”. A linha de arma fornece a rolagem completa e não confirma posse. As perícias de item marcadas Perfil 2.1 representam aptidão de preparação, sem cobrança de marcas anteriores. Em divergência de números, vale a ficha individual e o estado corrente. Perícias de combate não mudam o passado de ninguém. Habilidades de ofício não são práticas sobrenaturais. Atualizar os totais derivados e a consulta rápida quando o perfil mudar.
+
+
+1. Conferir [retomada e preparação](../PLANEJAMENTO/SESSOES_02_A_04.md), [estado vivo](ESTADO_VIVO.md) e [regras vigentes](../SISTEMA/REGRAS_DE_MESA.md). A marca das 06h26 é histórica. A conversa na carroça é posterior ao resgate e ao confronto da estrada. A revisão das regras não avança a cena.
 2. Abrir a ficha de quem participa e conferir local, reservas, limitações, intenção, relações e fonte de cada informação. As três falas são amostras de voz, nunca falas que se presume terem ocorrido. Não mostrar dossiês ao jogador.
 3. Usar [perigos e distâncias](AMEACAS.md) para ações em paralelo. Depois de uma mudança, registrar causa, hora, recursos, condição, notícia e testemunhas na ficha e no estado vivo. Atualizar o índice apenas se mudar um valor de referência.
 
@@ -58,6 +65,8 @@
 |---|---|---:|---:|---:|---:|
 | [Neris Fol](ELENCO/NERIS_FOL.md) | Neris Fol · 46 anos · moleira de Bren | 16 | 11 | 13 | 11 |
 | [Aldren](ELENCO/ALDREN.md) | Cocheiro adulto · pai de Liora · reencontrado junto à carvoaria | 16 | 11 | 14 | 11 |
+| [Merena Talven](ELENCO/MERENA_TALVEN.md) | Viajante · família de Aldren e Liora · restrição de marcha | 16 | 11 | 16 | 11 |
+| [Oren](ELENCO/OREN.md) | Cocheiro · testemunha de viagem | 16 | 11 | 14 | 11 |
 | [Liora filha de Aldren](ELENCO/LIORA_FILHA_DE_ALDREN.md) | Liora · filha de Aldren · testemunha da carvoaria · idade não fixada | 12 | 9 | 12 | 11 |
 | [Orel Sima](ELENCO/OREL_SIMA.md) | Orel Sima · 39 anos · vidraceiro e passageiro | 16 | 11 | 14 | 11 |
 | [Dena Ul](ELENCO/DENA_UL.md) | Dena Ul · 58 anos · parteira e passageira | 16 | 10 | 16 | 10 |
@@ -126,7 +135,7 @@
 - [Vesper](ELENCO/VESPER.md) · Referência condicional. Identidade, natureza e capacidades desconhecidas. Não ativar sem confirmação.
 - [Mulher relatada à porta](ELENCO/MULHER_RELATADA_A_PORTA.md) · Apenas relato. Não ativar sem confirmar existência e natureza.
 
-O soldado descrito por Liora e a esposa de Aldren continuam referências de testemunho. Consultar [Liora](ELENCO/LIORA_FILHA_DE_ALDREN.md) e [Aldren](ELENCO/ALDREN.md) antes de qualquer identificação.
+O soldado descrito por Liora continua referência de testemunho. A esposa de Aldren foi encontrada e identificou-se como Merena Talven. Isso não identifica a mulher do relato à porta. Consultar [Liora](ELENCO/LIORA_FILHA_DE_ALDREN.md) e [Aldren](ELENCO/ALDREN.md) antes de qualquer identificação.
 
 ## Antagonistas
 
@@ -134,6 +143,11 @@ O soldado descrito por Liora e a esposa de Aldren continuam referências de test
 |---|---|---|
 | [Baltasar Ors](ANTAGONISTAS/BALTASAR_ORS.md) | Barqueiros, regressos e dependência pessoal | Autoridade comprada, crueldade voluntária, força humana e aliados falíveis |
 | [Ossana do Meio-Dia](ANTAGONISTAS/OSSANA.md) | Banhos de Amora | Poder territorial, calor e custo físico extremo |
+
+## Companhia animal e encontro encerrado
+
+- [Bruma](BESTIARIO/BRUMA.md) · Égua de Ysra, sem disponibilidade presumida.
+- [Vozes da estrada](BESTIARIO/VOZES_DA_ESTRADA.md) · Registro técnico do encontro já encerrado com a figura de sobretudo. Sem agenda ativa.
 
 ## Fenômenos e criaturas condicionais
 
@@ -156,3 +170,4 @@ Reservas ausentes (—) não se aplicam. Fenômenos obedecem aos gatilhos, custo
 |---|---|---|---|---|
 | Conversão 2.0 | Elenco | Criação de fichas | Sem gasto retroativo | Verificar na entrada |
 | Expansão | Elenco e bestiário | 80 entradas originais desenvolvidas e 8 novas | Nenhuma cena avançada | Conferir os dossiês e o registro de ameaças |
+| Mesa 2.1 | Elenco, antagonistas e bestiário | Ações e perfis por dados | Sem alteração retroativa de saldos | Conferir custo e estado antes do próximo teste |

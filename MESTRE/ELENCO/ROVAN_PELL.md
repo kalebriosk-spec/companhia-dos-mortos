@@ -37,7 +37,7 @@ Formal, gosta de ouvir os cargos completos. Quando acuado repete uma pergunta cu
 
 > *“Anote o seu nome antes do meu.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,22 @@ Formal, gosta de ouvir os cargos completos. Quando acuado repete uma pergunta cu
 | Selos | Intelecto | 2 | 1d20 + 4 | Mesa 2.0 |
 | Negociação | Determinação | 1 | 1d20 + 3 | Expansão |
 | Argumentação | Determinação | 2 | 1d20 + 4 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +0 (DEF 10). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Sob testemunho** · Ação, 0 PE, uma vez por cena. Protocolo +4 contra CD 12 quando houver pressão. Se houver documento e alguém disposto a recebê-lo, registra a passagem de custódia sob pressão. Quem conferir a cadeia logo depois ganha +1. A contestação do conteúdo continua possível. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

@@ -37,7 +37,7 @@ Frases simples, palavras repetidas quando o interrompem.
 
 > *“Tira o copo. Agora me pergunta o que eu enxergava.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Frases simples, palavras repetidas quando o interrompem.
 | Resistência | Vigor | 2 | 1d20 + 4 | Mesa 2.0 |
 | Memória visual | Percepção | 2 | 1d20 + 3 | Expansão |
 | Instrução | Determinação | 1 | 1d20 + 3 | Expansão |
+| Hastes | Força | 2 | 1d20 + 4 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0 sem confirmação, 2 se média equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Lança de serviço | condicional | Hastes +4 | 1d6 | próximo | negar aproximação em vez de dano |
+| Desarmado | sem item | Luta corporal +2 | 1d4 | contato | conter em vez de dano |
+
+**Lado a lado** · Golpe com lança de serviço, uma ação, 2 PE, intervalo 1. Um alvo em alcance próximo. 1d20 + 4 contra DEF ou reação. No acerto, 1d6 de dano físico. Um parceiro que já estava na mesma zona ganha Guarda se permanecer ali. Se Bel mudar de zona antes do uso, perde-se essa ajuda. Em falha perde o custo e não aplica efeito.
+
+**Do meu lugar** · Ação, 1 PE, uma vez por cena. Memória visual +3 contra CD 12 quando houver pressão. Sinaliza a zona em que viu por último alguém sair da formação. Um companheiro recebe +1 na próxima busca ali. Se o alvo já partiu, só é possível encontrar vestígios. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

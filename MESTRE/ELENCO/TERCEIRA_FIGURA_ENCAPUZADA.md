@@ -37,7 +37,7 @@ Voz de trabalho provisória, econômica e inquieta. Não atribuir retroativament
 
 > *“Quem vai confirmar que voltamos?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -58,6 +58,25 @@ Voz de trabalho provisória, econômica e inquieta. Não atribuir retroativament
 | Furtividade | Agilidade | 1 | 1d20 + 2 | Mesa 2.0 |
 | Resistência | Vigor | 1 | 1d20 + 2 | Mesa 2.0 |
 | Observação | Percepção | 1 | 1d20 + 2 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada curta | condicional | Espadas +1 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Entre os pinheiros** · Golpe com espada curta, uma ação, 1 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 1 contra DEF ou reação. No acerto, 1d6 de dano físico. Se já houver cobertura, encerra o contato e ganha +1 no próximo teste de Furtividade para deixar a zona. A posição continua conhecida até o teste. Em falha perde o custo e não aplica efeito.
+
+**Sumir da conversa** · 1 PE, uma vez por cena. Furtividade +2. Só com cobertura ao sair do contato. Usar Furtividade contra Vigilância de um observador ou sua passiva. Sucesso deixa sua posição incerta para esse observador até novo avistamento. Empate revela a direção. Falha mantém o contato. Sem invisibilidade ou deslocamento extra.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

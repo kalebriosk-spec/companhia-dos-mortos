@@ -25,6 +25,10 @@ Registrar quem levou a tigela, se a levou, e quem ouviu o relato. A neve e o tr�
 
 Observação CD 12 para comparar ângulos sob pressa. Em silêncio e com tempo, a diferença visível é gratuita. Rastreio CD 16 só se restar trecho preservado. O fracasso deixa a origem incerta. Ouvir a história não custa SAN.
 
+### Verificação de campo · Mesa 2.1
+
 **Ficha física suspensa.** Nenhuma fala, intenção, ataque, condição vital ou vínculo estabelecido. Se ficar demonstrada uma pessoa, usar ou criar a ficha dela antes de qualquer confronto. Se houver um efeito, usar apenas a ficha do efeito aplicável. Se a explicação for uma percepção equivocada, conservar o depoimento sem transformar a testemunha em mentirosa.
 
 [Continuidade e relatos](../../PLANEJAMENTO/SESSOES_02_A_04.md) · [Índice](../FICHAS_NPCS.md)
+
+**Sem turno, arma, dano ou magia até a identificação.** Se for uma referência duplicada, consultar o dossiê existente com seus gastos e intervalos reais. Se for um novo agente, fixar a natureza e completar um [perfil de ação](../../SISTEMA/DANO_E_ACOES.md) antes da primeira disputa. Não tratar a lacuna como imunidade.

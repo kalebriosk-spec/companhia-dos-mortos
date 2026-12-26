@@ -37,7 +37,7 @@ Voz muito baixa para a patente. Quando tenso passa da pessoa para o posto.
 
 > *“Quero o parecer da enfermaria antes do meu.”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,26 @@ Voz muito baixa para a patente. Quando tenso passa da pessoa para o posto.
 | Ordens | Intelecto | 2 | 1d20 + 4 | Mesa 2.0 |
 | Negociação | Determinação | 2 | 1d20 + 5 | Expansão |
 | Compostura | Determinação | 2 | 1d20 + 5 | Expansão |
+| Espadas | Agilidade | 2 | 1d20 + 3 | Perfil 2.1 |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +1 (DEF 11), aparo compatível +3 com o item (DEF 13). **Proteção** · 0 sem confirmação, 2 se média equipada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Espada | condicional | Espadas +3 | 1d6 | contato | aparo compatível |
+| Desarmado | sem item | Luta corporal +1 | 1d4 | contato | conter em vez de dano |
+
+**Mandato contestado** · Golpe com espada, uma ação, 2 PE, intervalo 1. Um alvo em alcance contato. 1d20 + 3 contra DEF ou reação. No acerto, 1d6 de dano físico. Se houver disputa imediata pela guarda de um símbolo de autoridade, pode manter o objeto consigo apesar de um efeito secundário de largar. Não anula uma ação declarada para tomar o objeto. Em falha perde o custo e não aplica efeito.
+
+**Ordem de substituição** · Ação, 1 PE, uma vez por cena. Ordens +4 contra CD 16 quando houver pressão. Aponta o trecho válido de uma ordem vigente. Um delegado disposto e presente pode assumir uma tarefa na própria vez, sem a penalidade de instruções contraditórias. Não recebe outra ação ou nomeação permanente. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Ceder terreno** · Reação, 1 PE, intervalo 1. Se houver para onde recuar, gastar também o deslocamento disponível e receber +1 na própria defesa. Resolver a defesa na posição inicial. Em vitória, recuar para a zona livre anunciada.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

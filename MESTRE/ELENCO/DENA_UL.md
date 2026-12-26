@@ -39,7 +39,7 @@ Cadência lenta, curiosidade pelos nomes. Quando perde a paciência responde com
 
 > *“Quem daqui consegue chegar antes de mim?”*
 
-## Ficha de jogo · Mesa 2.0
+## Ficha de jogo · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -60,6 +60,22 @@ Cadência lenta, curiosidade pelos nomes. Quando perde a paciência responde com
 | Triagem | Percepção | 2 | 1d20 + 4 | Mesa 2.0 |
 | Acolhimento | Determinação | 2 | 1d20 + 4 | Mesa 2.0 |
 | Memória de famílias | Intelecto | 2 | 1d20 + 4 | Expansão |
+
+### Ações de campo · Mesa 2.1
+
+**Defesa** · esquiva comum +0 (DEF 10). **Proteção** · 0, sem peça confirmada. Só vale na área coberta. **PM** · 0/0, sem práticas.
+
+**Ataque comum** · Uma ação, 0 PE, um alvo contra DEF ou reação. Role 1d20 + o total da linha. O dano só entra no acerto. “Visto” exige confirmar disponibilidade atual. “Condicional” só vale se houver entrega ou posse comprovada.
+
+| Perfil | Vínculo | Teste total | Dano | Alcance | Opção ou limite |
+| --- | --- | --- | --- | --- | --- |
+| Desarmado | sem item | Luta corporal +0 | 1d4 | contato | conter em vez de dano |
+
+**Um rosto conhecido** · Ação, 0 PE, uma vez por cena. Acolhimento +4 contra CD 12 quando houver pressão. Com privacidade e uma testemunha disposta, remove a penalidade de tumulto da próxima entrevista sobre família. A pessoa pode parar a qualquer instante. Não vale como cura ou recuperação de SAN. Empate obtém o efeito com uma ação de atraso. Falha gasta a tentativa sem o benefício.
+
+**Pedir passagem** · Reação de apoio, 0 PE, uma vez por cena. Ao notar perigo que um aliado próximo não percebeu, avisa se puder se comunicar. O aliado ganha +1 na defesa contra esse perigo. Não move ninguém.
+
+[Custos, margem e estados](../../SISTEMA/DANO_E_ACOES.md) · Registrar na ficha o saldo, o uso por cena e a próxima troca disponível.
 
 ### Decisão sob pressão
 

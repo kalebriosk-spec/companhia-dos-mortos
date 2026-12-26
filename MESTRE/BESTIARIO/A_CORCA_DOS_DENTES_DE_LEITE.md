@@ -27,8 +27,8 @@ O exemplar da Marca percorre as pastagens da **Baixa do Linho**, a 3 km da marge
 | Comportamento | Resolução |
 |---|---|
 | Reclamar o leito | A primeira ação exibe a boca, sem dano. A linha branca cresce pelo chão até o limite do leito. Se saírem e ela puder dormir, o confronto termina. |
-| Dobra de geada | Na ação posterior gasta 4 PM, alcança só o chão demarcado e contínuo à frente da boca. Vigor com Resistência CD 16. Falha custa 6 PV pelo frio e 4 PE, empate custa 2 PE, sucesso pleno evita. Não somar margem. Água corrente e descontinuidade do chão interrompem. Precisa de nova exibição antes de repetir. |
-| Defender o repouso | Se acuada ou desalojada, usa Encontrão +6, dano 9 anunciado pela corrida livre de pelo menos um deslocamento, 4 sem esse espaço. Aplica proteção e margem. Em vez do dano pode expulsar alguém do leito por disputa. Uma ação por troca, sem combinar com a geada. |
+| Dobra de geada | Na ação posterior gasta 4 PM, alcança só o chão demarcado e contínuo à frente da boca. Vigor com Resistência CD 16. Falha custa 2d4 + 1 PV pelo frio interno e 4 PE, empate custa 2 PE, sucesso pleno evita. Não somar margem. Água corrente e descontinuidade do chão interrompem. Precisa de nova exibição antes de repetir. |
+| Defender o repouso | Se acuada ou desalojada, usa Encontrão +6, dano físico de 2d8 anunciado pela corrida livre de pelo menos um deslocamento, 1d8 sem esse espaço. Aplica proteção e margem. Em vez do dano pode expulsar alguém do leito por disputa. Uma ação por troca, sem combinar com a geada. |
 | Fuga | A 8 PV ou menos procura a mata, exceto se fisicamente impedida. Sem PM, a boca só exibe o pasto verdadeiro. Recupera 2 PM por noite segura de oito horas. Repousos curtos seguem PE normal. |
 
 Uma única dobra pode deixar vários combatentes vulneráveis ao encontro seguinte. Dizer quem ainda está no retângulo antes de resolver. Ver o inverno na boca pela primeira vez pode provocar SAN CD 12, sem efeito de obediência.
@@ -37,10 +37,25 @@ Uma única dobra pode deixar vários combatentes vulneráveis ao encontro seguin
 
 Um fazendeiro quer mover o rebanho antes que a visitante volte. Um povoado vende as supostas sementes como proteção contra o frio e passa a depender do retorno do animal. Um dente antigo, já frio, pode expor o engano. A esterilidade de um pedaço de pasto dura até o próximo degelo. A morte da corça encerra as novas dobras e não recupera o que foi perdido.
 
+## Ações de campo · Mesa 2.1
+
+**Leito de inverno.** Registrar três estados, leito desocupado, avisado ou em repouso. Só uma ação por troca. O brilho nos dentes torna a área demarcada visível antes de entrar nela. O aviso não é um ataque. Sair do leito e deixá-lo disponível interrompe a escalada.
+
+| Escolha | Custo e sinal | Desfecho e nova janela |
+|---|---|---|
+| Janela no pasto | Exibe a dobra, 0 PM, uma ação. Delimitar o chão contínuo em frente à boca. | Sem PV. Quem ainda puder se afastar tem uma troca de aviso. Não exige teste para notar a linha. Sem PM só se vê relva comum. |
+| Dobra de geada | 4 PM, outra ação. Faixa já avisada, V + Resistência CD 16 por exposto. | Sucesso evita. Empate −2 PE. Falha perde 2d4 + 1 PV internos e 4 PE. Uma rolagem pela área, sem margem ou proteção física. Apagar o aviso, mesmo se ninguém ficou. Dois usos no máximo com 8 PM sem recuperação. |
+| Retomar o leito | 0 PE, um alvo em contato, Encontrão +6 contra defesa. Abaixar a cabeça e arrancar sinaliza o espaço livre. | 2d8 físicos se houve o deslocamento livre anunciado ou 1d8 sem corrida. Alternativa sem dano, expulsar do leito. Não resolve a dobra na mesma troca. |
+| O calor que ficou | 2 PM em vez de uma dobra, uma ação, uma vez por cena. Há uma marca quente de repouso visível em chão seco. | Dobra +5 contra CD 12. Sucesso mostra qual de duas marcas próximas ainda retém calor. Empate custa uma ação extra. Falha dissipa o vestígio. Não localiza o dono. Água corrente corta a leitura. |
+
+A 12 PV ou menos, penalidade física. A 8 ou menos, prioriza retirada com Corrida +5, se capaz. Geada não atravessa descontinuidade. O repouso de seis horas não repõe PM. A primeira visão sobrenatural pode custar SAN pela regra de CD 12.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Marcar alvos, custo, efeito e próxima janela no registro abaixo.
+
 ## Continuidade em mesa
 
 | Hora e lugar | Gatilho e testemunha | Ação, custo e condição | Próxima iniciativa |
 |---|---|---|---|
 | Preparação | Sem encontro imposto | Sem consumo em jogo | Verificar habitat e condição |
 
-[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.0](../../SISTEMA/REGRAS_DE_MESA.md)
+[Perigos e distâncias](../AMEACAS.md) · [Índice](../FICHAS_NPCS.md) · [Mesa 2.1](../../SISTEMA/REGRAS_DE_MESA.md)

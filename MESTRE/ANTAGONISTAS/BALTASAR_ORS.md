@@ -91,7 +91,7 @@ Os postos abaixo permitem resolver a oposição quando alguém ainda não tem no
 2. **Quem ainda pode sair?** No galpão há pares de roupas de famílias diferentes, um trabalhador pede para enviar o pagamento a outra casa e a confraria conhece a diferença entre licença de transporte e poder de custódia. Ameaçar o trabalhador pode fazê-lo defender Ors por medo de perder o acordo.
 3. **Por que o deixam mandar?** Há vivos que teriam morrido sem o capitão. Um depoimento sincero a favor dele pode abrir caminho para a mãe ser ouvida, desde que sobreviva à vergonha de falar. Também é possível negociar com os remadores, ignorar o ramal ou aceitar a ajuda com condições explícitas.
 
-## Ficha de confronto · Mesa 2.0
+## Ficha de confronto · Mesa 2.1
 
 | Força | Agilidade | Vigor | Percepção | Intelecto | Determinação |
 |---:|---:|---:|---:|---:|---:|
@@ -103,7 +103,7 @@ Os postos abaixo permitem resolver a oposição quando alguém ainda não tem no
 
 | Perícia | Grau | Total | Competência delimitada |
 |---|---:|---:|---|
-| Luta corporal | 3 | F +6 | Disputa corporal, impacto forte 4 ou contenção |
+| Luta corporal | 3 | F +6 | Disputa corporal, 1d8 físico ou contenção |
 | Persuasão | 3 | D +6 | Oferecer algo de que dispõe |
 | Intimidação | 2 | D +5 | Só se o risco for crível |
 | Leitura de pessoas | 2 | P +4 | Perceber hesitação, sem ler pensamentos |
@@ -113,7 +113,36 @@ Os postos abaixo permitem resolver a oposição quando alguém ainda não tem no
 
 **Proteção.** Em casa, 0. Em viagem, 2 no tronco se preparado e vestido. Primeiro desgaste a 12 PV. Nenhum poder, imunidade ou cura especial. Sujeito a ferimentos e ao relógio de morte comum. Sem lesão ativa, sem marcas iniciais.
 
-**Jeito de agir.** Quando precisa parecer generoso diante de público, prefere contenção a dano. Se falhar e for ridicularizado, pode gastar 2 PE em Impulso na próxima disputa física (+8 antes do dado). Se já decidiu matar e houver confronto armado, dano comum 6, teste de Agilidade sem treino específico +2. Não soma força à precisão. Se o resultado depende dos veteranos, cada presente precisa agir e escolher por si, sem bônus de multidão inventado.
+**Jeito de agir.** Quando precisa parecer generoso diante de público, prefere contenção a dano. Se falhar e for ridicularizado, pode gastar 2 PE em Impulso na próxima disputa física (+8 antes do dado). Se já decidiu matar e houver confronto armado, dano comum de 1d6, teste de Agilidade sem treino específico +2. Não soma força à precisão. Se o resultado depende dos veteranos, cada presente precisa agir e escolher por si, sem bônus de multidão inventado.
+
+## Ações de campo · Mesa 2.1
+
+**Perfil.** Humano, sem PM. Uma ação, um deslocamento e as defesas humanas, inclusive o custo de defesa adicional. DEF 12, Esquiva +3 se houver espaço. Proteção 0 na casa ou 2 onde coberto se equipado em viagem. Não criar um item pela simples menção de um perfil.
+
+| Escolha | Alcance e preço | Resolução |
+|---|---|---|
+| O abraço do capitão | Um alvo em contato, 0 PE, uma ação. | Luta corporal +6 contra defesa. Acerto causa 1d8 físico **ou** contenção. Fuga em disputa contra +6. A contenção termina ao largar ou perder o controle. Não gera dano periódico. |
+| Espada de serviço | Condicional à presença da peça, contato, 0 PE, uma ação. | Espadas sem treino, A +2 contra defesa, 1d6 físico. Sem somar o grau de Luta. |
+| O senhor da casa | 2 PE, intervalo 1, uma ação. Só se já sustenta uma contenção diante de testemunhas. | Nova disputa de Luta +6. Em vitória mantém a contenção e desloca ambos uma zona acessível gastando o movimento. Sem dano. No empate avança com custo comum. Na derrota a pessoa fica livre. |
+| A porta está aberta | Uma oferta efetiva diante de um aliado hesitante, 1 PE e uma ação, uma vez por cena. | Persuasão +6 CD 16 se a concessão for desejada. Sucesso dá +1 na próxima ação livremente aceita ligada à oferta. Empate exige entregar o bem antes. Falha deixa o custo e a escolha do aliado. Não concede turno extra. |
+| A plateia se cala | Reação quando um aliado junto é ameaçado diante de público, 1 PE, intervalo 1. | Pode tomar o lugar dele contra um ataque individual se houver espaço. Resolve uma única Esquiva +3 com a própria proteção. Consome uma defesa. Não desvia efeitos de área. |
+
+**Quebra de compostura.** Se alguém ridicularizar uma falha dele diante de testemunhas, pode preferir o Impulso de 2 PE sobre a Luta comum, +8 só para aquele d20. Não cabe junto a técnica. Não compra turno nem elimina a possibilidade de recuo, medo ou negociação.
+
+### Outras pessoas da casa
+
+Um turno, uma defesa gratuita, PE e escolhas por indivíduo, nunca pelo lote. A coluna de ataque é o que se usa quando existe uma disputa plausível. Arma ou proteção condicional exige comprovação. Ataques comuns gastam 0 PE e uma ação contra DEF ou reação. Proteção 0 se nada estiver vestido. Todos têm 0 PM.
+
+| Perfil individual | Ataque e dano de jogo | Ação própria, uma vez por cena |
+|---|---|---|
+| Remador | Desarmado F +2, 1d4 em contato. | **A margem conhecida** · 1 PE, Navegação +3 CD 12. Aponta desembarque acessível. +1 na próxima saída de uma pessoa. Empate leva uma ação extra, falha não encontra vaga. |
+| Escolta | Luta +4, 1d4 em contato ou contenção. Se equipada, espada de serviço, A 2 + Espadas 1 = +3, 1d6 em contato, proteção 1 se leve. | **Ficar de guarda** · reação, 1 PE, dá Guarda a um aliado próximo antes da defesa dele se estiver na mesma zona. Perde uma defesa própria. |
+| Veterano da casa | Desarmado F +1, 1d4 em contato. | **O que ficou na cozinha** · 0 PE, Provisões +4 CD 12. Separa uma unidade existente. Empate demora outra ação. Falha deixa o lote por conferir. |
+| Trabalhador civil | Desarmado F +1, 1d4 em contato se encurralado. | **Outra saída** · 1 PE, Ofício +3 CD 12. Orienta uma pessoa até uma passagem de serviço conhecida. Empate gasta também o deslocamento do guia. Falha perde tempo. |
+
+Marcar separadamente os 3 remadores, 4 escoltas, 2 veteranos e 8 trabalhadores que de fato participarem. Não reservar todas essas ações para o capitão. O envio de uma dupla reduz a presença na casa.
+
+[Dano, condições e reações](../../SISTEMA/DANO_E_ACOES.md) · Registrar a próxima janela e as despesas na mesma ficha.
 
 **A pior derrota para ele.** Os lugares de que se gaba podem ser providos em viagens comuns pelos próprios remadores. Ver uma família atravessar em segurança sem precisar agradecer a ninguém é motivo para largar uma negociação promissora. Não lhe tira PV nem o obriga a se expor.
 
