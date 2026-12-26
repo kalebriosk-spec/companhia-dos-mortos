@@ -1,87 +1,92 @@
-# Regras de mesa — versão 1.0
+# Companhia dos Mortos · Regras de mesa 2.0
 
-**Status: CANÔNICO PARA O INÍCIO DA CAMPANHA**
+Em vigor a partir da pausa na carvoaria. Substitui a versão 1.0 e as notas mecânicas anteriores, inclusive as da preparação 02–04. Preservar os resultados já jogados. Fichas em PERSONAGENS/FICHA_KYLLE.md e MESTRE/FICHAS_NPCS.md. As fichas do mestre contêm spoilers.
 
-A regra deve resolver incertezas sem roubar espaço da narração. Não usar atributos, níveis, pontos de vida ou listas extensas de perícias.
+## Uma ação, um teste
 
-## 1. Quando rolar
+Declare intenção e risco. Se algo for evidente, certo ou impossível, resolva diretamente. Diga a CD quando avaliável, o bônus e o que está em jogo. Só o jogador rola por Kylle. O mestre rola pelos demais quando houver incerteza. Mostre custos e mudanças da ficha do jogador fora da prosa.
 
-Só existe teste quando:
-- o resultado é incerto;
-- há algo relevante em jogo;
-- falhar ou ter sucesso muda a situação.
+**1d20 + atributo + uma perícia + circunstância**. CD 8 sob pressão leve, 12 exigente, 16 difícil, 20 extrema. Uma ajuda concreta ou condição favorável dá +1, uma adversidade dá −1. Elas se anulam. Ferimentos aplicam sua própria penalidade, apenas a pior pertinente. Não cobrar a mesma dificuldade duas vezes.
 
-Não rolar para tarefas triviais, impossíveis ou sem consequência.
+- Abaixo da CD, a consequência anunciada acontece. Igual, o intento funciona com custo. Acima, sucesso pleno.
+- 1 natural falha com complicação ligada ao risco. 20 natural é excepcional dentro do possível. Em disputa ativa, compare primeiro naturais (20 supera comum, comum supera 1), depois totais. Se empatar, o iniciador tem sucesso com custo. Dois 1 frustram ambos.
+- Com oposição passiva use CD 10 + atributo + perícia pertinente do oponente. Contra Kylle em perigo, dar espaço à resposta e à rolagem do jogador. Uma disputa substitui o teste contra CD.
+- Influência exige argumento ou incentivo plausível. Uma vitória pode obter uma concessão, nunca impor sentimentos, consentimento ou conhecimento. O jogador decide falas, ações e reações de Kylle.
 
-## 2. Teste
+## Atributos e perícias
 
-O jogador rola **1d20** e soma:
-- **+2** quando uma competência estabelecida se aplica claramente;
-- **+1 ou -1** por uma circunstância relevante;
-- no máximo um modificador circunstancial de cada lado.
+0 comum, 1 acima da média, 2 excelente, 3 excepcional. Perícias vão de 0 sem treino a 1 prática, 2 domínio e 3 especialização. Ausentes valem zero. O grau substitui o antigo bônus de competência. Os valores entre parênteses nas fichas indicam o atributo padrão.
 
-O mestre informa a dificuldade antes da rolagem, sempre que o personagem puder avaliar o desafio.
+| Atributo | Exemplos de perícias |
+|---|---|
+| F · Força | Atletismo, luta corporal, carga |
+| A · Agilidade | Espadas, acrobacia, furtividade, equitação, esquiva |
+| V · Vigor | Resistência física, marcha |
+| P · Percepção | Vigilância, rastreio, leitura de pessoas |
+| I · Intelecto | Medicina, investigação, logística, ofícios, tática |
+| D · Determinação | Comando, persuasão, intimidação, compostura, vigília ritual |
 
-| Dificuldade | Valor |
+Usar outro atributo se a abordagem justificar antes da rolagem. Uma especialidade estreita só vale nesse contexto. Espadas não cobre luta desarmada. Acrobacia exige espaço e movimento real. Resistência sustenta esforço, sem reduzir dano direto.
+
+Para novo personagem humano de experiência comparável a Kylle, distribuir 9 pontos de atributo e 6 de perícias, no máximo um atributo 3 e perícias até 2. Civis, veteranos e criaturas recebem valores conforme experiência e limites próprios. Ninguém ganha bônus só por patente.
+
+## Reservas
+
+| Reserva | Máximo | Uso |
+|---|---|---|
+| Vida · PV | 12 + 4V | Dano após proteção |
+| Estamina · PE | 8 + 2V + A | Esforço, reações extras |
+| Sanidade · SAN | 10 + 2D + P | Resistência ao horror ficcional |
+| Mana · PM | 0 fechada, 4 + 2I + D se aberta | Práticas do Limiar aprendidas |
+
+Limitar entre zero e máximo. Iniciar na capacidade salvo condição documentada. Uma lacuna na ficha de NPC permanece desconhecida até a entrada em cena. Confirmar estado antes de usar. Aumento do máximo preserva os pontos perdidos.
+
+### Ritmo e esforço
+
+Fora de conflitos simultâneos, seguir a ficção. Em troca disputada cada um dispõe de deslocamento curto, ação e uma defesa gratuita. Quem já tem a iniciativa age primeiro. Na dúvida, maior A + P, depois simultâneo. Resolver todos antes de repetir. Segunda defesa custa 2 PE. Depois disso usar defesa passiva sem perícia. Sem reação plausível, resolver pela exposição efetiva.
+
+| Opção | Custo e efeito |
+|---|---|
+| Ação comum | 0 PE. Inclui ataque simples, auxílio ou deslocamento prudente |
+| Impulso | 2 PE antes do dado para +2 em esforço físico, uma vez por troca |
+| Manobra | 2 PE. Em sucesso, além do efeito normal, criar espaço, deslocar ou desequilibrar por uma troca (−1 circunstancial quando pertinente) |
+| Recuperar o fôlego | Gastar ação em posição segura para recuperar 3 PE, uma vez por conflito |
+| Marcha forçada | Por trecho extenuante de duas horas, V + Resistência CD 12. Perder 1 PE em sucesso, 2 no empate, 3 na falha |
+
+Escolher impulso ou manobra por ação. Não gastar além do saldo. A zero PE, −2 físico e sem opções pagas. Dez minutos de repouso seguro recuperam 4 PE, uma hora recupera tudo. Esforço de rotina não exige contabilidade.
+
+## Confrontos e ferimentos
+
+Defesa ativa usa esquiva, aparo compatível ou outra resposta plausível. Uma vitória defensiva evita o efeito, sem ataque grátis. Fixar antes do dado se o objetivo é dano, contenção ou outra mudança. Uma contenção bem-sucedida restringe movimento até vencer nova disputa de fuga ou a condição cessar.
+
+| Impacto ficcional | Dano base |
 |---|---:|
-| Simples sob pressão | 8 |
-| Exigente | 12 |
-| Difícil | 16 |
-| Extrema, mas possível | 20 |
+| Contusão menor, treino controlado | 2 |
+| Impacto forte ou queda curta | 4 |
+| Ataque armado comum | 6 |
+| Ameaça esmagadora anunciada | 9 |
 
-## 3. Resultado
+Margem de 5 ou mais soma 2. Um 20 vencedor soma 3 em vez desse bônus ou permite efeito adicional proporcional. Empate ofensivo custa 2 PE ao iniciador ou dá +1 circunstancial à próxima resposta adversária se faltar PE. Proteção na área atingida reduz 1 (leve), 2 (média) ou 3 (pesada), mínimo zero. Sem proteção confirmada, zero. Dano não letal de treino pode encerrar o treino por incapacidade a 1 PV se o risco pactuado permitir.
 
-- **Abaixo da dificuldade:** falha; a consequência depende do risco previamente estabelecido.
-- **Igual à dificuldade:** sucesso com custo, demora, exposição ou concessão.
-- **Acima da dificuldade:** sucesso.
-- **20 natural:** resultado excepcional dentro dos limites da situação.
-- **1 natural:** complicação séria, nunca um desastre arbitrário desconectado da ficção.
+Registrar local, gravidade e limitação. Dano líquido 1–3 leve, 4–6 sério (−1 pertinente), 7–9 grave (−2 pertinente e atendimento urgente), 10+ crítico. A metade dos PV ou menos, −1 físico se não houver penalidade pior de lesão. O mesmo golpe não acumula penalidades. Uma lesão crítica ou zero PV incapacita. Risco mortal concreto pode existir acima de zero, sempre sinalizado quando perceptível.
 
-Uma rolagem não pode permitir o impossível. Um bom resultado não faz uma pessoa atravessar uma muralha, curar instantaneamente uma lesão grave ou convencer alguém contra todos os seus interesses.
+Em risco mortal sem socorro, marcar uma de três caixas por troca completa posterior ou por minuto fora de combate, nunca ambos. Novo dano positivo marca mais uma. Na terceira, morte. Atendimento é uma ação de Medicina CD 12, ou 16 em condição precária. Sucesso estabiliza, empate também consome material ou tempo, falha deixa o relógio correr. Estável a zero continua incapacitado até recuperar PV. Novo dano reabre a urgência. Mesmos limites para todos.
 
-## 4. Competências
+Uma noite segura de oito horas devolve 2 + V PV, mais 2 com cuidado competente e recursos, uma vez por dia. Lesão leve cede após repouso adequado, séria requer dois dias tratados, grave ao menos sete e crítica ao menos quatorze com atendimento. Reavaliar função ao fim do prazo. Sem tratamento adequado, lesões graves ou críticas impedem recuperar PV. Pontos recuperados não apagam sequelas.
 
-Não há lista fixa. As competências são definidas pela história do personagem e registradas na ficha. Exemplos: infantaria, armas de haste, montaria, rastreamento, leitura de mapas, negociação, medicina, ofício.
+## Sanidade e Limiar
 
-O protagonista terá no máximo três competências iniciais com +2. O passado militar não concede automaticamente domínio de todas as armas ou funções.
+SAN representa tensão acumulada em jogo. Só testar D + Compostura diante de horror extraordinário, ruptura sobrenatural ou perda extrema. CD 12, 16 ou 20 conforme intensidade. Falha perde 2, 4 ou 6 respectivamente, empate perde 1, sucesso pleno preserva. Uma vez por fonte por cena, salvo escalada real. A metade ou menos, −1 em concentração e vigílias. A zero, interditar práticas e aplicar −2 em concentração no lugar do −1. Oferecer pausa, apoio ou retirada. O jogador escolhe como interpretar a reação. Uma noite segura restitui 2 SAN e uma cena significativa de amparo ou segurança restitui 1 por dia.
 
-## 5. Conflitos e combate
+O Limiar é raro. Abrir PM exige acontecimento em jogo, aprendizado e registro da prática com sinal, condição, efeito e limite. Estudar relatos não abre mana. Sem prática, nenhum poder. Exemplos para aprendizado futuro, se compatíveis com a história:
 
-Não há turnos obrigatórios. O mestre descreve posição, distância, obstáculos, ameaças visíveis e intenção dos NPCs. O jogador declara a ação do protagonista.
+- Vigília de vestígio · 2 PM, dez minutos junto de sinal existente, D + Vigília CD 12. Percebe repetição local sem identificar autoria. Empate custa 1 SAN, falha consome tempo e mana.
+- Selo de resguardo · 3 PM, material e marca compatíveis, I + Selos CD 16. Atenua uma manifestação conhecida no objeto até amanhecer. Empate dura uma hora. Falha deixa marca inerte.
 
-Quando o resultado for incerto, usa-se um teste apropriado. A dificuldade considera:
-- posição e distância;
-- prontidão e surpresa;
-- terreno e cobertura;
-- número e coordenação dos envolvidos;
-- equipamento;
-- condição física e ferimentos.
+Pagar antes do teste. Sem saldo, prática indisponível. Uma noite segura recupera 2 PM. Não ressuscita, controla mentes nem fornece prova automática. Fenômenos do bestiário seguem seus próprios gatilhos.
 
-Não transformar cada golpe em uma rolagem se a ação puder ser resolvida como um único movimento decisivo.
+## Evolução e registro
 
-## 6. Ferimentos
+Ao fim de cada sessão, conceder 1 marca por desafio significativo enfrentado e 1 por treino ou aprendizado relevante, máximo 2 por sessão. Associar a evidência ao gasto. Perícia custa 2 × novo grau, atributo custa 4 × novo valor. Grau 3 requer marco de especialização. Sem retroatividade automática. NPCs evoluem pelo mesmo custo com registro de atividade em cena ou fora dela.
 
-Ferimentos são registrados por gravidade e efeito, não por pontos de vida.
-
-- **Leve:** dor ou limitação pequena; pode exigir cuidado.
-- **Sério:** prejudica ações específicas; atendimento e repouso importam.
-- **Grave:** limita fortemente a capacidade e exige atendimento urgente.
-- **Crítico:** risco imediato à vida ou incapacidade severa.
-
-O mesmo ferimento não some ao fim da cena. Recuperação depende de tempo, cuidado e condições.
-
-## 7. Morte
-
-Morte não é resultado automático de qualquer falha. Também não existe proteção de protagonista. O risco é comunicado quando perceptível; resultados e consequências seguem a situação estabelecida.
-
-## 8. Rolagens
-
-O jogador realiza as próprias rolagens e informa o resultado. O mestre não rola pelo protagonista. Para NPCs, o mestre resolve a incerteza de forma transparente e proporcional, sem precisar anunciar cada rolagem.
-
-## 9. Evolução
-
-Não há níveis numéricos. O protagonista pode conquistar competências, equipamento, posição, reputação e autoridade por treino, experiência, decisões e consequências concretas. O avanço não é automático por número de cenas.
-
-## 10. Regra de ouro
-
-Se uma regra tornar a cena menos clara, menos justa ou mais lenta sem acrescentar decisão relevante, não a usar. Não criar subsistemas durante a sessão sem explicar e justificar a mudança.
+Ao encerrar cada cena com mudança, atualizar a ficha e anotar data, causa, antes → depois, lesão, restrição e próxima revisão. Persistir também equipamento, condições, marcas e práticas. Não restaurar reservas entre mensagens. Manter fichas ocultas dos NPCs separadas das informações percebidas pelo jogador.

@@ -37,3 +37,7 @@ A companhia é conhecida como **Companhia dos Mortos**.
 A campanha de Kylle está em andamento. O GitHub é a referência principal para continuidade e preparação. O arquivo `PLANEJAMENTO/SESSOES_02_A_04.md` reúne os 61 registros migrados do Airtable em 26/12/2026. A cópia no Airtable permanece como registro da migração.
 
 Os documentos de planejamento contêm spoilers. O mestre apresenta as informações em jogo quando o personagem puder conhecê-las.
+
+## Mesa 2.0
+
+Usar [regras vigentes](SISTEMA/REGRAS_DE_MESA.md) e [ficha de Kylle](PERSONAGENS/FICHA_KYLLE.md). O mestre consulta MESTRE/FICHAS_NPCS.md antes de resolver ações dos demais personagens. As anotações mecânicas da versão 1.0 ficam como histórico.
